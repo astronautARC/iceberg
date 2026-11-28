@@ -1,8 +1,55 @@
 {
- "updated": "2026-11-28T05:03:51+00:00",
+ "updated": "2026-11-28T17:03:59+00:00",
  "last_morning": "2026-11-28",
- "last_evening": "2026-11-27",
+ "last_evening": "2026-11-28",
  "items": [
+  {
+   "id": "rss-www-blendernation-com-2026-11-28-how-to-rig-with-bendy-bones-in-blender",
+   "cat": "3d",
+   "title": "How to Rig with Bendy Bones in Blender",
+   "date": "2026-11-28",
+   "src": "BlenderNation",
+   "url": "https://www.blendernation.com/2026/11/28/how-to-rig-with-bendy-bones-in-blender/",
+   "tags": [
+    "blender",
+    "3d",
+    "motion"
+   ],
+   "lead": "Kenan Proffitt bemutatja, hogyan adható squash and stretch hatás bármilyen objektumhoz Blenderben egy egyszerű Bendy Bones riggel, amely több animációs helyzethez is könnyen igazítható.",
+   "first_seen": "2026-11-28T17:03:59+00:00",
+   "img": "https://www.blendernation.com/wp-content/uploads/2026/11/stretchRigBlenderNation-800x450.jpg.webp"
+  },
+  {
+   "id": "rss-www-blendernation-com-2026-11-28-blender-5-3-splash-screen-study-explore-the-overgrown-pro",
+   "cat": "3d",
+   "title": "Blender 5.3 splash screen study: explore the OVERGROWN production file",
+   "date": "2026-11-28",
+   "src": "BlenderNation",
+   "url": "https://www.blendernation.com/2026/11/28/blender-5-3-splash-screen-study-explore-the-overgrown-production-file/",
+   "tags": [
+    "blender",
+    "vfx"
+   ],
+   "lead": "A Blender Studio elemzi a Blender 5.3 indítóképernyőjének fájlját az OVERGROWN produkcióból, amely CC-BY licenc alatt letölthető: a gouache shader, a szőrrendszer, a festett árnyékok és a compositing is vizsgálható.",
+   "first_seen": "2026-11-28T17:03:59+00:00",
+   "img": "https://www.blendernation.com/wp-content/uploads/2026/11/overgrown-splash-5-3-800x450.jpg.webp"
+  },
+  {
+   "id": "rss-www-blendernation-com-2026-11-28-audio-lip-sync-pro-audio-driven-lip-sync-blendshape-anima",
+   "cat": "3d",
+   "title": "Audio Lip Sync Pro – audio-driven lip-sync blendshape animation",
+   "date": "2026-11-28",
+   "src": "BlenderNation",
+   "url": "https://www.blendernation.com/2026/11/28/audio-lip-sync-pro-audio-driven-lip-sync-blendshape-animation/",
+   "tags": [
+    "blender",
+    "motion",
+    "3d"
+   ],
+   "lead": "Nick Fisher kiadta az Audio Lip Sync Pro nevű Blender-bővítményt, amely hangklipekből közvetlenül blendshape alapú szájmozgás-animációt generál, a feldolgozás teljes egészében a saját gépen történik.",
+   "first_seen": "2026-11-28T17:03:59+00:00",
+   "img": "https://www.blendernation.com/wp-content/uploads/2026/11/capsule_blendernation-800x450.png.webp"
+  },
   {
    "id": "rss-www-blendernation-com-2026-11-27-autonomode-procedural-car-animation-for-blender-free-lite",
    "cat": "3d",
@@ -157,6 +204,20 @@
    "lead": "A Blender Foundation kiadta a 5.2.5 LTS és a 4.5.17 LTS verziót. Mindkettő karbantartó frissítés, kizárólag hibajavításokkal.",
    "first_seen": "2026-11-27T17:03:57+00:00",
    "img": "https://www.blendernation.com/wp-content/uploads/2017/08/BlenderDesktopLogo-728x336-702x336.png"
+  },
+  {
+   "id": "rss-www-cgchannel-com-2026-11-nekki-releases-cascadeur-2026-3-and-offers-40-off-for-black-frid",
+   "cat": "3d",
+   "title": "Nekki releases Cascadeur 2026.3 and offers 40% off for Black Friday",
+   "date": "2026-11-26",
+   "src": "CG Channel",
+   "url": "https://www.cgchannel.com/2026/11/nekki-releases-cascadeur-2026-3-and-offers-40-off-for-black-friday/",
+   "tags": [
+    "3d",
+    "motion"
+   ],
+   "lead": "Megjelent a Cascadeur 2026.3, az AI-val segített animációs alkalmazás új arcanimációs és lénykészítő (creature rigging) eszközökkel.",
+   "first_seen": "2026-11-28T17:03:59+00:00"
   },
   {
    "id": "yt-UGMhGAlIk3U",
