@@ -1,6 +1,6 @@
 {
- "updated": "2026-11-28T17:03:59+00:00",
- "last_research": "2026-11-27",
+ "updated": "2026-11-29T05:03:39+00:00",
+ "last_research": "2026-11-29",
  "items": [
   {
    "id": "c-higgsfield-ai-contests-talent-contest",
@@ -593,6 +593,40 @@
    ],
    "lead": "Egész- és rövidfilm nevezése (AI-használat bejelentése kötelező, a generatív AI is). Korai határidő dec. 1., rendes határidő 2027. jan. 1.; pénzdíj nincs megadva.",
    "first_seen": "2026-11-27T05:04:16+00:00"
+  },
+  {
+   "id": "c-aifilmcontests-com-contests-cash-prizes",
+   "cat": "palyazat",
+   "title": "Cine Prague AI Film Festival 2026",
+   "date": "2026-11-29",
+   "src": "Cine Prague",
+   "url": "https://aifilmcontests.com/contests/cash-prizes",
+   "deadline": "2026-12-02",
+   "elig": "check",
+   "fee": "nincs megadva",
+   "tags": [
+    "ai-film",
+    "pénzdíj"
+   ],
+   "lead": "AI-val készült rövid-, kísérleti vagy dokumentumfilm nevezhető; a Grand Prix 1000 USD készpénz. Határidő: december 2. Forrás aggregátor, a hivatalos oldal nincs ellenőrizve.",
+   "first_seen": "2026-11-29T05:03:39+00:00"
+  },
+  {
+   "id": "c-www2-fundsforngos-org-fellowships-international-call-for-films-generated-with-ai",
+   "cat": "palyazat",
+   "title": "+RAIN Film Festival 2027 (Universitat Pompeu Fabra)",
+   "date": "2026-11-29",
+   "src": "+RAIN Film Festival / Universitat Pompeu Fabra",
+   "url": "https://www2.fundsforngos.org/fellowships/international-call-for-films-generated-with-ai/",
+   "deadline": "2027-02-15",
+   "elig": "ok",
+   "fee": "nincs megadva",
+   "tags": [
+    "ai-film",
+    "pénzdíj"
+   ],
+   "lead": "AI-t kreatív folyamatában használó filmek nevezhetők, a nevezés globális. Vetítési díj, utazási támogatás és készpénzdíjak is szerepelnek. Határidő: 2027. február 15.",
+   "first_seen": "2026-11-29T05:03:39+00:00"
   }
  ]
 }

@@ -1,8 +1,69 @@
 {
- "updated": "2026-11-28T17:03:59+00:00",
- "last_morning": "2026-11-28",
+ "updated": "2026-11-29T05:03:39+00:00",
+ "last_morning": "2026-11-29",
  "last_evening": "2026-11-28",
  "items": [
+  {
+   "id": "yt-Rm4btmX9MtM",
+   "cat": "comfy",
+   "title": "ChatGPT Built Me a Better ComfyUI",
+   "date": "2026-11-28",
+   "src": "YouTube · Olivio Sarikas",
+   "url": "https://www.youtube.com/watch?v=Rm4btmX9MtM",
+   "tags": [
+    "comfyui",
+    "workflow",
+    "claude"
+   ],
+   "lead": "Egy videó bemutatja, hogyan építhető saját, egyszerűbb képgeneráló felület ComfyUI-hoz ChatGPT vagy Claude segítségével. A felület a ComfyUI API-n keresztül éri el a helyi modelleket.",
+   "first_seen": "2026-11-29T05:03:39+00:00",
+   "yt": "Rm4btmX9MtM"
+  },
+  {
+   "id": "yt-OX6XUEEmiU4",
+   "cat": "3d",
+   "title": "Procedural GLSL Shaders and HDR Music Videos in a Standalone Windows App",
+   "date": "2026-11-28",
+   "src": "YouTube · Nikolaus Schatz",
+   "url": "https://www.youtube.com/watch?v=OX6XUEEmiU4",
+   "tags": [
+    "vfx",
+    "motion"
+   ],
+   "lead": "A Seedreal Shader Studio egy Windows-os asztali alkalmazás (Tauri 2, Rust), amely egyetlen seedből kompakt GLSL shadereket generál. Hangra reagáló zenei videókat is renderel 60 FPS-en.",
+   "first_seen": "2026-11-29T05:03:39+00:00",
+   "yt": "OX6XUEEmiU4"
+  },
+  {
+   "id": "yt-s5U4Pr9SSfQ",
+   "cat": "3d",
+   "title": "Maxon Plus Explained: Cinema 4D's New AI Costs Extra ($10–$60/mo)",
+   "date": "2026-11-28",
+   "src": "YouTube · ozangonen",
+   "url": "https://www.youtube.com/watch?v=s5U4Pr9SSfQ",
+   "tags": [
+    "cinema4d",
+    "3d"
+   ],
+   "lead": "A Cinema 4D 2027.1 bevezeti a Maxon Plus bővítményt, amely AI modellgenerátort, AI textúragenerátort és Clay Buildert tartalmaz. A csomag külön díjas, havi kreditekkel, a Maxon One mellé.",
+   "first_seen": "2026-11-29T05:03:39+00:00",
+   "yt": "s5U4Pr9SSfQ"
+  },
+  {
+   "id": "rss-www-blendernation-com-2026-11-28-best-of-blender-artists-2026-48",
+   "cat": "3d",
+   "title": "Best of Blender Artists: 2026-48",
+   "date": "2026-11-28",
+   "src": "BlenderNation",
+   "url": "https://www.blendernation.com/2026/11/28/best-of-blender-artists-2026-48/",
+   "tags": [
+    "blender",
+    "3d"
+   ],
+   "lead": "A BlenderNation heti összeállítása a Blender Artists fórum legjobb közösségi munkáit mutatja be. A 2026-48-as heti válogatás több kiemelt Blender-alkotást tartalmaz.",
+   "first_seen": "2026-11-29T05:03:39+00:00",
+   "img": "https://www.blendernation.com/wp-content/uploads/2026/11/the-blenderling-an-unofficial-blender-mascot-800x450.jpg.webp"
+  },
   {
    "id": "rss-www-blendernation-com-2026-11-28-how-to-rig-with-bendy-bones-in-blender",
    "cat": "3d",
@@ -49,6 +110,20 @@
    "lead": "Nick Fisher kiadta az Audio Lip Sync Pro nevű Blender-bővítményt, amely hangklipekből közvetlenül blendshape alapú szájmozgás-animációt generál, a feldolgozás teljes egészében a saját gépen történik.",
    "first_seen": "2026-11-28T17:03:59+00:00",
    "img": "https://www.blendernation.com/wp-content/uploads/2026/11/capsule_blendernation-800x450.png.webp"
+  },
+  {
+   "id": "yt-U5Fnz5jaBzE",
+   "cat": "claude",
+   "title": "AI News: New Claude Apps (Insane), Jensen's Back, and So Many ChatGPT Updates.",
+   "date": "2026-11-27",
+   "src": "YouTube · Paul J Lipsky",
+   "url": "https://www.youtube.com/watch?v=U5Fnz5jaBzE",
+   "tags": [
+    "claude"
+   ],
+   "lead": "Heti AI-hírösszefoglaló új Claude-alkalmazásokkal, egy NVIDIA-fejleménnyel és több ChatGPT-frissítéssel. A leírás szerint Claude-appok építésének új módját is bemutatja.",
+   "first_seen": "2026-11-29T05:03:39+00:00",
+   "yt": "U5Fnz5jaBzE"
   },
   {
    "id": "rss-www-blendernation-com-2026-11-27-autonomode-procedural-car-animation-for-blender-free-lite",
