@@ -1,8 +1,69 @@
 {
- "updated": "2026-11-29T05:03:39+00:00",
+ "updated": "2026-11-29T17:03:59+00:00",
  "last_morning": "2026-11-29",
- "last_evening": "2026-11-28",
+ "last_evening": "2026-11-29",
  "items": [
+  {
+   "id": "rss-www-blendernation-com-2026-11-29-emboss-deboss-text-tool-stamp-raised-or-engraved-text-ont",
+   "cat": "3d",
+   "title": "Emboss & Deboss Text Tool: stamp raised or engraved text onto any face of a model in Blender, ready to print",
+   "date": "2026-11-29",
+   "src": "BlenderNation",
+   "url": "https://www.blendernation.com/2026/11/29/emboss-deboss-text-tool-stamp-raised-or-engraved-text-onto-any-face-of-a-model-in-blender-ready-to-print/",
+   "tags": [
+    "blender",
+    "3d"
+   ],
+   "lead": "Új Blender-bővítmény szöveg rátételéhez (embossing és deboss) bármely modell felületére, 3D-nyomtatásra kész alkatrészekhez. Névre, cikkszámra vagy verziójelzésre használható.",
+   "first_seen": "2026-11-29T17:03:59+00:00",
+   "img": "https://www.blendernation.com/wp-content/uploads/2026/11/emboss-text-800x450.jpg.webp"
+  },
+  {
+   "id": "yt-ARioN1kwRIc",
+   "cat": "comfy",
+   "title": "Minimax H3 + Super Resolution Create AI Video Locally Is Not Difficult Anymore!",
+   "date": "2026-11-29",
+   "src": "YouTube · Benji’s AI Playground",
+   "url": "https://www.youtube.com/watch?v=ARioN1kwRIc",
+   "tags": [
+    "comfyui",
+    "video",
+    "h3"
+   ],
+   "lead": "Kandinsky SR 2.0 super-resolution node-ok ComfyUI-ban, videóra és képre. A teszt MiniMax H3 felvételeken fut a Relay VSR ellen, plusz egy 480p-ről 4K-ra történő képfelskálázás.",
+   "first_seen": "2026-11-29T17:03:59+00:00",
+   "yt": "ARioN1kwRIc"
+  },
+  {
+   "id": "rss-www-blendernation-com-2026-11-29-ef-tools-21-free-browser-based-tools-for-blender-artists",
+   "cat": "3d",
+   "title": "EF Tools: 21 free browser-based tools for Blender artists",
+   "date": "2026-11-29",
+   "src": "BlenderNation",
+   "url": "https://www.blendernation.com/2026/11/29/ef-tools-21-free-browser-based-tools-for-blender-artists/",
+   "tags": [
+    "blender",
+    "3d"
+   ],
+   "lead": "Huszonegy ingyenes, böngészőben futó eszközt tartalmazó csomag 3D-s alkotóknak. Nincs szükség regisztrációra vagy telepítésre, a fájlokat pedig a rendszer nem tölti fel.",
+   "first_seen": "2026-11-29T17:03:59+00:00",
+   "img": "https://www.blendernation.com/wp-content/uploads/2026/11/1-tools-800x450.png.webp"
+  },
+  {
+   "id": "rss-www-blendernation-com-2026-11-29-sculpting-a-girl-marble-bust-statue-in-blender",
+   "cat": "3d",
+   "title": "Sculpting a Girl Marble Bust Statue in Blender",
+   "date": "2026-11-29",
+   "src": "BlenderNation",
+   "url": "https://www.blendernation.com/2026/11/29/sculpting-a-girl-marble-bust-statue-in-blender/",
+   "tags": [
+    "blender",
+    "3d"
+   ],
+   "lead": "Több mint három órás Blender-oktatóanyag egy lány márványmellszobor elkészítéséről. A teljes szoborkészítési folyamat végigkövethető.",
+   "first_seen": "2026-11-29T17:03:59+00:00",
+   "img": "https://www.blendernation.com/wp-content/uploads/2026/10/Girl-Marble-Bust-Statue-12-800x450.jpg.webp"
+  },
   {
    "id": "yt-Rm4btmX9MtM",
    "cat": "comfy",
