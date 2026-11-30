@@ -1,8 +1,24 @@
 {
- "updated": "2026-11-29T17:03:59+00:00",
- "last_morning": "2026-11-29",
+ "updated": "2026-11-30T05:03:57+00:00",
+ "last_morning": "2026-11-30",
  "last_evening": "2026-11-29",
  "items": [
+  {
+   "id": "yt-DTWoRZ8eKQg",
+   "cat": "3d",
+   "title": "Cascadeur to Anime (2027 Workflow)",
+   "date": "2026-11-29",
+   "src": "YouTube · Royal Skies",
+   "url": "https://www.youtube.com/watch?v=DTWoRZ8eKQg",
+   "tags": [
+    "3d",
+    "ai-film",
+    "workflow"
+   ],
+   "lead": "Munkafolyamat 3D-s piszkozatokból anime stílusú animáció készítéséhez Cascadeur használatával. A videó a lépéseket mutatja be a 3D-s alapoktól a stilizált eredményig.",
+   "first_seen": "2026-11-30T05:03:57+00:00",
+   "yt": "DTWoRZ8eKQg"
+  },
   {
    "id": "rss-www-blendernation-com-2026-11-29-emboss-deboss-text-tool-stamp-raised-or-engraved-text-ont",
    "cat": "3d",
@@ -63,6 +79,37 @@
    "lead": "Több mint három órás Blender-oktatóanyag egy lány márványmellszobor elkészítéséről. A teljes szoborkészítési folyamat végigkövethető.",
    "first_seen": "2026-11-29T17:03:59+00:00",
    "img": "https://www.blendernation.com/wp-content/uploads/2026/10/Girl-Marble-Bust-Statue-12-800x450.jpg.webp"
+  },
+  {
+   "id": "yt-VZZHtPutnqY",
+   "cat": "claude",
+   "title": "Voice Clone vs Original Comparison - (Higgsfield)",
+   "date": "2026-11-28",
+   "src": "YouTube · Royal Skies",
+   "url": "https://www.youtube.com/watch?v=VZZHtPutnqY",
+   "tags": [
+    "video",
+    "ai-film"
+   ],
+   "lead": "Saját hang klónozásával végzett teszt a Higgsfield automatikus anime-szájmozgás-szinkron funkciójában, az eredeti és a klónozott hang összehasonlításával.",
+   "first_seen": "2026-11-30T05:03:57+00:00",
+   "yt": "VZZHtPutnqY"
+  },
+  {
+   "id": "yt-x8L4p7ra-Dk",
+   "cat": "claude",
+   "title": "The Cheapest AI Video Generator That Doesn't Look Cheap? MAGI-2 Tested",
+   "date": "2026-11-28",
+   "src": "YouTube · Vladimir Chopine [GeekatPlay]",
+   "url": "https://www.youtube.com/watch?v=x8L4p7ra-Dk",
+   "tags": [
+    "video",
+    "ai-film",
+    "vfx"
+   ],
+   "lead": "A MAGI-2 videógeneráló modell tesztje a Higgsfield platformon: VFX-jellegű lénylövés, háromjelenetes AI-rövidfilm és kézmozgás-próba. Szponzorált videó.",
+   "first_seen": "2026-11-30T05:03:57+00:00",
+   "yt": "x8L4p7ra-Dk"
   },
   {
    "id": "yt-Rm4btmX9MtM",
