@@ -1,8 +1,124 @@
 {
- "updated": "2026-11-30T05:03:57+00:00",
+ "updated": "2026-11-30T17:04:07+00:00",
  "last_morning": "2026-11-30",
- "last_evening": "2026-11-29",
+ "last_evening": "2026-11-30",
  "items": [
+  {
+   "id": "yt-FYlWuZApV8s",
+   "cat": "claude",
+   "title": "These 8 New Features Completely Change How You Use Claude",
+   "date": "2026-11-30",
+   "src": "YouTube · Futurepedia",
+   "url": "https://www.youtube.com/watch?v=FYlWuZApV8s",
+   "tags": [
+    "claude"
+   ],
+   "lead": "A Claude Artifacts fülön nyolc beépített típus érhető el, például Docs, Slides, Design, Sheets, Data és Whiteboards, amelyekkel a chaten belül több szoftver feladata végezhető el.",
+   "first_seen": "2026-11-30T17:04:07+00:00",
+   "yt": "FYlWuZApV8s"
+  },
+  {
+   "id": "rss-www-blendernation-com-2026-11-30-metahuman-for-blender-a-free-add-on-with-a-live-metahuman",
+   "cat": "3d",
+   "title": "MetaHuman for Blender: a free add-on with a live MetaHuman face and body rig",
+   "date": "2026-11-30",
+   "src": "BlenderNation",
+   "url": "https://www.blendernation.com/2026/11/30/metahuman-for-blender-a-free-add-on-with-a-live-metahuman-face-and-body-rig/",
+   "tags": [
+    "blender",
+    "3d"
+   ],
+   "lead": "Ingyenes, nyílt forráskódú Blender-bővítmény hozza be az Unreal Engine 5 MetaHumanjeit működő riggel, amelyek animálhatók, szobrászhatók és visszaküldhetők Unreal Engine-be.",
+   "first_seen": "2026-11-30T17:04:07+00:00",
+   "img": "https://www.blendernation.com/wp-content/uploads/2026/11/featured_1920x1080-800x450.png.webp"
+  },
+  {
+   "id": "rss-www-cgchannel-com-2026-11-otoy-releases-octanerender-2027-1-2",
+   "cat": "3d",
+   "title": "Otoy releases OctaneRender 2027.1",
+   "date": "2026-11-30",
+   "src": "CG Channel",
+   "url": "https://www.cgchannel.com/2026/11/otoy-releases-octanerender-2027-1-2/",
+   "tags": [
+    "3d",
+    "vfx"
+   ],
+   "lead": "Az Otoy GPU-renderének 2027.1-es kiadása neurális renderelést, SDF-ből mesh-be sütést és új Physical Optics anyagot hoz.",
+   "first_seen": "2026-11-30T17:04:07+00:00"
+  },
+  {
+   "id": "rss-www-blendernation-com-2026-11-30-ancient-egypt-decal-pack-50-relief-designs-for-blender",
+   "cat": "3d",
+   "title": "Ancient Egypt Decal Pack: 50 Relief Designs for Blender",
+   "date": "2026-11-30",
+   "src": "BlenderNation",
+   "url": "https://www.blendernation.com/2026/11/30/ancient-egypt-decal-pack-50-relief-designs-for-blender/",
+   "tags": [
+    "blender",
+    "3d"
+   ],
+   "lead": "A 3D Tudor 50 egyiptomi ihletésű dombornyomott mintából álló decal-csomagot adott ki Blenderhez, PNG térképekkel és obeliszk, tábla és templomkapu példajelenetekkel.",
+   "first_seen": "2026-11-30T17:04:07+00:00",
+   "img": "https://www.blendernation.com/wp-content/uploads/2026/11/Thumbnail-1920x1080-1-800x450.png.webp"
+  },
+  {
+   "id": "yt-q_xzWupunSY",
+   "cat": "claude",
+   "title": "How a Faceless Channel Makes $120/Day (Built in 2 Hours with AI)",
+   "date": "2026-11-30",
+   "src": "YouTube · Sanji Nai-Chien",
+   "url": "https://www.youtube.com/watch?v=q_xzWupunSY",
+   "tags": [
+    "claude",
+    "ai-film",
+    "mcp"
+   ],
+   "lead": "Oktatóvideó arról, hogyan lehet a Higgsfield AI-t egyedi konnektorként Claude-hoz kötni, és ezzel AI-videókat készíteni egy névtelen YouTube-csatornához. A munkafolyamat lépéseit mutatja be.",
+   "first_seen": "2026-11-30T17:04:07+00:00",
+   "yt": "q_xzWupunSY"
+  },
+  {
+   "id": "rss-www-blendernation-com-2026-11-30-makeflow-cad-v1-19-3-free-opencascade-b-rep-solid-modelin",
+   "cat": "3d",
+   "title": "Makeflow CAD v1.19.3: Free OpenCASCADE B-Rep Solid Modeling Beta for Blender 5.2",
+   "date": "2026-11-30",
+   "src": "BlenderNation",
+   "url": "https://www.blendernation.com/2026/11/30/makeflow-cad-v1-19-3-free-opencascade-b-rep-solid-modeling-beta-for-blender-5-2/",
+   "tags": [
+    "blender",
+    "3d"
+   ],
+   "lead": "A Makeflow CAD v1.19.3 ingyenes, korai hozzáférésű bővítmény, amely OpenCASCADE alapú közvetlen B-Rep testmodellezést hoz a Blender 5.2+ verziójába Windows 64 bites rendszeren.",
+   "first_seen": "2026-11-30T17:04:07+00:00",
+   "img": "https://www.blendernation.com/wp-content/uploads/2026/11/HX93lZnXAAAGLZw-800x450.jpg.webp"
+  },
+  {
+   "id": "rss-www-cgchannel-com-2026-11-maxon-releases-cinema-4d-2027-1-with-new-ai-workflows",
+   "cat": "3d",
+   "title": "Maxon releases Cinema 4D 2027.1 with new AI workflows",
+   "date": "2026-11-30",
+   "src": "CG Channel",
+   "url": "https://www.cgchannel.com/2026/11/maxon-releases-cinema-4d-2027-1-with-new-ai-workflows/",
+   "tags": [
+    "cinema4d",
+    "3d"
+   ],
+   "lead": "A Maxon megjelentette a Cinema 4D 2027.1 verzióját, amely új Agentic licenceket kap, és integrálódik a Maxon új online generatív AI-platformjával.",
+   "first_seen": "2026-11-30T17:04:07+00:00"
+  },
+  {
+   "id": "rss-www-cgchannel-com-2026-11-maxon-releases-zbrush-2027-1-with-links-to-maxon-plus",
+   "cat": "3d",
+   "title": "Maxon releases ZBrush 2027.1 with links to Maxon Plus",
+   "date": "2026-11-30",
+   "src": "CG Channel",
+   "url": "https://www.cgchannel.com/2026/11/maxon-releases-zbrush-2027-1-with-links-to-maxon-plus/",
+   "tags": [
+    "3d"
+   ],
+   "lead": "A ZBrush 2027.1 asztali és iPad-verziója mostantól csatlakozik a Maxon új felhőalapú eszközkezelő és generatív AI-platformjához. A frissítés a Maxon Plus-hoz is kapcsolódik.",
+   "first_seen": "2026-11-30T17:04:07+00:00"
+  },
   {
    "id": "yt-DTWoRZ8eKQg",
    "cat": "3d",
