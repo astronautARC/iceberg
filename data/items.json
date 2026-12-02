@@ -1,8 +1,111 @@
 {
- "updated": "2026-12-01T17:03:59+00:00",
- "last_morning": "2026-12-01",
+ "updated": "2026-12-02T05:04:19+00:00",
+ "last_morning": "2026-12-02",
  "last_evening": "2026-12-01",
  "items": [
+  {
+   "id": "yt-gRUSn8py6_E",
+   "cat": "3d",
+   "title": "Is Autodesk Finally Listening to 3D Artists? | Industry Pulse",
+   "date": "2026-12-02",
+   "src": "YouTube · CGconnect",
+   "url": "https://www.youtube.com/watch?v=gRUSn8py6_E",
+   "tags": [
+    "3d",
+    "mcp",
+    "vfx"
+   ],
+   "lead": "Az Autodesk kiadta a 3ds Max és Maya 2027.3 frissítést: továbbfejlesztett Gaussian Splatting munkafolyamatok, új Arnold viewport-funkciók és kísérleti AI-s jelenetautomatizálás az Autodesk Assistanten és MCP-n keresztül.",
+   "first_seen": "2026-12-02T05:04:19+00:00",
+   "yt": "gRUSn8py6_E"
+  },
+  {
+   "id": "yt-ydI2Vtt3hao",
+   "cat": "3d",
+   "title": "One Image to a Rigged, Animated Game Creature — Tripo AI + Blender Pipeline",
+   "date": "2026-12-02",
+   "src": "YouTube · Vladimir Chopine [GeekatPlay]",
+   "url": "https://www.youtube.com/watch?v=ydI2Vtt3hao",
+   "tags": [
+    "blender",
+    "3d"
+   ],
+   "lead": "Egyetlen képből riggelt, animált játéklény-modell készítése Tripo AI és Blender munkafolyamattal.",
+   "first_seen": "2026-12-02T05:04:19+00:00",
+   "yt": "ydI2Vtt3hao"
+  },
+  {
+   "id": "yt-Q0eTGIT3QDo",
+   "cat": "claude",
+   "title": "ByteDance Drops Seed Audio 1.5 & Seedance 3.0 Leaks Are Wild!",
+   "date": "2026-12-01",
+   "src": "YouTube · Theoretically Media",
+   "url": "https://www.youtube.com/watch?v=Q0eTGIT3QDo",
+   "tags": [
+    "video",
+    "ai-film"
+   ],
+   "lead": "A ByteDance megjelentette a Seed Audio 1.5 modellt: legfeljebb hat perces jelenetzene, sztemekre bontás, 30 nyelvű szinkron és videóhoz igazított hanggenerálás. A videó foley- és párbeszédjavítási teszteket mutat.",
+   "first_seen": "2026-12-02T05:04:19+00:00",
+   "yt": "Q0eTGIT3QDo"
+  },
+  {
+   "id": "rss-blog-comfy-org-p-the-little-things-that-shipped-in-8a1",
+   "cat": "comfy",
+   "title": "The little things that shipped in November",
+   "date": "2026-12-01",
+   "src": "ComfyUI blog",
+   "url": "https://blog.comfy.org/p/the-little-things-that-shipped-in-8a1",
+   "tags": [
+    "comfyui",
+    "workflow"
+   ],
+   "lead": "A ComfyUI novemberi újdonságai: Custom Builds a Comfy Cloudban, új Comfy Desktop élmény, újraindított Comfy Router, új modellcsaládok támogatása és apróbb vászon- és widget-fejlesztések.",
+   "first_seen": "2026-12-02T05:04:19+00:00",
+   "img": "https://substackcdn.com/image/fetch/$s_!LEgr!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F3a44f570-7145-4110-b711-7dce305ccaac_960x553.gif"
+  },
+  {
+   "id": "yt-e2jMiidmNrM",
+   "cat": "claude",
+   "title": "2027 Anime Prompting Guide ~",
+   "date": "2026-12-01",
+   "src": "YouTube · Royal Skies",
+   "url": "https://www.youtube.com/watch?v=e2jMiidmNrM",
+   "tags": [
+    "video",
+    "ai-film"
+   ],
+   "lead": "Útmutató anime stílusú videók promptolásához a Seedance 2.5 modellel. A leírás nem részletezi konkrétan a javasolt promptolási szabályokat.",
+   "first_seen": "2026-12-02T05:04:19+00:00",
+   "yt": "e2jMiidmNrM"
+  },
+  {
+   "id": "rss-www-cgchannel-com-2026-12-check-out-neat-new-blender-multiphysics-add-on-flo-dynamics",
+   "cat": "3d",
+   "title": "Check out neat new Blender multiphysics add-on Flo-Dynamics",
+   "date": "2026-12-01",
+   "src": "CG Channel",
+   "url": "https://www.cgchannel.com/2026/12/check-out-neat-new-blender-multiphysics-add-on-flo-dynamics/",
+   "tags": [
+    "blender",
+    "vfx"
+   ],
+   "lead": "A Flo-Dynamics egy Blender-bővítmény, amely tűz, víz, homok, textil és merev testek egymásra hatását szimulálja, VFX-munkához.",
+   "first_seen": "2026-12-02T05:04:19+00:00"
+  },
+  {
+   "id": "rss-www-cgchannel-com-2026-12-watch-pfxs-vfx-breakdown-for-drive-the-pretenders",
+   "cat": "3d",
+   "title": "Watch PFX’s VFX breakdown for Drive: The Pretenders",
+   "date": "2026-12-01",
+   "src": "CG Channel",
+   "url": "https://www.cgchannel.com/2026/12/watch-pfxs-vfx-breakdown-for-drive-the-pretenders/",
+   "tags": [
+    "vfx"
+   ],
+   "lead": "A PFX VFX-bontása a Drive: The Pretenders sorozathoz, amely a versenyjelenetek CG tömegjeleneteit mutatja be.",
+   "first_seen": "2026-12-02T05:04:19+00:00"
+  },
   {
    "id": "rss-www-blendernation-com-2026-12-01-the-tzusoo-way-blender-org-user-story-on-creatures-that-b",
    "cat": "3d",
