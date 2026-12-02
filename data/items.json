@@ -1,8 +1,99 @@
 {
- "updated": "2026-12-02T05:04:19+00:00",
+ "updated": "2026-12-02T17:04:10+00:00",
  "last_morning": "2026-12-02",
- "last_evening": "2026-12-01",
+ "last_evening": "2026-12-02",
  "items": [
+  {
+   "id": "yt-KIZwas7GFB4",
+   "cat": "claude",
+   "title": "How to Make Realistic AI Video That Doesn't Feel Like AI (Artlist Academy x Curious Refuge)",
+   "date": "2026-12-02",
+   "src": "YouTube · Artlist",
+   "url": "https://www.youtube.com/watch?v=KIZwas7GFB4",
+   "tags": [
+    "ai-film",
+    "video"
+   ],
+   "lead": "Öt technika AI-videók valósághatásának növelésére: textúra, mozgás és színészi játék. Az oktató Caleb Ward, a Curious Refuge munkatársa, a forrás az Artlist Academy.",
+   "first_seen": "2026-12-02T17:04:10+00:00",
+   "yt": "KIZwas7GFB4"
+  },
+  {
+   "id": "yt-OyDLxv2XNQg",
+   "cat": "comfy",
+   "title": "How to Run MiniMax H3 Turbo Fusion in ComfyUI",
+   "date": "2026-12-02",
+   "src": "YouTube · Benji’s AI Playground",
+   "url": "https://www.youtube.com/watch?v=OyDLxv2XNQg",
+   "tags": [
+    "comfyui",
+    "h3",
+    "workflow"
+   ],
+   "lead": "A MiniMax H3 Turbo Fusion LoRA tesztje ComfyUI-ban: a LightX2V összevont turbo LoRA-ja összevetve a korábbi 0.1 és v1 verziókkal ugyanazon promptra, 4 és 8 lépéses változatban.",
+   "first_seen": "2026-12-02T17:04:10+00:00",
+   "yt": "OyDLxv2XNQg"
+  },
+  {
+   "id": "rss-www-blendernation-com-2026-12-02-small-interior-in-blender-full-tutorial",
+   "cat": "3d",
+   "title": "Small Interior in Blender – Full Tutorial",
+   "date": "2026-12-02",
+   "src": "BlenderNation",
+   "url": "https://www.blendernation.com/2026/12/02/small-interior-in-blender-full-tutorial/",
+   "tags": [
+    "blender",
+    "3d"
+   ],
+   "lead": "Teljes útmutató egy kis hálószobai belső tervezéséhez Blenderben: modellezés, anyagok, világítás és renderelés Cycles motorral.",
+   "first_seen": "2026-12-02T17:04:10+00:00",
+   "img": "https://www.blendernation.com/wp-content/uploads/2026/11/blendernation_1456x672-800x450.jpg.webp"
+  },
+  {
+   "id": "yt-xHCyMEyfwwU",
+   "cat": "comfy",
+   "title": "Low-Token 3D Animation + H3 Video Guide,28 3D Skills, Zero Modeling!",
+   "date": "2026-12-02",
+   "src": "YouTube · Veteran AI",
+   "url": "https://www.youtube.com/watch?v=xHCyMEyfwwU",
+   "tags": [
+    "h3",
+    "blender",
+    "comfyui",
+    "skill"
+   ],
+   "lead": "3D-s vezetőanimációk készítése Blender-eszköztárral bővített kódolóügynökökkel, majd MiniMax H3 és kétlépcsős mintavételezés ComfyUI-ban az AI-videóhoz.",
+   "first_seen": "2026-12-02T17:04:10+00:00",
+   "yt": "xHCyMEyfwwU"
+  },
+  {
+   "id": "rss-www-cgchannel-com-2026-12-watch-wefxs-spectacular-vfx-breakdown-for-reacher-season-4",
+   "cat": "3d",
+   "title": "Watch WeFX’s spectacular VFX breakdown for Reacher Season 4",
+   "date": "2026-12-02",
+   "src": "CG Channel",
+   "url": "https://www.cgchannel.com/2026/12/watch-wefxs-spectacular-vfx-breakdown-for-reacher-season-4/",
+   "tags": [
+    "vfx"
+   ],
+   "lead": "A WeFX VFX-bontása a Reacher 4. évadához: digitális dublőrök, digitális víz és veszélyes jelenetek, összesen 250 VFX-shot.",
+   "first_seen": "2026-12-02T17:04:10+00:00"
+  },
+  {
+   "id": "rss-www-blendernation-com-2026-12-02-retro-room-tutorial",
+   "cat": "3d",
+   "title": "Retro Room Tutorial",
+   "date": "2026-12-02",
+   "src": "BlenderNation",
+   "url": "https://www.blendernation.com/2026/12/02/retro-room-tutorial/",
+   "tags": [
+    "blender",
+    "3d"
+   ],
+   "lead": "Hangulatos, esős szoba kompozíciójának készítése Blenderben, a Blender 5.3 új funkcióinak bemutatásával.",
+   "first_seen": "2026-12-02T17:04:10+00:00",
+   "img": "https://www.blendernation.com/wp-content/uploads/2026/11/qt-window26-bnation-800x450.png.webp"
+  },
   {
    "id": "yt-gRUSn8py6_E",
    "cat": "3d",
@@ -33,6 +124,21 @@
    "lead": "Egyetlen képből riggelt, animált játéklény-modell készítése Tripo AI és Blender munkafolyamattal.",
    "first_seen": "2026-12-02T05:04:19+00:00",
    "yt": "ydI2Vtt3hao"
+  },
+  {
+   "id": "yt-oWLs3cGGJCc",
+   "cat": "3d",
+   "title": "From One Image to a Snap-Fit Action Figure — No Glue, No Screws | Hi3D Agent",
+   "date": "2026-12-01",
+   "src": "YouTube · Vladimir Chopine [GeekatPlay]",
+   "url": "https://www.youtube.com/watch?v=oWLs3cGGJCc",
+   "tags": [
+    "3d",
+    "mcp"
+   ],
+   "lead": "Egy képből AI-val generált, összeilleszthető, 3D-nyomtatható figura: a Hi3D Agent modellt készít, 13 csatlakozó részre bontja, és PDF összeszerelési útmutatót is ad.",
+   "first_seen": "2026-12-02T17:04:10+00:00",
+   "yt": "oWLs3cGGJCc"
   },
   {
    "id": "yt-Q0eTGIT3QDo",
