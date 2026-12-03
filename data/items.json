@@ -1,8 +1,67 @@
 {
- "updated": "2026-12-03T05:04:04+00:00",
+ "updated": "2026-12-03T17:04:49+00:00",
  "last_morning": "2026-12-03",
- "last_evening": "2026-12-02",
+ "last_evening": "2026-12-03",
  "items": [
+  {
+   "id": "yt-eynuRYf54Sw",
+   "cat": "comfy",
+   "title": "ComfyUI Save Image Explained: Preview Image, Output Folder and Metadata",
+   "date": "2026-12-03",
+   "src": "YouTube · pixaroma",
+   "url": "https://www.youtube.com/watch?v=eynuRYf54Sw",
+   "tags": [
+    "comfyui",
+    "workflow"
+   ],
+   "lead": "Részletes útmutató a ComfyUI mentési csomópontjairól: a Save Image, Preview Image és a Pixaroma-változatok működéséről, a fájlnevekről, mappákról és a PNG-be ágyazott workflow-metaadatokról. A videó azt is bemutatja, miért nem készül új kép változatlan beállít",
+   "first_seen": "2026-12-03T17:04:49+00:00",
+   "yt": "eynuRYf54Sw"
+  },
+  {
+   "id": "rss-www-blendernation-com-2026-12-03-collada-dae-import-and-export-for-blender-5-with-beamng-d",
+   "cat": "3d",
+   "title": "Collada (.dae) import and export for Blender 5, with BeamNG.drive vehicle support",
+   "date": "2026-12-03",
+   "src": "BlenderNation",
+   "url": "https://www.blendernation.com/2026/12/03/collada-dae-import-and-export-for-blender-5-with-beamng-drive-vehicle-support/",
+   "tags": [
+    "blender",
+    "3d"
+   ],
+   "lead": "A Blender 5.0-ból kikerült Collada (.dae) import- és exportfunkciót egy ingyenes bővítmény állítja vissza. A kiegészítő BeamNG.drive járműmodellekhez is támogatást nyújt.",
+   "first_seen": "2026-12-03T17:04:49+00:00",
+   "img": "https://www.blendernation.com/wp-content/uploads/2026/11/blendernation_1456x672-800x450.png.webp"
+  },
+  {
+   "id": "rss-www-cgchannel-com-2026-12-see-how-rise-burned-the-reichstag-for-season-5-of-babylon-berlin",
+   "cat": "3d",
+   "title": "See how RISE set the Reichstag on fire for Season 5 of Babylon Berlin",
+   "date": "2026-12-03",
+   "src": "CG Channel",
+   "url": "https://www.cgchannel.com/2026/12/see-how-rise-burned-the-reichstag-for-season-5-of-babylon-berlin/",
+   "tags": [
+    "vfx",
+    "3d"
+   ],
+   "lead": "A RISE stúdió a Babylon Berlin ötödik évadának fináléjában készített CG-környezeteket és látványos tűzhatásokat a berlini Reichstag leégéséhez. A cikk a produkció VFX-munkáját mutatja be.",
+   "first_seen": "2026-12-03T17:04:49+00:00"
+  },
+  {
+   "id": "rss-www-cgchannel-com-2026-12-chaos-releases-v-ray-7-5-for-blender",
+   "cat": "3d",
+   "title": "Chaos releases V-Ray 7.5 for Blender",
+   "date": "2026-12-03",
+   "src": "CG Channel",
+   "url": "https://www.cgchannel.com/2026/12/chaos-releases-v-ray-7-5-for-blender/",
+   "tags": [
+    "blender",
+    "vfx",
+    "3d"
+   ],
+   "lead": "A Chaos kiadta a V-Ray 7.5 Blender-változatát, amely a kezdeti kiadásból hiányzó funkciót is támogatja, és a Blender 5.3 egyik kulcsfunkciójával is kompatibilis. A renderelő a 3D-s munkafolyamatok része.",
+   "first_seen": "2026-12-03T17:04:49+00:00"
+  },
   {
    "id": "yt-SSHSg_Qvd3s",
    "cat": "3d",
