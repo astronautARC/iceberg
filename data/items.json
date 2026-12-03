@@ -1,8 +1,82 @@
 {
- "updated": "2026-12-02T17:04:10+00:00",
- "last_morning": "2026-12-02",
+ "updated": "2026-12-03T05:04:04+00:00",
+ "last_morning": "2026-12-03",
  "last_evening": "2026-12-02",
  "items": [
+  {
+   "id": "yt-SSHSg_Qvd3s",
+   "cat": "3d",
+   "title": "Tencent's HY3D 3.6 is now available in ComfyUI",
+   "date": "2026-12-02",
+   "src": "YouTube · ComfyUI",
+   "url": "https://www.youtube.com/watch?v=SSHSg_Qvd3s",
+   "tags": [
+    "3d",
+    "comfyui"
+   ],
+   "lead": "A Tencent HY3D 3.6 modell elérhető a ComfyUI-ban. A kiadás 2 millió faceig terjedő geometriát, 8K-s textúrát és PBR anyagtérképeket (fém, érdesség, normál) támogat, egy képből, több nézetből vagy szövegprompttal.",
+   "first_seen": "2026-12-03T05:04:04+00:00",
+   "yt": "SSHSg_Qvd3s"
+  },
+  {
+   "id": "yt-sFlaQb9MKao",
+   "cat": "claude",
+   "title": "Seedance Goes VR & ByteDance Drops a Vision Pro Killer!",
+   "date": "2026-12-02",
+   "src": "YouTube · Theoretically Media",
+   "url": "https://www.youtube.com/watch?v=sFlaQb9MKao",
+   "tags": [
+    "video",
+    "ai-film"
+   ],
+   "lead": "A ByteDance bemutatta a Pico Space Pro headsetet és a Seedance Space nevű térbeli változatot, amely 180 fokos sztereó VR videót generál szemenként 8K felbontásban. A videó a Vision Pro-val veti össze.",
+   "first_seen": "2026-12-03T05:04:04+00:00",
+   "yt": "sFlaQb9MKao"
+  },
+  {
+   "id": "yt-aqBaMkNLFlI",
+   "cat": "3d",
+   "title": "CGconnect Podcast #11 - Artem Kupriianenko (2026)",
+   "date": "2026-12-02",
+   "src": "YouTube · CGconnect",
+   "url": "https://www.youtube.com/watch?v=aqBaMkNLFlI",
+   "tags": [
+    "3d",
+    "vfx"
+   ],
+   "lead": "Az archviz AI-val változik: az építészek egyre több renderet készítenek maguk, a fejlesztők alacsonyabb árakat kérnek, a stúdiók kevesebb munkát kapnak. A CGconnect podcast Artem Kupriianenkóval beszélget.",
+   "first_seen": "2026-12-03T05:04:04+00:00",
+   "yt": "aqBaMkNLFlI"
+  },
+  {
+   "id": "yt-Tq1R-RWzgVQ",
+   "cat": "3d",
+   "title": "Crazy Camera Culling - Blender",
+   "date": "2026-12-02",
+   "src": "YouTube · CGMatter",
+   "url": "https://www.youtube.com/watch?v=Tq1R-RWzgVQ",
+   "tags": [
+    "blender"
+   ],
+   "lead": "Geometry Nodes segítségével a kamera látómezején kívüli geometria kiszűrését mutatja be Blenderben. A rövid videó a procedurális megoldást mutatja be.",
+   "first_seen": "2026-12-03T05:04:04+00:00",
+   "yt": "Tq1R-RWzgVQ"
+  },
+  {
+   "id": "rss-www-blendernation-com-2026-12-02-uniedge-remesher-geometry-node",
+   "cat": "3d",
+   "title": "UniEdge Remesher (Geometry Node)",
+   "date": "2026-12-02",
+   "src": "BlenderNation",
+   "url": "https://www.blendernation.com/2026/12/02/uniedge-remesher-geometry-node/",
+   "tags": [
+    "blender",
+    "3d"
+   ],
+   "lead": "A UniEdge Remesher egy Geometry Nodes-alapú beállítás, amely egyenletes csúcssűrűséget hoz létre egy hálón. Alapot ad további procedurális Blender-munkafolyamatokhoz.",
+   "first_seen": "2026-12-03T05:04:04+00:00",
+   "img": "https://www.blendernation.com/wp-content/uploads/2026/11/1456x672_blendernation-800x450.png.webp"
+  },
   {
    "id": "yt-KIZwas7GFB4",
    "cat": "claude",

@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-02T17:04:10+00:00",
- "last_research": "2026-12-01",
+ "updated": "2026-12-03T05:04:04+00:00",
+ "last_research": "2026-12-03",
  "items": [
   {
    "id": "c-higgsfield-ai-contests-talent-contest",
@@ -664,6 +664,39 @@
    ],
    "lead": "AI-val készült film- vagy designmunkákat kell nevezni a nyolc kategória valamelyikébe (pl. divatfilm, narratív rövidfilm). A díj trófea, babér és milánói vetítés; készpénzdíj nincs megadva. Az utolsó határidő 2027. február 15.",
    "first_seen": "2026-12-01T05:03:30+00:00"
+  },
+  {
+   "id": "c-sapporo-ai-com-en",
+   "cat": "palyazat",
+   "title": "Sapporo International AI Film Festival (Sapporo AI Film Festival)",
+   "date": "2026-12-03",
+   "src": "Sapporo International AI Film Festival",
+   "url": "https://www.sapporo-ai.com/en/",
+   "deadline": "2027-03-31",
+   "elig": "ok",
+   "fee": "nincs megadva",
+   "tags": [
+    "ai-film",
+    "fesztivál"
+   ],
+   "lead": "AI-val készült, 3–15 perces, 16:9-es, bármilyen műfajú filmet várnak, a beadási határidő 2027. március 31., 23:59 JST. Díjak: Grand Prix, zsűridíj, szponzordíj, SAPPORO-díj, kiválósági elismerés. A nevezés a kiírás szerint decemberben nyílik.",
+   "first_seen": "2026-12-03T05:04:04+00:00"
+  },
+  {
+   "id": "c-blog-pixai-art-en-pixai-manga-contest-2026-submissions-open",
+   "cat": "palyazat",
+   "title": "PixAI Manga Contest 2026",
+   "date": "2026-12-03",
+   "src": "PixAI",
+   "url": "https://blog.pixai.art/en/pixai-manga-contest-2026-submissions-open/",
+   "deadline": "2026-12-18",
+   "elig": "check",
+   "fee": "nincs megadva",
+   "tags": [
+    "kép"
+   ],
+   "lead": "AI-eszközökkel készített mangát kell beadni a PixAI-n; a beküldés december 18., 23:59 JST-ig tart, az eredmény december 25-én jön. A forrás szerint csak kiválasztott alkotók nevezhetnek, a díjak és szavazási szabályok a hivatalos blogon vannak.",
+   "first_seen": "2026-12-03T05:04:04+00:00"
   }
  ]
 }
