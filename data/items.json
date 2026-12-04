@@ -1,8 +1,83 @@
 {
- "updated": "2026-12-03T17:04:49+00:00",
- "last_morning": "2026-12-03",
+ "updated": "2026-12-04T05:03:37+00:00",
+ "last_morning": "2026-12-04",
  "last_evening": "2026-12-03",
  "items": [
+  {
+   "id": "yt-kHgfBbZfyQE",
+   "cat": "claude",
+   "title": "How To Spot Real vs Fake Anime ~",
+   "date": "2026-12-03",
+   "src": "YouTube · Royal Skies",
+   "url": "https://www.youtube.com/watch?v=kHgfBbZfyQE",
+   "tags": [
+    "ai-film",
+    "video"
+   ],
+   "lead": "Négy tipikus hibát mutat be, amelyek miatt az AI-generált anime nem tűnik valódinak. A videó az AI-videós készítés minőségi szempontjaira fókuszál.",
+   "first_seen": "2026-12-04T05:03:37+00:00",
+   "yt": "kHgfBbZfyQE"
+  },
+  {
+   "id": "yt-_QJ8aieXeJc",
+   "cat": "comfy",
+   "title": "Seed Audio 1.5 by BytePlus is now in ComfyUI via Partner Nodes.",
+   "date": "2026-12-03",
+   "src": "YouTube · ComfyUI",
+   "url": "https://www.youtube.com/watch?v=_QJ8aieXeJc",
+   "tags": [
+    "comfyui",
+    "ai-film"
+   ],
+   "lead": "A BytePlus Seed Audio 1.5 partner node-ként elérhető ComfyUI-ban. Szövegből beszédet és zenét készít legfeljebb 6 perces hosszban, videóhoz szinkront és hangsávot, valamint stem-szétválasztást is kínál.",
+   "first_seen": "2026-12-04T05:03:37+00:00",
+   "yt": "_QJ8aieXeJc"
+  },
+  {
+   "id": "rss-www-blendernation-com-2026-12-03-tripod-invasion-3d-animated-short",
+   "cat": "3d",
+   "title": "Tripod Invasion: a new animated series from SottoZen",
+   "date": "2026-12-03",
+   "src": "BlenderNation",
+   "url": "https://www.blendernation.com/2026/12/03/tripod-invasion-3d-animated-short/",
+   "tags": [
+    "blender",
+    "3d"
+   ],
+   "lead": "SottoZen új animált rövidfilmje, a Tripod Invasion, teljes egészében Blenderben készült. Egy idegen invázióról szóló sorozat első epizódja.",
+   "first_seen": "2026-12-04T05:03:37+00:00",
+   "img": "https://www.blendernation.com/wp-content/uploads/2026/10/Blendernation-thumb-800x450.jpg.webp"
+  },
+  {
+   "id": "yt-HGYuTXaN-cQ",
+   "cat": "comfy",
+   "title": "Bria Upscale Exact by Bria AI is now in ComfyUI",
+   "date": "2026-12-03",
+   "src": "YouTube · ComfyUI",
+   "url": "https://www.youtube.com/watch?v=HGYuTXaN-cQ",
+   "tags": [
+    "comfyui",
+    "workflow"
+   ],
+   "lead": "A Bria Upscale Exact elérhető ComfyUI-ban. 4K, 8K és nagyobb felbontásra skáláz, legfeljebb 72 MP kimenettel, és az arcokat, szöveget és színeket az eredetihez híven őrzi.",
+   "first_seen": "2026-12-04T05:03:37+00:00",
+   "yt": "HGYuTXaN-cQ"
+  },
+  {
+   "id": "rss-www-blendernation-com-2026-12-03-verge3d-now-supports-gaussian-splatting",
+   "cat": "3d",
+   "title": "Verge3D Now Supports Gaussian Splatting",
+   "date": "2026-12-03",
+   "src": "BlenderNation",
+   "url": "https://www.blendernation.com/2026/12/03/verge3d-now-supports-gaussian-splatting/",
+   "tags": [
+    "blender",
+    "3d"
+   ],
+   "lead": "A Verge3D 4.14 Blenderhez készült webes 3D-eszköz, új funkciója a 3D Gaussian splatting támogatás. Emellett Shopify-integráció és a Blender 5.3 Switch node-jainak kezelése került bele.",
+   "first_seen": "2026-12-04T05:03:37+00:00",
+   "img": "https://www.blendernation.com/wp-content/uploads/2026/11/release_4_14_bnation-800x450.png.webp"
+  },
   {
    "id": "yt-eynuRYf54Sw",
    "cat": "comfy",
