@@ -1,8 +1,113 @@
 {
- "updated": "2026-12-04T05:03:37+00:00",
+ "updated": "2026-12-04T17:03:47+00:00",
  "last_morning": "2026-12-04",
- "last_evening": "2026-12-03",
+ "last_evening": "2026-12-04",
  "items": [
+  {
+   "id": "rss-blog-comfy-org-p-comfy-agent-is-now-available-in-desktop",
+   "cat": "comfy",
+   "title": "Comfy Agent is now available in Desktop",
+   "date": "2026-12-04",
+   "src": "ComfyUI blog",
+   "url": "https://blog.comfy.org/p/comfy-agent-is-now-available-in-desktop",
+   "tags": [
+    "comfyui",
+    "workflow"
+   ],
+   "lead": "A Comfy Agent mostantól a helyi ComfyUI Desktopban is elérhető. A leírás szerint a saját GPU-n és modelleken építi fel a workflow-t, futtatja, miközben az szerkeszthető marad, egyszerre legfeljebb öt workflow-n.",
+   "first_seen": "2026-12-04T17:03:47+00:00",
+   "img": "https://substack-post-media.s3.amazonaws.com/public/images/d830e0e8-e706-404f-af9f-829287aeb974_1920x1080.png"
+  },
+  {
+   "id": "rss-www-blender-org-news-blender-survey-2026-results",
+   "cat": "3d",
+   "title": "Blender Survey 2026: Results",
+   "date": "2026-12-04",
+   "src": "Blender",
+   "url": "https://www.blender.org/news/blender-survey-2026-results/",
+   "tags": [
+    "blender"
+   ],
+   "lead": "A Blender Foundation közzétette 2026-os éves felhasználói felmérésének eredményeit. A kérdőívre 144 ország és régió 6420 válaszolója reagált, a nyers adatok letölthetők.",
+   "first_seen": "2026-12-04T17:03:47+00:00",
+   "img": "https://www.blender.org/wp-content/uploads/2026/10/blender_survey_no_bg.png"
+  },
+  {
+   "id": "yt-VQX7zeW2gVU",
+   "cat": "comfy",
+   "title": "I can't believe these AI tools are FREE & LOCAL #1",
+   "date": "2026-12-04",
+   "src": "YouTube · Mickmumpitz",
+   "url": "https://www.youtube.com/watch?v=VQX7zeW2gVU",
+   "tags": [
+    "comfyui",
+    "vfx",
+    "3d"
+   ],
+   "lead": "Mickmumpitz új, ingyenes, helyi AI-hírműsorában egy 33 milliárd paraméteres képmodell szerepel, amely generál és szerkeszt, egy alkalmazás fotóból riggelt 3D-karaktert készít, és egy eszközzel a felvételre festhetők VFX-elemek.",
+   "first_seen": "2026-12-04T17:03:47+00:00",
+   "yt": "VQX7zeW2gVU"
+  },
+  {
+   "id": "yt-roehWdDDV9M",
+   "cat": "claude",
+   "title": "How to Lock In Consistent AI Characters with References (Artlist Academy x Curious Refuge)",
+   "date": "2026-12-04",
+   "src": "YouTube · Artlist",
+   "url": "https://www.youtube.com/watch?v=roehWdDDV9M",
+   "tags": [
+    "ai-film"
+   ],
+   "lead": "Caleb Ward, a Curious Refuge oktatója bemutatja, hogyan rögzíthetők szereplők, termékek és helyszínek újrahasználható referenciákkal, hogy egy AI-projekt minden felvétele egyezzen. A lecke az Artlist Academy-ben érhető el.",
+   "first_seen": "2026-12-04T17:03:47+00:00",
+   "yt": "roehWdDDV9M"
+  },
+  {
+   "id": "rss-www-blendernation-com-2026-12-04-geometry-node-lasers",
+   "cat": "3d",
+   "title": "Geometry Node Lasers",
+   "date": "2026-12-04",
+   "src": "BlenderNation",
+   "url": "https://www.blendernation.com/2026/12/04/geometry-node-lasers/",
+   "tags": [
+    "blender",
+    "3d",
+    "vfx"
+   ],
+   "lead": "CBaileyFilm bemutatja, hogyan lehet procedurális lézerrendszert építeni Blenderben geometriai csomópontokkal.",
+   "first_seen": "2026-12-04T17:03:47+00:00",
+   "img": "https://www.blendernation.com/wp-content/uploads/2026/11/Geo-Node-Lasers-Thumb-800x450.jpg.webp"
+  },
+  {
+   "id": "rss-www-blendernation-com-2026-12-04-2103-how-i-turn-mocap-into-production-ready-animation-in",
+   "cat": "3d",
+   "title": "“How I Turn Mocap Into Production-Ready Animation in Blender”",
+   "date": "2026-12-04",
+   "src": "BlenderNation",
+   "url": "https://www.blendernation.com/2026/12/04/2103-how-i-turn-mocap-into-production-ready-animation-in-blender/",
+   "tags": [
+    "blender",
+    "motion"
+   ],
+   "lead": "Brian Kouhi bemutatja, hogyan alakítja a nyers motion capture adatokat produkciós minőségű animációvá Blenderben.",
+   "first_seen": "2026-12-04T17:03:47+00:00",
+   "img": "https://www.blendernation.com/wp-content/uploads/2026/10/mocap-to-anim-thumb_06-800x450.jpeg.webp"
+  },
+  {
+   "id": "yt-33zRtJoeXX8",
+   "cat": "claude",
+   "title": "Your Holiday Video Is Missing THIS! NEW Exclusive AI Video Model (MAGI-2)",
+   "date": "2026-12-03",
+   "src": "YouTube · Vladimir Chopine [GeekatPlay]",
+   "url": "https://www.youtube.com/watch?v=33zRtJoeXX8",
+   "tags": [
+    "video",
+    "ai-film"
+   ],
+   "lead": "Egy AI videómodell (MAGI-2) használata karácsonyi családi videókártya készítésére, saját fotóból kiindulva, referenciaképekkel. A videó egyben szponzorált.",
+   "first_seen": "2026-12-04T17:03:47+00:00",
+   "yt": "33zRtJoeXX8"
+  },
   {
    "id": "yt-kHgfBbZfyQE",
    "cat": "claude",
