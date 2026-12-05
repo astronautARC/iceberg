@@ -1,8 +1,113 @@
 {
- "updated": "2026-12-05T05:03:38+00:00",
+ "updated": "2026-12-05T17:03:48+00:00",
  "last_morning": "2026-12-05",
- "last_evening": "2026-12-04",
+ "last_evening": "2026-12-05",
  "items": [
+  {
+   "id": "rss-www-blendernation-com-2026-12-05-there-is-more-to-lighting",
+   "cat": "3d",
+   "title": "There is more to lighting",
+   "date": "2026-12-05",
+   "src": "BlenderNation",
+   "url": "https://www.blendernation.com/2026/12/05/there-is-more-to-lighting/",
+   "tags": [
+    "blender",
+    "3d"
+   ],
+   "lead": "Jed Bradford a jelenetvilágítás szerepéről beszél Blenderben. Szerinte a geometria és a textúrázás mellett a szándékos világítás adja a kép érzelmi hatását.",
+   "first_seen": "2026-12-05T17:03:48+00:00",
+   "img": "https://www.blendernation.com/wp-content/uploads/2026/08/fianl_photo_comp-1-800x450.png.webp"
+  },
+  {
+   "id": "yt-9OCjtX42iVs",
+   "cat": "claude",
+   "title": "Master Higgsfield AI in 30 Minutes (Beginner Tutorial)",
+   "date": "2026-12-05",
+   "src": "YouTube · Higgsfield AI",
+   "url": "https://www.youtube.com/watch?v=9OCjtX42iVs",
+   "tags": [
+    "video",
+    "ai-film"
+   ],
+   "lead": "Kezdőknek szóló Higgsfield AI útmutató: az első AI-videóreklám elkészítése lépésről lépésre, a fiók létrehozásától a kész parfümreklámig.",
+   "first_seen": "2026-12-05T17:03:48+00:00",
+   "yt": "9OCjtX42iVs"
+  },
+  {
+   "id": "rss-www-blendernation-com-2026-12-05-mesh-saver-export-assets-directly-to-your-game-engine",
+   "cat": "3d",
+   "title": "Mesh Saver: Export assets directly to your game engine",
+   "date": "2026-12-05",
+   "src": "BlenderNation",
+   "url": "https://www.blendernation.com/2026/12/05/mesh-saver-export-assets-directly-to-your-game-engine/",
+   "tags": [
+    "blender",
+    "3d"
+   ],
+   "lead": "A Mesh Saver egy ingyenes Blender-bővítmény, amely minden hálót külön fájlba exportál egy kattintással, így a játékmotorok asset-igényeihez igazodik.",
+   "first_seen": "2026-12-05T17:03:48+00:00",
+   "img": "https://www.blendernation.com/wp-content/uploads/2026/11/mesh_saver-800x450.png.webp"
+  },
+  {
+   "id": "rss-www-blendernation-com-2026-12-05-realtime-lens-flares-in-blender-with-the-new-compositing",
+   "cat": "3d",
+   "title": "Realtime lens flares in Blender with the new Compositing and Effects tab",
+   "date": "2026-12-05",
+   "src": "BlenderNation",
+   "url": "https://www.blendernation.com/2026/12/05/realtime-lens-flares-in-blender-with-the-new-compositing-and-effects-tab/",
+   "tags": [
+    "blender",
+    "vfx"
+   ],
+   "lead": "Zach Reinhardt bemutatja, hogyan adhatunk valós idejű lencseflare-t Eevee-ben és Cycles-ben a Blender 5.3 új Compositing and Effects fülével, renderelés nélkül, élőben a viewportban.",
+   "first_seen": "2026-12-05T17:03:48+00:00",
+   "img": "https://www.blendernation.com/wp-content/uploads/2026/12/6k86qv.jpg"
+  },
+  {
+   "id": "rss-www-blendernation-com-2026-12-05-best-of-blender-artists-2026-49",
+   "cat": "3d",
+   "title": "Best of Blender Artists: 2026-49",
+   "date": "2026-12-05",
+   "src": "BlenderNation",
+   "url": "https://www.blendernation.com/2026/12/05/best-of-blender-artists-2026-49/",
+   "tags": [
+    "blender",
+    "3d"
+   ],
+   "lead": "A BlenderNation heti válogatása a Blender Artists fórumon megosztott legjobb munkákból.",
+   "first_seen": "2026-12-05T17:03:48+00:00",
+   "img": "https://www.blendernation.com/wp-content/uploads/2026/12/this-is-the-sinclair-zx-spectrum-1-800x450.jpg.webp"
+  },
+  {
+   "id": "rss-www-blendernation-com-2026-12-05-the-7-levels-of-rigging-explained",
+   "cat": "3d",
+   "title": "The 7 Levels of Rigging Explained",
+   "date": "2026-12-05",
+   "src": "BlenderNation",
+   "url": "https://www.blendernation.com/2026/12/05/the-7-levels-of-rigging-explained/",
+   "tags": [
+    "3d",
+    "motion"
+   ],
+   "lead": "A karakter-riggelés hét komplexitási szintje, a kezdő rigektől a Pixar-szintű rigekig.",
+   "first_seen": "2026-12-05T17:03:48+00:00",
+   "img": "https://www.blendernation.com/wp-content/uploads/2026/11/download-800x450.jpg.webp"
+  },
+  {
+   "id": "yt-inSGn8x9aFU",
+   "cat": "claude",
+   "title": "How To REALLY Save Credits - (480p UPSCALE)",
+   "date": "2026-12-04",
+   "src": "YouTube · Royal Skies",
+   "url": "https://www.youtube.com/watch?v=inSGn8x9aFU",
+   "tags": [
+    "video",
+    "ai-film"
+   ],
+   "lead": "Útmutató 480p-s videók felskálázásához, a cím szerint a kreditek takarékos felhasználásával. A leírás része Higgsfield-ajánlólink.",
+   "first_seen": "2026-12-05T17:03:48+00:00",
+   "yt": "inSGn8x9aFU"
+  },
   {
    "id": "yt-io09xKsBDQc",
    "cat": "comfy",
