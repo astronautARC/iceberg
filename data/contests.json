@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-04T17:03:47+00:00",
- "last_research": "2026-12-03",
+ "updated": "2026-12-05T05:03:38+00:00",
+ "last_research": "2026-12-05",
  "items": [
   {
    "id": "c-higgsfield-ai-contests-talent-contest",
@@ -697,6 +697,77 @@
    ],
    "lead": "AI-eszközökkel készített mangát kell beadni a PixAI-n; a beküldés december 18., 23:59 JST-ig tart, az eredmény december 25-én jön. A forrás szerint csak kiválasztott alkotók nevezhetnek, a díjak és szavazási szabályok a hivatalos blogon vannak.",
    "first_seen": "2026-12-03T05:04:04+00:00"
+  },
+  {
+   "id": "c-tfg-hu-hirek-foto-es-videopalyazat",
+   "cat": "palyazat",
+   "title": "Fotó- és videópályázat (AI-használat megengedett)",
+   "date": "2026-12-05",
+   "src": "TFG (tfg.hu)",
+   "url": "https://tfg.hu/hirek/foto-es-videopalyazat",
+   "deadline": "2026-12-15",
+   "elig": "hu",
+   "fee": "nincs megadva",
+   "tags": [
+    "magyar",
+    "kép",
+    "ai-film"
+   ],
+   "lead": "Magyar fotó- és videópálya, ahol a mesterséges intelligencia használata megengedett, de a beküldéskor jelezni kell, milyen módon használták. Az e-mailben osztályt is meg kell adni, a díjakról a forrás nem szól.",
+   "first_seen": "2026-12-05T05:03:38+00:00"
+  },
+  {
+   "id": "c-filmmakers-festhome-com-en-festival-10535-1",
+   "cat": "palyazat",
+   "title": "IA Play International Film Festival – Madrid (100% AI szekció)",
+   "date": "2026-12-05",
+   "src": "IA Play International Film Festival",
+   "url": "https://filmmakers.festhome.com/en/festival/10535/1",
+   "deadline": "2027-01-01",
+   "elig": "ok",
+   "fee": "nincs megadva",
+   "tags": [
+    "ai-film",
+    "fesztivál",
+    "pénzdíj"
+   ],
+   "lead": "Teljesen MI-vel készült fikciós, dokumentumfilm- vagy kísérleti rövidfilm, a kiírás szerint a világ minden részéről nevezhető. A díjalap 1200 euró, a jelentkezés határideje 2027. január 1.",
+   "first_seen": "2026-12-05T05:03:38+00:00"
+  },
+  {
+   "id": "c-theailiveshow-com-events",
+   "cat": "palyazat",
+   "title": "Hollywood AI Short Film Awards (HASFA) 2027",
+   "date": "2026-12-05",
+   "src": "HASFA",
+   "url": "https://theailiveshow.com/events",
+   "deadline": "2027-01-11",
+   "elig": "check",
+   "fee": "nincs megadva",
+   "tags": [
+    "ai-film",
+    "animáció",
+    "pénzdíj"
+   ],
+   "lead": "MI-vel készült rövidfilm, animáció, dokumentumfilm vagy zenei videó nevezhető. A forrás 2750 dolláros készpénzdíjat említ, a végső határidő 2027. január 11., a nevezési feltételek a hivatalos kiírásban ellenőrizendők.",
+   "first_seen": "2026-12-05T05:03:38+00:00"
+  },
+  {
+   "id": "c-screenweaver-ai-ai-film-festivals",
+   "cat": "palyazat",
+   "title": "Hong Kong AI International Film Festival 2027",
+   "date": "2026-12-05",
+   "src": "Hong Kong AI International Film Festival",
+   "url": "https://www.screenweaver.ai/ai-film-festivals",
+   "deadline": "2027-03-01",
+   "elig": "ok",
+   "fee": "nincs megadva",
+   "tags": [
+    "ai-film",
+    "fesztivál"
+   ],
+   "lead": "MI-s film nevezhető, a feltétel szerint 2026. augusztus 1. után készült munkák vehetők figyelembe, és a kiírás világszerte nyitott. A nevezési határidő 2027. március 1.",
+   "first_seen": "2026-12-05T05:03:38+00:00"
   }
  ]
 }

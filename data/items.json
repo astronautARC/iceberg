@@ -1,8 +1,52 @@
 {
- "updated": "2026-12-04T17:03:47+00:00",
- "last_morning": "2026-12-04",
+ "updated": "2026-12-05T05:03:38+00:00",
+ "last_morning": "2026-12-05",
  "last_evening": "2026-12-04",
  "items": [
+  {
+   "id": "yt-io09xKsBDQc",
+   "cat": "comfy",
+   "title": "FREE Local AI: Any Image to VECTOR - Baidu Unlimited SVG Guide",
+   "date": "2026-12-04",
+   "src": "YouTube · Olivio Sarikas",
+   "url": "https://www.youtube.com/watch?v=io09xKsBDQc",
+   "tags": [
+    "comfyui",
+    "workflow"
+   ],
+   "lead": "A Baidu Unlimited-SVG nyílt modellel képekből szerkeszthető SVG vektorfájl készíthető ComfyUI-ban, helyi futtatással. A videó a telepítést, a modellfájlt és a fontos beállításokat mutatja be.",
+   "first_seen": "2026-12-05T05:03:38+00:00",
+   "yt": "io09xKsBDQc"
+  },
+  {
+   "id": "yt-cU9O5QRBmxQ",
+   "cat": "claude",
+   "title": "$1,000,000 Higgsfield Talent Contest Results Announcement (2026)",
+   "date": "2026-12-04",
+   "src": "YouTube · Higgsfield AI",
+   "url": "https://www.youtube.com/watch?v=cU9O5QRBmxQ",
+   "tags": [
+    "ai-film"
+   ],
+   "lead": "A Higgsfield AI-filmes versenyének eredményei: több mint 3000 AI-film érkezett két hét alatt, a 20 nyertes összesen 1 millió dollár díjat oszt meg.",
+   "first_seen": "2026-12-05T05:03:38+00:00",
+   "yt": "cU9O5QRBmxQ"
+  },
+  {
+   "id": "rss-www-blendernation-com-2026-12-04-rainbow-glass-in-blender-5-3-the-new-dispersion-slider-in",
+   "cat": "3d",
+   "title": "Rainbow glass in Blender 5.3: the new Dispersion slider in Principled BSDF",
+   "date": "2026-12-04",
+   "src": "BlenderNation",
+   "url": "https://www.blendernation.com/2026/12/04/rainbow-glass-in-blender-5-3-the-new-dispersion-slider-in-principled-bsdf/",
+   "tags": [
+    "blender",
+    "3d"
+   ],
+   "lead": "A Blender 5.3 Principled BSDF csomópontjába új Dispersion csúszka került, amellyel az üveg és drágakövek a fényt spektrumra bonthatják csomócsavarok nélkül.",
+   "first_seen": "2026-12-05T05:03:38+00:00",
+   "img": "https://www.blendernation.com/wp-content/uploads/2026/12/opt-2-rainbow-0m30-800x450.jpg.webp"
+  },
   {
    "id": "rss-blog-comfy-org-p-comfy-agent-is-now-available-in-desktop",
    "cat": "comfy",
