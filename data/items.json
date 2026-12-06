@@ -1,8 +1,23 @@
 {
- "updated": "2026-12-05T17:03:48+00:00",
- "last_morning": "2026-12-05",
+ "updated": "2026-12-06T05:03:33+00:00",
+ "last_morning": "2026-12-06",
  "last_evening": "2026-12-05",
  "items": [
+  {
+   "id": "rss-www-blendernation-com-2026-12-05-fixing-ugly-deformations-with-corrective-bones-in-blender",
+   "cat": "3d",
+   "title": "Fixing ugly deformations with corrective bones in Blender and Rigify",
+   "date": "2026-12-05",
+   "src": "BlenderNation",
+   "url": "https://www.blendernation.com/2026/12/05/fixing-ugly-deformations-with-corrective-bones-in-blender-and-rigify/",
+   "tags": [
+    "blender",
+    "3d"
+   ],
+   "lead": "Pierrick Picaut bemutatja, hogyan akadályozzák a korrekciós csontok, hogy ujjak, könyökök és térdek hajlításkor összeessenek, és hogyan építhetők be a Rigify meta rigbe minden karakterhez.",
+   "first_seen": "2026-12-06T05:03:33+00:00",
+   "img": "https://www.blendernation.com/wp-content/uploads/2026/12/featured-hand-1600-800x450.jpg.webp"
+  },
   {
    "id": "rss-www-blendernation-com-2026-12-05-there-is-more-to-lighting",
    "cat": "3d",
