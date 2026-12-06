@@ -1,8 +1,68 @@
 {
- "updated": "2026-12-06T05:03:33+00:00",
+ "updated": "2026-12-06T17:03:38+00:00",
  "last_morning": "2026-12-06",
- "last_evening": "2026-12-05",
+ "last_evening": "2026-12-06",
  "items": [
+  {
+   "id": "yt-OG9lvASAAes",
+   "cat": "comfy",
+   "title": "ComfyUI Can Now Build Entire Websites! Free, Local AI, One Prompt",
+   "date": "2026-12-06",
+   "src": "YouTube · Vladimir Chopine [GeekatPlay]",
+   "url": "https://www.youtube.com/watch?v=OG9lvASAAes",
+   "tags": [
+    "comfyui",
+    "workflow"
+   ],
+   "lead": "Ingyenes, nyílt forráskódú, ComfyUI-alapú AI weboldal-készítő, amely egyetlen szövegprompttal képeket, logót, videót és animációt is tartalmazó oldalt épít. A teljes folyamat helyben futtatható.",
+   "first_seen": "2026-12-06T17:03:38+00:00",
+   "yt": "OG9lvASAAes"
+  },
+  {
+   "id": "rss-www-blendernation-com-2026-12-06-cg-general-a-diagnostic-add-on-that-finds-whats-wrong-wit",
+   "cat": "3d",
+   "title": "CG General: a diagnostic add-on that finds what’s wrong with your scene before you render it",
+   "date": "2026-12-06",
+   "src": "BlenderNation",
+   "url": "https://www.blendernation.com/2026/12/06/cg-general-a-diagnostic-add-on-that-finds-whats-wrong-with-your-scene-before-you-render-it/",
+   "tags": [
+    "blender",
+    "3d"
+   ],
+   "lead": "CG General néven futó Blender-bővítmény, amely renderelés előtt ellenőrzi a jelenetet, és jelzi a problémákat. A javításokat a felhasználóra bízza, a jelenetet nem módosítja.",
+   "first_seen": "2026-12-06T17:03:38+00:00",
+   "img": "https://www.blendernation.com/wp-content/uploads/2026/08/CG-General-Render2-800x450.png.webp"
+  },
+  {
+   "id": "rss-www-blendernation-com-2026-12-06-how-to-make-your-first-3d-character-in-blender",
+   "cat": "3d",
+   "title": "How to make your first 3D character in Blender",
+   "date": "2026-12-06",
+   "src": "BlenderNation",
+   "url": "https://www.blendernation.com/2026/12/06/how-to-make-your-first-3d-character-in-blender/",
+   "tags": [
+    "blender",
+    "3d"
+   ],
+   "lead": "Keelan Jon tízperces, követhető bemutatóban egy alacsony poligonszámú űrlovagot épít az alapkockából Blenderben. Kezdőknek készült.",
+   "first_seen": "2026-12-06T17:03:38+00:00",
+   "img": "https://www.blendernation.com/wp-content/uploads/2026/12/frame-10m10-final-render-800x450.jpg.webp"
+  },
+  {
+   "id": "rss-www-blendernation-com-2026-12-06-lodsmith-local-low-poly-game-props-from-json-recipes",
+   "cat": "3d",
+   "title": "lodsmith: local low-poly game props from JSON recipes",
+   "date": "2026-12-06",
+   "src": "BlenderNation",
+   "url": "https://www.blendernation.com/2026/12/06/lodsmith-local-low-poly-game-props-from-json-recipes/",
+   "tags": [
+    "blender",
+    "3d"
+   ],
+   "lead": "Ingyenes, Apache-2.0 licencű Blender-bővítmény, amely JSON receptek alapján helyben készít alacsony poligonszámú indie játékkellékeket.",
+   "first_seen": "2026-12-06T17:03:38+00:00",
+   "img": "https://www.blendernation.com/wp-content/uploads/2026/09/blendernation-hero-800x450.png.webp"
+  },
   {
    "id": "rss-www-blendernation-com-2026-12-05-fixing-ugly-deformations-with-corrective-bones-in-blender",
    "cat": "3d",
@@ -107,6 +167,21 @@
    "lead": "A karakter-riggelés hét komplexitási szintje, a kezdő rigektől a Pixar-szintű rigekig.",
    "first_seen": "2026-12-05T17:03:48+00:00",
    "img": "https://www.blendernation.com/wp-content/uploads/2026/11/download-800x450.jpg.webp"
+  },
+  {
+   "id": "yt-sAo4Ind8REw",
+   "cat": "claude",
+   "title": "The Only 4 Ways to Make Money with AI in 2027 (For Beginners)",
+   "date": "2026-12-04",
+   "src": "YouTube · Sanji Nai-Chien",
+   "url": "https://www.youtube.com/watch?v=sAo4Ind8REw",
+   "tags": [
+    "video",
+    "ai-film"
+   ],
+   "lead": "Négy AI-alapú üzleti modellt mutat be: márkáknak szóló AI videóreklámok, fotó- és videóátalakítás helyi vállalkozásoknak, TikTok Shop termékvideók és faceless YouTube-csatornák. A demók Higgsfield AI-t használnak.",
+   "first_seen": "2026-12-06T17:03:38+00:00",
+   "yt": "sAo4Ind8REw"
   },
   {
    "id": "yt-inSGn8x9aFU",
@@ -769,6 +844,22 @@
    "lead": "Többvágásos AI-videók arcjavítása ComfyUI-ban: a workflow jelenetdetektálással, vágásonkénti dinamikus kivágással és egységes karakterhorgonyzással kezeli a távoli és közeli arcokat.",
    "first_seen": "2026-12-01T17:03:59+00:00",
    "yt": "0zWMWPgyI4Y"
+  },
+  {
+   "id": "yt-s7PLMG_CKX8",
+   "cat": "claude",
+   "title": "My Secret Skill that Starts Creative Projects FAST with AI",
+   "date": "2026-11-30",
+   "src": "YouTube · MattVidPro",
+   "url": "https://www.youtube.com/watch?v=s7PLMG_CKX8",
+   "tags": [
+    "claude",
+    "skill",
+    "workflow"
+   ],
+   "lead": "Ingyenesen letölthető Foreman nevű Claude-skill, amely egy vezető modellből tervezőt csinál olcsóbb segédmodellekkel. A szerző ezzel irányított AI-ügynököket egy játék elkészítéséhez, és három tesztkörön keresztül javította a jegyzeteit.",
+   "first_seen": "2026-12-06T17:03:38+00:00",
+   "yt": "s7PLMG_CKX8"
   },
   {
    "id": "yt-XAVciuSRUa0",
