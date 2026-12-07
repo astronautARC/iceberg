@@ -1,8 +1,23 @@
 {
- "updated": "2026-12-06T17:03:38+00:00",
- "last_morning": "2026-12-06",
+ "updated": "2026-12-07T05:03:53+00:00",
+ "last_morning": "2026-12-07",
  "last_evening": "2026-12-06",
  "items": [
+  {
+   "id": "rss-www-blendernation-com-2026-12-06-simpler-a-free-open-source-rendering-app-built-on-blender",
+   "cat": "3d",
+   "title": "Simpler: a free, open-source rendering app built on Blender and Cycles",
+   "date": "2026-12-06",
+   "src": "BlenderNation",
+   "url": "https://www.blendernation.com/2026/12/06/simpler-a-free-open-source-rendering-app-built-on-blender-and-cycles/",
+   "tags": [
+    "blender",
+    "3d"
+   ],
+   "lead": "Ingyenes, GPL-licencelt Windows-alkalmazás, amely a Blender 5.2 és a Cycles renderelőre épül. Egyszerűbb felülettel fotórealisztikus építészeti, belsőépítészeti és tájképek készítésére szolgál.",
+   "first_seen": "2026-12-07T05:03:53+00:00",
+   "img": "https://www.blendernation.com/wp-content/uploads/2026/12/simpler-blendernation-cattedrale-1456x672-1-800x450.jpg.webp"
+  },
   {
    "id": "yt-OG9lvASAAes",
    "cat": "comfy",

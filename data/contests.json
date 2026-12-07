@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-06T17:03:38+00:00",
- "last_research": "2026-12-05",
+ "updated": "2026-12-07T05:03:53+00:00",
+ "last_research": "2026-12-07",
  "items": [
   {
    "id": "c-higgsfield-ai-contests-talent-contest",
@@ -768,6 +768,58 @@
    ],
    "lead": "MI-s film nevezhető, a feltétel szerint 2026. augusztus 1. után készült munkák vehetők figyelembe, és a kiírás világszerte nyitott. A nevezési határidő 2027. március 1.",
    "first_seen": "2026-12-05T05:03:38+00:00"
+  },
+  {
+   "id": "c-turquoiseaiff-com",
+   "cat": "palyazat",
+   "title": "Turquoise International AI Film Festival (Turkuaz) 2027",
+   "date": "2026-12-07",
+   "src": "Turquoise AI Film Festival (Ankara)",
+   "url": "https://turquoiseaiff.com/",
+   "deadline": "2026-12-10",
+   "elig": "check",
+   "fee": "nincs megadva",
+   "tags": [
+    "ai-film",
+    "fesztivál"
+   ],
+   "lead": "AI-rövidfilmek, reklámok és klipek nevezhetők FilmFreeway-en. A hivatalos oldal 2026. december 10-ét ír nyitott felhívásként, egy aggregátor viszont november 30-át és január 20-át említ, ezért nevezés előtt ellenőrizd.",
+   "first_seen": "2026-12-07T05:03:53+00:00"
+  },
+  {
+   "id": "c-filmfreeway-com-aifilmfestival",
+   "cat": "palyazat",
+   "title": "Ai Film Festival – Best Ai Short Film (2027)",
+   "date": "2026-12-07",
+   "src": "Ai Film Festival (FilmFreeway)",
+   "url": "https://filmfreeway.com/AifilmFestival",
+   "deadline": "2027-01-21",
+   "elig": "ok",
+   "fee": "nincs megadva",
+   "tags": [
+    "ai-film",
+    "fesztivál",
+    "pénzdíj"
+   ],
+   "lead": "Eredeti forgatókönyvű, 1–10 perces AI-rövidfilm, amelyben a jelenetek AI-generált képkockákból állnak. A díj 300 USD és a nevezési díj összegének visszatérítése, plusz babérkoszorú.",
+   "first_seen": "2026-12-07T05:03:53+00:00"
+  },
+  {
+   "id": "c-filmfreeway-com-chicagoaifilmfestival",
+   "cat": "palyazat",
+   "title": "Chicago AI Film Festival 2027",
+   "date": "2026-12-07",
+   "src": "Playground Pastime / The Referral Store, LLC",
+   "url": "https://filmfreeway.com/ChicagoAiFilmFestival",
+   "deadline": "2027-01-31",
+   "elig": "check",
+   "fee": "45 USD (2026. december 31-ig ingyenes)",
+   "tags": [
+    "ai-film",
+    "fesztivál"
+   ],
+   "lead": "Rövid és hosszú AI-filmek, trailerek, klipek és mikro-sorozatok nevezhetők, AI-eszközökkel készítve. A nevezés a 2026. december 31-ig ingyenes ablak után 45 USD, a határidő 2027. január 31. A linkelt FilmFreeway-oldal régi, 2025-ös adatokat mutat, ezért a díjakat és a jogosultságot ellenőrizd.",
+   "first_seen": "2026-12-07T05:03:53+00:00"
   }
  ]
 }
