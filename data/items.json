@@ -1,8 +1,144 @@
 {
- "updated": "2026-12-07T05:03:53+00:00",
+ "updated": "2026-12-07T17:03:52+00:00",
  "last_morning": "2026-12-07",
- "last_evening": "2026-12-06",
+ "last_evening": "2026-12-07",
  "items": [
+  {
+   "id": "yt-BPklsxIzp14",
+   "cat": "claude",
+   "title": "HappyWan vs Seedance: I Made a $500 Commercial in 45 Seconds (New AI King?)",
+   "date": "2026-12-07",
+   "src": "YouTube · Sanji Nai-Chien",
+   "url": "https://www.youtube.com/watch?v=BPklsxIzp14",
+   "tags": [
+    "video",
+    "ai-film",
+    "claude",
+    "skill"
+   ],
+   "lead": "Egy 45 másodperces reklámfilm készítése egyetlen promptból HappyWan modellel a Higgsfield Cinema Studióban, Claude-dal írt promptokkal, ingyenes Claude skill-lel.",
+   "first_seen": "2026-12-07T17:03:52+00:00",
+   "yt": "BPklsxIzp14"
+  },
+  {
+   "id": "yt-xyGFTqj99qs",
+   "cat": "3d",
+   "title": "We Shouldn't Be Showing You This... New Cargo Tools Coming Soon",
+   "date": "2026-12-07",
+   "src": "YouTube · Greyscalegorilla",
+   "url": "https://www.youtube.com/watch?v=xyGFTqj99qs",
+   "tags": [
+    "3d"
+   ],
+   "lead": "A Greyscalegorilla közelgő Cargo-újdonságait mutatja be, köztük a saját modellek, anyagok, HDRI-k és képek helyi asset-kezelését a Cargo könyvtárával együtt.",
+   "first_seen": "2026-12-07T17:03:52+00:00",
+   "yt": "xyGFTqj99qs"
+  },
+  {
+   "id": "yt-ELwBuZq2dbo",
+   "cat": "claude",
+   "title": "The Wildest AI Film Trailer You'll See Today: Terminator Dragon (HappyWan)",
+   "date": "2026-12-07",
+   "src": "YouTube · Theoretically Media",
+   "url": "https://www.youtube.com/watch?v=ELwBuZq2dbo",
+   "tags": [
+    "video",
+    "ai-film"
+   ],
+   "lead": "Alternatív idősíkú, 1984-es Terminator-előzetes HappyWan modellel, 35 mm-es, filmszerű hangulattal és AI-val generált jelenetekkel.",
+   "first_seen": "2026-12-07T17:03:52+00:00",
+   "yt": "ELwBuZq2dbo"
+  },
+  {
+   "id": "yt-u5Yb-ekL3hw",
+   "cat": "claude",
+   "title": "This Newest AI Model Makes 45-Second Videos in One Shot (HappyWan)",
+   "date": "2026-12-07",
+   "src": "YouTube · Higgsfield AI",
+   "url": "https://www.youtube.com/watch?v=u5Yb-ekL3hw",
+   "tags": [
+    "video",
+    "ai-film"
+   ],
+   "lead": "A HappyWan modell tesztje 45 másodperces 1080p videókkal: szörnyharc, previz-videó, egyplánszos kameramozgás, dialógus és reklám. Ára 2,5-szer kedvezőbb a Seedance 2.5-nél.",
+   "first_seen": "2026-12-07T17:03:52+00:00",
+   "yt": "u5Yb-ekL3hw"
+  },
+  {
+   "id": "yt-e8iGtUBlxjo",
+   "cat": "comfy",
+   "title": "Tela on MiniMax H3: I Tested, Is It Worth Dropping ComfyUI?",
+   "date": "2026-12-07",
+   "src": "YouTube · Benji’s AI Playground",
+   "url": "https://www.youtube.com/watch?v=e8iGtUBlxjo",
+   "tags": [
+    "h3",
+    "comfyui"
+   ],
+   "lead": "A Tela inference motor és a ComfyUI összevetése ugyanazokon a MiniMax H3 jeleneteken: a Tela gyors és kevés VRAM-ot igényel, de a 4 bites súlyoknak ára van.",
+   "first_seen": "2026-12-07T17:03:52+00:00",
+   "yt": "e8iGtUBlxjo"
+  },
+  {
+   "id": "rss-www-blender-org-user-stories-customised-blender-workflow-for-game-assets-at-arrowhead",
+   "cat": "3d",
+   "title": "Customised Blender Workflow for Game Assets at Arrowhead",
+   "date": "2026-12-07",
+   "src": "Blender",
+   "url": "https://www.blender.org/user-stories/customised-blender-workflow-for-game-assets-at-arrowhead/",
+   "tags": [
+    "blender",
+    "3d"
+   ],
+   "lead": "Az Arrowhead Game Studios koncepciótervezője bemutatja, hogyan használja testreszabott Blender-munkafolyamatát a Helldivers 2 kulcsvizuáljainak és játékasseteinek készítéséhez.",
+   "first_seen": "2026-12-07T17:03:52+00:00",
+   "img": "https://www.blender.org/wp-content/uploads/2026/12/arrowhead_poster-1280x720.webp"
+  },
+  {
+   "id": "yt-_8lsfqGGHjs",
+   "cat": "3d",
+   "title": "FREE VDB Plugin for After Effects + AE Turbo Mode?! | Motion Mondays",
+   "date": "2026-12-07",
+   "src": "YouTube · School of Motion",
+   "url": "https://www.youtube.com/watch?v=_8lsfqGGHjs",
+   "tags": [
+    "vfx",
+    "motion"
+   ],
+   "lead": "Ingyenes VDB-plugin After Effectshez 3D füst és robbanás újravilágításához, valamint AE Turbo Mode teszt és LTX AI-videós CG-objektum-illesztés a jelenet fényviszonyaihoz.",
+   "first_seen": "2026-12-07T17:03:52+00:00",
+   "yt": "_8lsfqGGHjs"
+  },
+  {
+   "id": "rss-www-blendernation-com-2026-12-07-octorig-studio-an-open-source-unirig-blender-toolkit-for",
+   "cat": "3d",
+   "title": "OctoRig Studio: an open-source UniRig + Blender toolkit for body and facial character animation",
+   "date": "2026-12-07",
+   "src": "BlenderNation",
+   "url": "https://www.blendernation.com/2026/12/07/octorig-studio-an-open-source-unirig-blender-toolkit-for-body-and-facial-character-animation/",
+   "tags": [
+    "blender",
+    "3d"
+   ],
+   "lead": "Az OctoRig Studio nyílt forráskódú, helyi Blender-eszközkészlet, amely a UniRig-re épül: karakterek csontozása és szerkeszthető test- és arcanimáció készítése.",
+   "first_seen": "2026-12-07T17:03:52+00:00",
+   "img": "https://www.blendernation.com/wp-content/uploads/2026/11/blendernation-octorig-1456x672-1-800x450.jpg.webp"
+  },
+  {
+   "id": "rss-www-blendernation-com-2026-12-07-hdris-for-complete-beginners",
+   "cat": "3d",
+   "title": "HDRIs for complete beginners",
+   "date": "2026-12-07",
+   "src": "BlenderNation",
+   "url": "https://www.blendernation.com/2026/12/07/hdris-for-complete-beginners/",
+   "tags": [
+    "blender",
+    "3d"
+   ],
+   "lead": "Jamie Dunbar kezdőknek mutatja be, hogyan állítható be a leggyorsabb és legegyszerűbb világítás Blenderben HDRI-képek segítségével.",
+   "first_seen": "2026-12-07T17:03:52+00:00",
+   "img": "https://www.blendernation.com/wp-content/uploads/2026/12/HDRIsForCompleteBeginners_thumbnail_BN_01-800x450.jpg.webp"
+  },
   {
    "id": "rss-www-blendernation-com-2026-12-06-simpler-a-free-open-source-rendering-app-built-on-blender",
    "cat": "3d",
