@@ -1,8 +1,98 @@
 {
- "updated": "2026-12-07T17:03:52+00:00",
- "last_morning": "2026-12-07",
+ "updated": "2026-12-08T04:56:24+00:00",
+ "last_morning": "2026-12-08",
  "last_evening": "2026-12-07",
  "items": [
+  {
+   "id": "yt-LzZHppaxv9c",
+   "cat": "comfy",
+   "title": "ComfyUI Agent: Build Workflows & Custom Nodes with AI (Runs Locally)",
+   "date": "2026-12-08",
+   "src": "YouTube · ComfyUI",
+   "url": "https://www.youtube.com/watch?v=LzZHppaxv9c",
+   "tags": [
+    "comfyui",
+    "workflow"
+   ],
+   "lead": "A ComfyUI Agent mostantól helyben, a ComfyUI Desktopban fut. Leírás alapján felépíti a workflow-t a vásznon, lefuttatja, és saját custom node-okat ír, a helyi GPU-hoz és modellekhez férve.",
+   "first_seen": "2026-12-08T04:56:24+00:00",
+   "yt": "LzZHppaxv9c"
+  },
+  {
+   "id": "yt-GU2fVpoCTKQ",
+   "cat": "claude",
+   "title": "New AI Video Model Happy Wan (The Test Seedance 2.5 Can't Run)",
+   "date": "2026-12-08",
+   "src": "YouTube · Teacher's Tech",
+   "url": "https://www.youtube.com/watch?v=GU2fVpoCTKQ",
+   "tags": [
+    "video",
+    "ai-film"
+   ],
+   "lead": "A Higgsfield új, HappyWan nevű videómodellje legfeljebb 45 másodperces klipeket készít, és a leírás szerint kevesebbe kerül, mint a Seedance 2.5 fele. A szerző azonos promptokkal teszteli a két modellt.",
+   "first_seen": "2026-12-08T04:56:24+00:00",
+   "yt": "GU2fVpoCTKQ"
+  },
+  {
+   "id": "yt-gns4peZBGD8",
+   "cat": "claude",
+   "title": "How To Generate CONSISTENT Environments~",
+   "date": "2026-12-07",
+   "src": "YouTube · Royal Skies",
+   "url": "https://www.youtube.com/watch?v=gns4peZBGD8",
+   "tags": [
+    "ai-film",
+    "video"
+   ],
+   "lead": "Bemutató arról, hogyan lehet konzisztens környezeteket generálni a SeedDance 2.5 modellel a Higgsfield platformon. A leírás részletes lépéseket nem tartalmaz.",
+   "first_seen": "2026-12-08T04:56:24+00:00",
+   "yt": "gns4peZBGD8"
+  },
+  {
+   "id": "yt-B2e6hsOx9Yc",
+   "cat": "claude",
+   "title": "HappyWan: 4x Cheaper Than Seedance 2.5 and it's BETTER!?",
+   "date": "2026-12-07",
+   "src": "YouTube · MattVidPro",
+   "url": "https://www.youtube.com/watch?v=B2e6hsOx9Yc",
+   "tags": [
+    "video",
+    "ai-film"
+   ],
+   "lead": "A MattVidPro összeveti az Alibaba HappyWan modelljét a Seedance 2.5-tel Runwayben, saját arc- és hanghivatkozásokkal, azonos promptokon. Kitér a 10 másodperces, 720p-s árazásra is.",
+   "first_seen": "2026-12-08T04:56:24+00:00",
+   "yt": "B2e6hsOx9Yc"
+  },
+  {
+   "id": "rss-www-blendernation-com-2026-12-07-fyr-baker-high-to-low-poly-texture-baking-inside-blender",
+   "cat": "3d",
+   "title": "Fyr Baker: high to low poly texture baking inside Blender",
+   "date": "2026-12-07",
+   "src": "BlenderNation",
+   "url": "https://www.blendernation.com/2026/12/07/fyr-baker-high-to-low-poly-texture-baking-inside-blender/",
+   "tags": [
+    "blender",
+    "vfx"
+   ],
+   "lead": "A Fyr Baker 1.2.5-ös verziójú Blender-bővítmény a magas poligonszámú modell részleteit alacsony poligonszámú textúrákba sütteti. Fejlesztője, Marcus Rasmussen áttekinti a funkciókat.",
+   "first_seen": "2026-12-08T04:56:24+00:00",
+   "img": "https://www.blendernation.com/wp-content/uploads/2026/11/blendernation_header-800x450.jpg.webp"
+  },
+  {
+   "id": "rss-www-blendernation-com-2026-12-07-smartundo-undo-only-whats-selected",
+   "cat": "3d",
+   "title": "SmartUndo+: Undo Only What’s Selected",
+   "date": "2026-12-07",
+   "src": "BlenderNation",
+   "url": "https://www.blendernation.com/2026/12/07/smartundo-undo-only-whats-selected/",
+   "tags": [
+    "blender",
+    "3d"
+   ],
+   "lead": "A SmartUndo+ Blender-bővítmény csak a kijelölt elemek műveletét vonja vissza, így egy visszavonási lépés nem törli az összes előző változtatást.",
+   "first_seen": "2026-12-08T04:56:24+00:00",
+   "img": "https://www.blendernation.com/wp-content/uploads/2026/08/bn_final-800x450.png.webp"
+  },
   {
    "id": "yt-BPklsxIzp14",
    "cat": "claude",
