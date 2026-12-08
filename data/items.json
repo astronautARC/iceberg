@@ -1,8 +1,68 @@
 {
- "updated": "2026-12-08T04:56:24+00:00",
+ "updated": "2026-12-08T17:03:44+00:00",
  "last_morning": "2026-12-08",
- "last_evening": "2026-12-07",
+ "last_evening": "2026-12-08",
  "items": [
+  {
+   "id": "yt-Q50MWrECYSk",
+   "cat": "3d",
+   "title": "I Tested Qwen4 35B A3B vs. ChatGPT's CHEAPEST Model on 3D Blender Tasks",
+   "date": "2026-12-08",
+   "src": "YouTube · AsapGuide",
+   "url": "https://www.youtube.com/watch?v=Q50MWrECYSk",
+   "tags": [
+    "blender",
+    "3d"
+   ],
+   "lead": "A helyben futtatható Qwen4 35B A3B és a ChatGPT legolcsóbb modellje Blender-feladatokban: referenciaképek 3D-s újrateremtése és egy realisztikus süti modellezése.",
+   "first_seen": "2026-12-08T17:03:44+00:00",
+   "yt": "Q50MWrECYSk"
+  },
+  {
+   "id": "yt-1WreCBeFDVU",
+   "cat": "comfy",
+   "title": "900 Free 3D Models in ComfyUI | Turn Clay into Realistic Images (Ep46)",
+   "date": "2026-12-08",
+   "src": "YouTube · pixaroma",
+   "url": "https://www.youtube.com/watch?v=1WreCBeFDVU",
+   "tags": [
+    "comfyui",
+    "workflow"
+   ],
+   "lead": "Új Pixaroma-node ComfyUI-hoz: kb. 900 szürke agyagprop-könyvtárból indulva AI realisztikus képet készít azonos formával és kameraszöggel. Hét ingyenes workflow tartozik hozzá, ebből négy Qwen Image 2.1-et használ.",
+   "first_seen": "2026-12-08T17:03:44+00:00",
+   "yt": "1WreCBeFDVU"
+  },
+  {
+   "id": "rss-www-blendernation-com-2026-12-08-skykit-modular-steampunk-airship-sky-city-builder-for-ble",
+   "cat": "3d",
+   "title": "SkyKit: Modular Steampunk Airship & Sky-City Builder for Blender",
+   "date": "2026-12-08",
+   "src": "BlenderNation",
+   "url": "https://www.blendernation.com/2026/12/08/skykit-modular-steampunk-airship-sky-city-builder-for-blender/",
+   "tags": [
+    "blender",
+    "3d"
+   ],
+   "lead": "Moduláris gőzpunk léghajó- és égi városépítő készlet Blenderhez: 135 modul, socket-alapú illesztő kiegészítő és hat példaépítmény.",
+   "first_seen": "2026-12-08T17:03:44+00:00",
+   "img": "https://www.blendernation.com/wp-content/uploads/2026/12/skykit_bn-800x450.jpg.webp"
+  },
+  {
+   "id": "rss-www-blendernation-com-2026-12-08-the-3-questions-that-make-blender-geometry-nodes-click",
+   "cat": "3d",
+   "title": "The 3 Questions That Make Blender Geometry Nodes Click",
+   "date": "2026-12-08",
+   "src": "BlenderNation",
+   "url": "https://www.blendernation.com/2026/12/08/the-3-questions-that-make-blender-geometry-nodes-click/",
+   "tags": [
+    "blender",
+    "3d"
+   ],
+   "lead": "Richard Yot a Blender Geometry Nodes rendszerét három kérdésre bontja: mi, hol és hogyan. A keretrendszer segíthet node-gráfok létrehozásában és olvasásában.",
+   "first_seen": "2026-12-08T17:03:44+00:00",
+   "img": "https://www.blendernation.com/wp-content/uploads/2026/11/what-where-how-thumbnail-Blender-Nationjpg-800x450.jpg.webp"
+  },
   {
    "id": "yt-LzZHppaxv9c",
    "cat": "comfy",
