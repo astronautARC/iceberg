@@ -1,8 +1,173 @@
 {
- "updated": "2026-12-09T05:03:45+00:00",
+ "updated": "2026-12-09T17:03:38+00:00",
  "last_morning": "2026-12-09",
- "last_evening": "2026-12-08",
+ "last_evening": "2026-12-09",
  "items": [
+  {
+   "id": "rss-www-blendernation-com-2026-12-09-cc0-materials-free-pbr-textures-with-3d-previews",
+   "cat": "3d",
+   "title": "CC0 Materials: free PBR textures with 3D previews",
+   "date": "2026-12-09",
+   "src": "BlenderNation",
+   "url": "https://www.blendernation.com/2026/12/09/cc0-materials-free-pbr-textures-with-3d-previews/",
+   "tags": [
+    "3d",
+    "vfx"
+   ],
+   "lead": "A CC0 Materials új, ingyenes PBR anyagkönyvtár 3D-s előnézetekkel. Az anyagok CC0 licenc alatt állnak, így jóváírás és fiók nélkül, kereskedelmi munkában is felhasználhatók.",
+   "first_seen": "2026-12-09T17:03:38+00:00",
+   "img": "https://www.blendernation.com/wp-content/uploads/2026/11/blendernation-banner-1456x672-1-800x450.jpg.webp"
+  },
+  {
+   "id": "yt-Lu8XtPFV2gw",
+   "cat": "comfy",
+   "title": "I Tested the Craziest Use Cases for Nano Banana 3 (Insane Results!)",
+   "date": "2026-12-09",
+   "src": "YouTube · Higgsfield AI",
+   "url": "https://www.youtube.com/watch?v=Lu8XtPFV2gw",
+   "tags": [
+    "workflow",
+    "vfx"
+   ],
+   "lead": "A Higgsfield a Nano Banana 3 képmodellt teszteli ugyanazokkal a promptokkal, mint a Nano Banana Pro, a Nano Banana 2.1 és a GPT Image 2.6. A videó precíz képszerkesztést, tárgyeltávolítást és fotók rétegekre bontását mutatja be.",
+   "first_seen": "2026-12-09T17:03:38+00:00",
+   "yt": "Lu8XtPFV2gw"
+  },
+  {
+   "id": "yt-5ZipC9Qd5Ns",
+   "cat": "claude",
+   "title": "AI Motion Graphics Showdown: Claude vs Gemini vs ChatGPT",
+   "date": "2026-12-09",
+   "src": "YouTube · Futurepedia",
+   "url": "https://www.youtube.com/watch?v=5ZipC9Qd5Ns",
+   "tags": [
+    "claude",
+    "motion"
+   ],
+   "lead": "Claude, Gemini és ChatGPT összehasonlítása öt motion graphics feladaton, egyetlen prompttal készített, kódból renderelt animációkkal. A teszt azt vizsgálja, melyik modell adja a legjobb eredményt.",
+   "first_seen": "2026-12-09T17:03:38+00:00",
+   "yt": "5ZipC9Qd5Ns"
+  },
+  {
+   "id": "yt-cYzYXhMZmFk",
+   "cat": "claude",
+   "title": "I Made INSANE Explainer Videos Just by Typing to Claude AI",
+   "date": "2026-12-09",
+   "src": "YouTube · The Tech Girl",
+   "url": "https://www.youtube.com/watch?v=cYzYXhMZmFk",
+   "tags": [
+    "claude",
+    "motion",
+    "video"
+   ],
+   "lead": "Magyarázó animációk készítése Claude-dal és Claude Code-dal: a videó bemutatja a forgatókönyv, a storyboard és a stílus megtervezését. Emellett HyperFrames vagy Remotion segítségével MP4 exportot mutat, amely a hangsávhoz igazodik.",
+   "first_seen": "2026-12-09T17:03:38+00:00",
+   "yt": "cYzYXhMZmFk"
+  },
+  {
+   "id": "yt-V0nIBtqd2lY",
+   "cat": "comfy",
+   "title": "Ming Image 0.2 Released Best Open Weights For Designers!",
+   "date": "2026-12-09",
+   "src": "YouTube · Benji’s AI Playground",
+   "url": "https://www.youtube.com/watch?v=V0nIBtqd2lY",
+   "tags": [
+    "comfyui",
+    "workflow"
+   ],
+   "lead": "A Ming Image 0.2 két 6B-os nyílt súlyú modelljét futtatja ComfyUI-ban: a szöveg-kép generálást, a bounding box alapú szerkesztést és a képet szerkeszthető rétegekre bontó Design Layer funkciót. Bemutatja a JSON canvas promptokat is.",
+   "first_seen": "2026-12-09T17:03:38+00:00",
+   "yt": "V0nIBtqd2lY"
+  },
+  {
+   "id": "yt-3hsVMFPmuRE",
+   "cat": "claude",
+   "title": "Can You Use AI on Client Work? A Lawyer Explains",
+   "date": "2026-12-09",
+   "src": "YouTube · School of Motion",
+   "url": "https://www.youtube.com/watch?v=3hsVMFPmuRE",
+   "tags": [
+    "motion",
+    "ai-film"
+   ],
+   "lead": "Egy médiajogi szakember segítségével a motion designerek azt járják körül, mit vállalnak az AI-eszközök használatakor. Szó esik arról, hol válik a referenciából másolás, és milyen jogokat ígérhetnek ügyfélnek a szerződésben.",
+   "first_seen": "2026-12-09T17:03:38+00:00",
+   "yt": "3hsVMFPmuRE"
+  },
+  {
+   "id": "rss-www-blendernation-com-2026-12-09-a-closed-restaurant-rebuilt-as-a-baked-blender-diorama-th",
+   "cat": "3d",
+   "title": "A closed restaurant, rebuilt as a baked Blender diorama that runs in the browser",
+   "date": "2026-12-09",
+   "src": "BlenderNation",
+   "url": "https://www.blendernation.com/2026/12/09/a-closed-restaurant-rebuilt-as-a-baked-blender-diorama-that-runs-in-the-browser/",
+   "tags": [
+    "blender",
+    "3d"
+   ],
+   "lead": "Jihoon Kang egy 1330 napig üzemelt, mára bezárt étterem éjszakai utcaképét építette újra Blenderben modellezett és fénytérképezett 3D diorámaként. Az elkészült jelenet böngészőben fut.",
+   "first_seen": "2026-12-09T17:03:38+00:00",
+   "img": "https://www.blendernation.com/wp-content/uploads/2026/10/bn-1456x672-1-800x450.jpg.webp"
+  },
+  {
+   "id": "rss-www-cgchannel-com-2026-12-download-the-free-edition-of-renderman-28",
+   "cat": "3d",
+   "title": "Download the free edition of RenderMan 28",
+   "date": "2026-12-09",
+   "src": "CG Channel",
+   "url": "https://www.cgchannel.com/2026/12/download-the-free-edition-of-renderman-28/",
+   "tags": [
+    "3d",
+    "vfx",
+    "blender"
+   ],
+   "lead": "A RenderMan 28 renderer ingyenes kiadása személyes használatra és eszközfejlesztésre érhető el. A program kompatibilis a Blenderrel, a Houdinivel, a Katanával és a Mayával.",
+   "first_seen": "2026-12-09T17:03:38+00:00"
+  },
+  {
+   "id": "rss-www-cgchannel-com-2026-12-pixar-releases-renderman-28",
+   "cat": "3d",
+   "title": "Pixar releases RenderMan 28",
+   "date": "2026-12-09",
+   "src": "CG Channel",
+   "url": "https://www.cgchannel.com/2026/12/pixar-releases-renderman-28/",
+   "tags": [
+    "3d",
+    "vfx"
+   ],
+   "lead": "A Pixar kiadta a RenderMan 28 gyártási renderert, amely új funkciókat kapott, köztük GPU-s zajszűrést és Gaussian Splatting támogatást.",
+   "first_seen": "2026-12-09T17:03:38+00:00"
+  },
+  {
+   "id": "rss-www-blendernation-com-2026-12-09-click-joints-0-1-4-smarter-joint-placement",
+   "cat": "3d",
+   "title": "Click Joints 0.1.4: smarter joint placement",
+   "date": "2026-12-09",
+   "src": "BlenderNation",
+   "url": "https://www.blendernation.com/2026/12/09/click-joints-0-1-4-smarter-joint-placement/",
+   "tags": [
+    "blender",
+    "3d"
+   ],
+   "lead": "A Click Joints 0.1.4 ingyenes Blender-bővítmény, amely kattintással vágja be a nyomtatható golyóscsuklókat a figurába, és mostantól minden csukló a végtag közepére kerül.",
+   "first_seen": "2026-12-09T17:03:38+00:00",
+   "img": "https://www.blendernation.com/wp-content/uploads/2026/12/blendernation-gratis-014-1456x672-1-800x450.jpg.webp"
+  },
+  {
+   "id": "yt-0ymY81oLIlA",
+   "cat": "comfy",
+   "title": "Tela:C++ Rewritten H3 Engine with Built-in WebUI: Exactly How Much Faster Than ComfyUI?",
+   "date": "2026-12-09",
+   "src": "YouTube · Veteran AI",
+   "url": "https://www.youtube.com/watch?v=0ymY81oLIlA",
+   "tags": [
+    "h3",
+    "comfyui"
+   ],
+   "lead": "A Tela a MiniMax H3 motorját C++-ban és egyedi CUDA kernelekkel írja újra. Ugyanazon RTX 4090-en egy 10 másodperces klip 171 másodpercről 137 másodpercre csökken a ComfyUI-hoz képest.",
+   "first_seen": "2026-12-09T17:03:38+00:00",
+   "yt": "0ymY81oLIlA"
+  },
   {
    "id": "yt-1ODgdoY-w3c",
    "cat": "3d",
@@ -17,6 +182,34 @@
    "lead": "A CGconnect bérfelmérése és az építész-piaci kutatások alapján a videó azt vizsgálja, mit mutatnak az adatok az AI hatásáról az archviz területén. A foglalt stúdiók és a csökkenő jövedelmek egyszerre léteznek.",
    "first_seen": "2026-12-09T05:03:45+00:00",
    "yt": "1ODgdoY-w3c"
+  },
+  {
+   "id": "rss-www-cgchannel-com-2026-12-arachnophobes-should-avoid-pfxs-brilliant-vfx-breakdown-for-craw",
+   "cat": "3d",
+   "title": "Arachnophobes should avoid PFX’s superb VFX breakdown for Crawlers",
+   "date": "2026-12-08",
+   "src": "CG Channel",
+   "url": "https://www.cgchannel.com/2026/12/arachnophobes-should-avoid-pfxs-brilliant-vfx-breakdown-for-crawlers/",
+   "tags": [
+    "vfx",
+    "3d"
+   ],
+   "lead": "A PFX Crawlers VFX-bontása ezer CG-pók 3D-modellezését, look devjét, riggelését és szimulációját mutatja be részletesen.",
+   "first_seen": "2026-12-09T17:03:38+00:00"
+  },
+  {
+   "id": "rss-www-cgchannel-com-2026-12-ml-motion-inbetweener-is-a-free-ai-inbetweener-for-maya-and-blen",
+   "cat": "3d",
+   "title": "ML Motion Inbetweener is a free AI inbetweener for Maya and Blender",
+   "date": "2026-12-08",
+   "src": "CG Channel",
+   "url": "https://www.cgchannel.com/2026/12/ml-motion-inbetweener-is-a-free-ai-inbetweener-for-maya-and-blender/",
+   "tags": [
+    "blender",
+    "motion"
+   ],
+   "lead": "Ingyenes AI inbetweener Mayához és Blenderhez: a kulcspózok között a Naughty Dog TD Mauro Lopez eszköze generálja a karakter mozgását.",
+   "first_seen": "2026-12-09T17:03:38+00:00"
   },
   {
    "id": "yt-qQ-sqW1NIQE",
@@ -167,6 +360,34 @@
    "lead": "A Higgsfield új, HappyWan nevű videómodellje legfeljebb 45 másodperces klipeket készít, és a leírás szerint kevesebbe kerül, mint a Seedance 2.5 fele. A szerző azonos promptokkal teszteli a két modellt.",
    "first_seen": "2026-12-08T04:56:24+00:00",
    "yt": "GU2fVpoCTKQ"
+  },
+  {
+   "id": "rss-www-cgchannel-com-2026-12-watch-outpost-vfxs-impressive-vfx-breakdown-for-the-uprising",
+   "cat": "3d",
+   "title": "Watch Outpost VFX’s impressive VFX breakdown for The Uprising",
+   "date": "2026-12-07",
+   "src": "CG Channel",
+   "url": "https://www.cgchannel.com/2026/12/watch-outpost-vfxs-impressive-vfx-breakdown-for-the-uprising/",
+   "tags": [
+    "vfx",
+    "3d"
+   ],
+   "lead": "Az Outpost VFX bemutatja a The Uprising történelmi drámához készült munkáit: kiterjedt CG-környezeteket és tömegjeleneteket, amelyek az 1381-es angol parasztfelkelés korát idézik.",
+   "first_seen": "2026-12-09T17:03:38+00:00"
+  },
+  {
+   "id": "rss-www-cgchannel-com-2026-12-boris-fx-releases-syntheyes-2027",
+   "cat": "3d",
+   "title": "Boris FX releases SynthEyes 2027",
+   "date": "2026-12-07",
+   "src": "CG Channel",
+   "url": "https://www.cgchannel.com/2026/12/boris-fx-releases-syntheyes-2027/",
+   "tags": [
+    "vfx",
+    "mcp"
+   ],
+   "lead": "A Boris FX megjelentette a SynthEyes 2027 matchmoving szoftvert. Az újdonságok között AI-alapú fejkövetés, MCP-szerver és Gaussian Splatting eszközökkel való integráció szerepel.",
+   "first_seen": "2026-12-09T17:03:38+00:00"
   },
   {
    "id": "yt-rysij0jFDDM",
@@ -722,6 +943,20 @@
    "lead": "Brian Kouhi bemutatja, hogyan alakítja a nyers motion capture adatokat produkciós minőségű animációvá Blenderben.",
    "first_seen": "2026-12-04T17:03:47+00:00",
    "img": "https://www.blendernation.com/wp-content/uploads/2026/10/mocap-to-anim-thumb_06-800x450.jpeg.webp"
+  },
+  {
+   "id": "rss-www-cgchannel-com-2026-12-reallusion-releases-iclone-8-77-with-voice-performer-facial-anim",
+   "cat": "3d",
+   "title": "Reallusion releases iClone 8.77 with Voice Performer",
+   "date": "2026-12-03",
+   "src": "CG Channel",
+   "url": "https://www.cgchannel.com/2026/12/reallusion-releases-iclone-8-77-with-voice-performer-facial-animation/",
+   "tags": [
+    "3d",
+    "vfx"
+   ],
+   "lead": "A Reallusion iClone 8.77 verziója AI-alapú automatikus arcanimációs rendszert (Voice Performer) és festőeszközkészletet kap a textúrahibák javítására.",
+   "first_seen": "2026-12-09T17:03:38+00:00"
   },
   {
    "id": "yt-33zRtJoeXX8",
