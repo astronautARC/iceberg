@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-08T17:03:44+00:00",
- "last_research": "2026-12-07",
+ "updated": "2026-12-09T05:03:45+00:00",
+ "last_research": "2026-12-09",
  "items": [
   {
    "id": "c-higgsfield-ai-contests-talent-contest",
@@ -820,6 +820,41 @@
    ],
    "lead": "Rövid és hosszú AI-filmek, trailerek, klipek és mikro-sorozatok nevezhetők, AI-eszközökkel készítve. A nevezés a 2026. december 31-ig ingyenes ablak után 45 USD, a határidő 2027. január 31. A linkelt FilmFreeway-oldal régi, 2025-ös adatokat mutat, ezért a díjakat és a jogosultságot ellenőrizd.",
    "first_seen": "2026-12-07T05:03:53+00:00"
+  },
+  {
+   "id": "c-omnifilmfestival-com",
+   "cat": "palyazat",
+   "title": "OMNI International AI Film Festival – Tokyo 2027",
+   "date": "2026-12-09",
+   "src": "OMNI International AI Film Festival",
+   "url": "https://www.omnifilmfestival.com/",
+   "deadline": "2027-01-01",
+   "elig": "ok",
+   "fee": "ingyenes",
+   "tags": [
+    "ai-film",
+    "fesztivál",
+    "pénzdíj"
+   ],
+   "lead": "AI-val készült rövidfilmet vagy animációt kell beadni FilmFreeway-n, a nevezés ingyenes. A tokiói élő vetítésre kiválasztott művek közül a díjak összes pénzdíjkerete legalább 500 000 jen (FilmFreeway-oldal szerint).",
+   "first_seen": "2026-12-09T05:03:45+00:00"
+  },
+  {
+   "id": "c-napoliaifilmfestival-com-competition",
+   "cat": "palyazat",
+   "title": "Napoli AI Film Festival 2027",
+   "date": "2026-12-09",
+   "src": "Napoli AI Film Festival",
+   "url": "https://www.napoliaifilmfestival.com/competition/",
+   "deadline": "2027-01-10",
+   "elig": "check",
+   "fee": "nincs megadva",
+   "tags": [
+    "ai-film",
+    "fesztivál"
+   ],
+   "lead": "Generatív AI-t érdemben használó filmeket kell beadni négy kategóriában a FilmFreeway-n keresztül. A nevezési határidő 2027. január 10.; a díjakról és a nevezési díjról a forrás nem közöl adatot.",
+   "first_seen": "2026-12-09T05:03:45+00:00"
   }
  ]
 }

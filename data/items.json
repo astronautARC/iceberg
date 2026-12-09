@@ -1,8 +1,83 @@
 {
- "updated": "2026-12-08T17:03:44+00:00",
- "last_morning": "2026-12-08",
+ "updated": "2026-12-09T05:03:45+00:00",
+ "last_morning": "2026-12-09",
  "last_evening": "2026-12-08",
  "items": [
+  {
+   "id": "yt-1ODgdoY-w3c",
+   "cat": "3d",
+   "title": "Is AI Killing Archviz? What the Data Actually Says | RIC",
+   "date": "2026-12-09",
+   "src": "YouTube · CGconnect",
+   "url": "https://www.youtube.com/watch?v=1ODgdoY-w3c",
+   "tags": [
+    "3d",
+    "claude"
+   ],
+   "lead": "A CGconnect bérfelmérése és az építész-piaci kutatások alapján a videó azt vizsgálja, mit mutatnak az adatok az AI hatásáról az archviz területén. A foglalt stúdiók és a csökkenő jövedelmek egyszerre léteznek.",
+   "first_seen": "2026-12-09T05:03:45+00:00",
+   "yt": "1ODgdoY-w3c"
+  },
+  {
+   "id": "yt-qQ-sqW1NIQE",
+   "cat": "comfy",
+   "title": "HappyWan by Alibaba Cloud is now in Comfy via Partner Nodes.",
+   "date": "2026-12-08",
+   "src": "YouTube · ComfyUI",
+   "url": "https://www.youtube.com/watch?v=qQ-sqW1NIQE",
+   "tags": [
+    "comfyui",
+    "video"
+   ],
+   "lead": "A HappyWan, az Alibaba Cloud videógeneráló modellje Partner Nodes-on keresztül érhető el a ComfyUI-ban. Egy menetben akár 45 másodperc, többjelenetes klipek és célzott szerkesztés is készíthető.",
+   "first_seen": "2026-12-09T05:03:45+00:00",
+   "yt": "qQ-sqW1NIQE"
+  },
+  {
+   "id": "rss-www-blendernation-com-2026-12-08-bento-uv-standalone-gpu-uv-unwrapper-packer-with-a-1-clic",
+   "cat": "3d",
+   "title": "Bento UV: Standalone GPU UV Unwrapper & Packer with a 1-Click Blender Bridge (Free Open Beta)",
+   "date": "2026-12-08",
+   "src": "BlenderNation",
+   "url": "https://www.blendernation.com/2026/12/08/bento-uv-standalone-gpu-uv-unwrapper-packer-with-a-1-click-blender-bridge-free-open-beta/",
+   "tags": [
+    "blender",
+    "3d"
+   ],
+   "lead": "A Bento UV egy önálló, GPU-alapú UV-kiosztó és csomagoló, amely nehéz meshekhez, például sűrű 3D szkennekhez és Nanite geometriához készült. Blender-hídja egy kattintással küldi oda-vissza a meshet.",
+   "first_seen": "2026-12-09T05:03:45+00:00",
+   "img": "https://www.blendernation.com/wp-content/uploads/2026/12/header-800x450.jpg.webp"
+  },
+  {
+   "id": "yt-4cIoh7hbfn0",
+   "cat": "claude",
+   "title": "ChatGPT vs Claude: Which Makes Better Motion Graphics in After Effects?",
+   "date": "2026-12-08",
+   "src": "YouTube · Artlist",
+   "url": "https://www.youtube.com/watch?v=4cIoh7hbfn0",
+   "tags": [
+    "claude",
+    "motion",
+    "mcp"
+   ],
+   "lead": "A ChatGPT és a Claude összehasonlítása After Effects motion graphics feladatokban, az Artlist új MCP-jén keresztül. A négy teszt eredménye szerkeszthető AE projekt, rétegekkel és kulcskockákkal.",
+   "first_seen": "2026-12-09T05:03:45+00:00",
+   "yt": "4cIoh7hbfn0"
+  },
+  {
+   "id": "yt-DJL4sFZQNUg",
+   "cat": "comfy",
+   "title": "Nano Banana 3 Is Here (Fully Tested)",
+   "date": "2026-12-08",
+   "src": "YouTube · Paul J Lipsky",
+   "url": "https://www.youtube.com/watch?v=DJL4sFZQNUg",
+   "tags": [
+    "workflow"
+   ],
+   "lead": "A Nano Banana 3 Google új képmodelljének tesztje: a Gemini képfelület, a stílussablonok és a szerkesztőeszközök mellett vakteszt a Nano Banana Pro és 2.1 ellen. Az AI Studio és API demók is szerepelnek.",
+   "first_seen": "2026-12-09T05:03:45+00:00",
+   "yt": "DJL4sFZQNUg"
+  },
   {
    "id": "yt-Q50MWrECYSk",
    "cat": "3d",
@@ -92,6 +167,21 @@
    "lead": "A Higgsfield új, HappyWan nevű videómodellje legfeljebb 45 másodperces klipeket készít, és a leírás szerint kevesebbe kerül, mint a Seedance 2.5 fele. A szerző azonos promptokkal teszteli a két modellt.",
    "first_seen": "2026-12-08T04:56:24+00:00",
    "yt": "GU2fVpoCTKQ"
+  },
+  {
+   "id": "yt-rysij0jFDDM",
+   "cat": "3d",
+   "title": "People Are Doing Incredible Things with Antigravity + Neon (12 Real Examples)",
+   "date": "2026-12-07",
+   "src": "YouTube · Paul J Lipsky",
+   "url": "https://www.youtube.com/watch?v=rysij0jFDDM",
+   "tags": [
+    "blender",
+    "motion"
+   ],
+   "lead": "12 példán keresztül mutatja be a Google Antigravity és a Gemini 4 Neon használatát, köztük Blender-munkafolyamatokat és motion graphics projekteket. Ötletadó összefoglaló AI-val vezérelt 3D-s munkához.",
+   "first_seen": "2026-12-09T05:03:45+00:00",
+   "yt": "rysij0jFDDM"
   },
   {
    "id": "yt-gns4peZBGD8",
