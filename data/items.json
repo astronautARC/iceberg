@@ -1,8 +1,101 @@
 {
- "updated": "2026-12-10T05:03:34+00:00",
+ "updated": "2026-12-10T17:03:50+00:00",
  "last_morning": "2026-12-10",
- "last_evening": "2026-12-09",
+ "last_evening": "2026-12-10",
  "items": [
+  {
+   "id": "yt-ktJv5aC99C4",
+   "cat": "comfy",
+   "title": "ComfyUI Load Image Explained: Mask Editor, Masks and Load Images from Folder",
+   "date": "2026-12-10",
+   "src": "YouTube · pixaroma",
+   "url": "https://www.youtube.com/watch?v=ktJv5aC99C4",
+   "tags": [
+    "comfyui",
+    "workflow"
+   ],
+   "lead": "A ComfyUI Load Image csomópontját mutatja be, a kép- és maszkkimenetével, a Mask Editorral és a mappából történő betöltéssel. Megmutatja, hogyan lehet maszkkal csak a kép egy részét módosítani.",
+   "first_seen": "2026-12-10T17:03:50+00:00",
+   "yt": "ktJv5aC99C4"
+  },
+  {
+   "id": "rss-www-blendernation-com-2026-12-10-medieval-shield-tutorial",
+   "cat": "3d",
+   "title": "Medieval Shield Tutorial",
+   "date": "2026-12-10",
+   "src": "BlenderNation",
+   "url": "https://www.blendernation.com/2026/12/10/medieval-shield-tutorial/",
+   "tags": [
+    "blender",
+    "3d"
+   ],
+   "lead": "Polygon Runway oktatóanyaga bemutatja, hogyan készíthető középkori pajzs Blenderben, közben néhány egyszerű görbetechnikát is megmutat.",
+   "first_seen": "2026-12-10T17:03:50+00:00",
+   "img": "https://www.blendernation.com/wp-content/uploads/2026/12/qt-shield-bnation-800x450.png.webp"
+  },
+  {
+   "id": "yt-wDAAiRA0N_U",
+   "cat": "claude",
+   "title": "How to Make AI Video Look Like a Real Movie (HappyWan Breakdown)",
+   "date": "2026-12-10",
+   "src": "YouTube · Theoretically Media",
+   "url": "https://www.youtube.com/watch?v=wDAAiRA0N_U",
+   "tags": [
+    "ai-film",
+    "video",
+    "vfx",
+    "mcp"
+   ],
+   "lead": "A Terminator: Dragon rövidfilm AI-s munkafolyamata: HappyWan referencia alapú videógenerálás, Google Antigravity Chrome-vezérléssel, GPT Image 2.5 képek, valamint színkorrekció DaVinci Resolve-ban MCP-n keresztül.",
+   "first_seen": "2026-12-10T17:03:50+00:00",
+   "yt": "wDAAiRA0N_U"
+  },
+  {
+   "id": "rss-www-blendernation-com-2026-12-10-facekeys-check-free-add-on-that-checks-an-avatar-for-vrch",
+   "cat": "3d",
+   "title": "FaceKeys Check: free add-on that checks an avatar for VRChat’s face tracking keys",
+   "date": "2026-12-10",
+   "src": "BlenderNation",
+   "url": "https://www.blendernation.com/2026/12/10/facekeys-check-free-add-on-that-checks-an-avatar-for-vrchats-face-tracking-keys/",
+   "tags": [
+    "blender",
+    "3d"
+   ],
+   "lead": "A Meshwright ingyenes Blender-bővítménye ellenőrzi, hogy egy avatár shape key-jei megfelelnek-e a VRChat arckövetéshez elvárt kulcsoknak.",
+   "first_seen": "2026-12-10T17:03:50+00:00",
+   "img": "https://www.blendernation.com/wp-content/uploads/2026/11/facekeys-check-blendernation-1456x672-1-800x450.jpg.webp"
+  },
+  {
+   "id": "yt-49MEs--Bv5Q",
+   "cat": "comfy",
+   "title": "This laptop is better than your desktop PC",
+   "date": "2026-12-10",
+   "src": "YouTube · Sebastian Kamph",
+   "url": "https://www.youtube.com/watch?v=49MEs--Bv5Q",
+   "tags": [
+    "comfyui",
+    "h3"
+   ],
+   "lead": "Egy laptopos bemutató, amely MiniMax H3 videó- és Z-Image képgenerálást mutat helyi futtatással, valamint Hermes agenttel beállított ComfyUI-t. A videó szponzorált.",
+   "first_seen": "2026-12-10T17:03:50+00:00",
+   "yt": "49MEs--Bv5Q"
+  },
+  {
+   "id": "rss-www-blendernation-com-2026-12-10-stylized-geometry-node-animation-techniques-using-math",
+   "cat": "3d",
+   "title": "Stylized geometry node animation techniques using math",
+   "date": "2026-12-10",
+   "src": "BlenderNation",
+   "url": "https://www.blendernation.com/2026/12/10/stylized-geometry-node-animation-techniques-using-math/",
+   "tags": [
+    "blender",
+    "3d",
+    "motion"
+   ],
+   "lead": "Rövid Blender-oktatóanyag geometry nodes alapú stilizált animációs módszerekről: animálás kettesével, részecskespawn csökkentése szimulációban, ciklizálás és véletlen seed duplikált rendszerekhez.",
+   "first_seen": "2026-12-10T17:03:50+00:00",
+   "img": "https://www.blendernation.com/wp-content/uploads/2026/12/animate_on_twos-800x450.png.webp"
+  },
   {
    "id": "rss-www-blendernation-com-2026-12-09-create-data-visualizations-with-geometry-nodes",
    "cat": "3d",
