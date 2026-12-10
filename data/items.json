@@ -1,8 +1,39 @@
 {
- "updated": "2026-12-09T17:03:38+00:00",
- "last_morning": "2026-12-09",
+ "updated": "2026-12-10T05:03:34+00:00",
+ "last_morning": "2026-12-10",
  "last_evening": "2026-12-09",
  "items": [
+  {
+   "id": "rss-www-blendernation-com-2026-12-09-create-data-visualizations-with-geometry-nodes",
+   "cat": "3d",
+   "title": "Create Data Visualizations with Geometry Nodes",
+   "date": "2026-12-09",
+   "src": "BlenderNation",
+   "url": "https://www.blendernation.com/2026/12/09/create-data-visualizations-with-geometry-nodes/",
+   "tags": [
+    "blender",
+    "3d",
+    "vfx"
+   ],
+   "lead": "Ryan King Art Blender geometry nodes segítségével készít adatvizualizációt, egy Kalifornia népességi térképéből animált 3D jelenetet. A textúra szerkesztéséhez Kritát használ.",
+   "first_seen": "2026-12-10T05:03:34+00:00",
+   "img": "https://www.blendernation.com/wp-content/uploads/2026/12/Thumbnail-No-Logo-800x450.jpg.webp"
+  },
+  {
+   "id": "yt-vt5HPLs7xDc",
+   "cat": "comfy",
+   "title": "Ideogram 4.6 is now in ComfyUI with open weights",
+   "date": "2026-12-09",
+   "src": "YouTube · ComfyUI",
+   "url": "https://www.youtube.com/watch?v=vt5HPLs7xDc",
+   "tags": [
+    "comfyui",
+    "workflow"
+   ],
+   "lead": "Az Ideogram 4.6 nyílt súlyokkal érhető el ComfyUI-ban. Szöveg-kép generálást és szerkesztést egyetlen checkpoint kezel, a Snapback csomópont pedig visszaállítja a nem módosított pixeleket.",
+   "first_seen": "2026-12-10T05:03:34+00:00",
+   "yt": "vt5HPLs7xDc"
+  },
   {
    "id": "rss-www-blendernation-com-2026-12-09-cc0-materials-free-pbr-textures-with-3d-previews",
    "cat": "3d",
@@ -182,6 +213,21 @@
    "lead": "A CGconnect bérfelmérése és az építész-piaci kutatások alapján a videó azt vizsgálja, mit mutatnak az adatok az AI hatásáról az archviz területén. A foglalt stúdiók és a csökkenő jövedelmek egyszerre léteznek.",
    "first_seen": "2026-12-09T05:03:45+00:00",
    "yt": "1ODgdoY-w3c"
+  },
+  {
+   "id": "yt-4MvFVwNiNp4",
+   "cat": "claude",
+   "title": "Why AI Cannot Replace 2D Artists ~",
+   "date": "2026-12-08",
+   "src": "YouTube · Royal Skies",
+   "url": "https://www.youtube.com/watch?v=4MvFVwNiNp4",
+   "tags": [
+    "ai-film",
+    "motion"
+   ],
+   "lead": "A videó amellett érvel, hogy az AI nem váltja fel a 2D-s művészeket. A leírás ezen túl más részletet nem tartalmaz.",
+   "first_seen": "2026-12-10T05:03:34+00:00",
+   "yt": "4MvFVwNiNp4"
   },
   {
    "id": "rss-www-cgchannel-com-2026-12-arachnophobes-should-avoid-pfxs-brilliant-vfx-breakdown-for-craw",
