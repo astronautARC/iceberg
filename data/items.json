@@ -1,8 +1,128 @@
 {
- "updated": "2026-12-11T05:03:41+00:00",
+ "updated": "2026-12-11T17:03:42+00:00",
  "last_morning": "2026-12-11",
- "last_evening": "2026-12-10",
+ "last_evening": "2026-12-11",
  "items": [
+  {
+   "id": "rss-www-blendernation-com-2026-12-11-toon-shading-in-blender-5-3-new-eevee-light-nodes-give-yo",
+   "cat": "3d",
+   "title": "Toon shading in Blender 5.3: new EEVEE light nodes give you control over each light",
+   "date": "2026-12-11",
+   "src": "BlenderNation",
+   "url": "https://www.blendernation.com/2026/12/11/toon-shading-in-blender-5-3-new-eevee-light-nodes-give-you-control-over-each-light/",
+   "tags": [
+    "blender",
+    "3d"
+   ],
+   "lead": "SouthernShotty bemutatja, hogyan lehet az EEVEE új fénynodeairól egyedi fényeket elérni egy shaderen belül. Így minden lámpa külön lágyságot és textúrát kaphat egy toon shading beállításban.",
+   "first_seen": "2026-12-11T17:03:42+00:00",
+   "img": "https://www.blendernation.com/wp-content/uploads/2026/12/maxresdefault-3.jpg"
+  },
+  {
+   "id": "yt-D_NEE4r832U",
+   "cat": "comfy",
+   "title": "Nvidia AnyFlow 2.0 A Fine Tune Minimax H3 - How Is The Speed And Quality Run In ComfyUI?",
+   "date": "2026-12-11",
+   "src": "YouTube · Benji’s AI Playground",
+   "url": "https://www.youtube.com/watch?v=D_NEE4r832U",
+   "tags": [
+    "comfyui",
+    "workflow",
+    "h3",
+    "video"
+   ],
+   "lead": "Az NVIDIA négylépéses AnyFlow 2.0 LoRA-t teszteli MiniMax H3 referencia-alapú videó workflow-ban ComfyUI-ban. Az eredményeket azonos prompttal és seeddel a korábbi Turbo Fusion LoRA-s futtatással veti össze.",
+   "first_seen": "2026-12-11T17:03:42+00:00",
+   "yt": "D_NEE4r832U"
+  },
+  {
+   "id": "rss-www-blendernation-com-2026-12-11-infracity-generator-demo",
+   "cat": "3d",
+   "title": "InfraCity Generator Demo",
+   "date": "2026-12-11",
+   "src": "BlenderNation",
+   "url": "https://www.blendernation.com/2026/12/11/infracity-generator-demo/",
+   "tags": [
+    "blender",
+    "3d"
+   ],
+   "lead": "Az InfraCity Generator egy Blenderhez készült procedurális városgenerátor, amely teljes egészében Geometry Nodes-ra épül. A bemutató a működését mutatja be.",
+   "first_seen": "2026-12-11T17:03:42+00:00",
+   "img": "https://www.blendernation.com/wp-content/uploads/2026/12/InfraCityNeu4-800x450.png.webp"
+  },
+  {
+   "id": "rss-www-blendernation-com-2026-12-11-maltese-studios-pie-menu-four-radial-menus-for-everyday-b",
+   "cat": "3d",
+   "title": "Maltese Studios Pie Menu: four radial menus for everyday Blender work",
+   "date": "2026-12-11",
+   "src": "BlenderNation",
+   "url": "https://www.blendernation.com/2026/12/11/maltese-studios-pie-menu-four-radial-menus-for-everyday-blender-work/",
+   "tags": [
+    "blender",
+    "3d"
+   ],
+   "lead": "Jorge Barrero saját munkafolyamatához készített pie menü-csomagot, amely négy radiális menüt tartalmaz az egér gombjai alatt. A menük húzás vagy görgetés közben állítják az értékeket, így a viewport elhagyása nélkül lehet dolgozni.",
+   "first_seen": "2026-12-11T17:03:42+00:00",
+   "img": "https://www.blendernation.com/wp-content/uploads/2026/12/Cover_Free-800x450.jpg.webp"
+  },
+  {
+   "id": "rss-www-cgchannel-com-2026-12-insydium-releases-nexus-2026-1",
+   "cat": "3d",
+   "title": "Insydium releases NeXus 2026.1 for Blender and Cinema 4D",
+   "date": "2026-12-11",
+   "src": "CG Channel",
+   "url": "https://www.cgchannel.com/2026/12/insydium-releases-nexus-2026-1/",
+   "tags": [
+    "blender",
+    "cinema4d",
+    "vfx"
+   ],
+   "lead": "Az Insydium NeXus 2026.1 frissítése Blenderhez és Cinema 4D-hez jelent meg, multi-materialokkal, egységes dinamikával és új romboló, folyadék- és tűzszimulációs eszközökkel.",
+   "first_seen": "2026-12-11T17:03:42+00:00"
+  },
+  {
+   "id": "yt--kLSL--fgYo",
+   "cat": "comfy",
+   "title": "CodecOPSD H3 Reference Acceleration: 1.5x Speedup — The More Reference Video, The Faster It Runs!",
+   "date": "2026-12-11",
+   "src": "YouTube · Veteran AI",
+   "url": "https://www.youtube.com/watch?v=-kLSL--fgYo",
+   "tags": [
+    "h3",
+    "video"
+   ],
+   "lead": "A CodecOPSD gyorsítási eljárás a leírás szerint 376 másodpercről 156 másodpercre csökkenti a MiniMax H3 generálási idejét referenciavideó használatakor, RTX 4090-en, 10 másodperces klipnél.",
+   "first_seen": "2026-12-11T17:03:42+00:00",
+   "yt": "-kLSL--fgYo"
+  },
+  {
+   "id": "rss-www-cgchannel-com-2026-12-watch-rvxs-vfx-breakdown-for-season-3-of-house-of-the-dragon",
+   "cat": "3d",
+   "title": "Watch RVX’s VFX breakdown for Season 3 of House of the Dragon",
+   "date": "2026-12-11",
+   "src": "CG Channel",
+   "url": "https://www.cgchannel.com/2026/12/watch-rvxs-vfx-breakdown-for-season-3-of-house-of-the-dragon/",
+   "tags": [
+    "vfx"
+   ],
+   "lead": "Az izlandi RVX stúdió VFX-bemutatója a House of the Dragon 3. évadához: digitális környezetek, Aemond Targaryen arcsebhelye és egy CG-ló.",
+   "first_seen": "2026-12-11T17:03:42+00:00"
+  },
+  {
+   "id": "yt-UQ5so7QytBE",
+   "cat": "comfy",
+   "title": "Painting walls by day. GPU heists by night.",
+   "date": "2026-12-11",
+   "src": "YouTube · ComfyUI",
+   "url": "https://www.youtube.com/watch?v=UQ5so7QytBE",
+   "tags": [
+    "comfyui",
+    "workflow"
+   ],
+   "lead": "A ComfyUI csatornájának videója egy workflow-t ajánl, a leírás csak a workflow-linket tartalmazza, a cím falfestésre és GPU-s akcióra utal.",
+   "first_seen": "2026-12-11T17:03:42+00:00",
+   "yt": "UQ5so7QytBE"
+  },
   {
    "id": "yt-KUA9qgBMpG8",
    "cat": "comfy",
@@ -17,6 +137,35 @@
    "lead": "A Comfy Cloudon az Extension Manager segítségével saját node-csomagok, modellek és LoRA-k telepíthetők a vásznon belül, a környezet pedig a háttérben épül fel.",
    "first_seen": "2026-12-11T05:03:41+00:00",
    "yt": "KUA9qgBMpG8"
+  },
+  {
+   "id": "rss-www-cgchannel-com-2026-12-maxon-releases-redshift-2027-1",
+   "cat": "3d",
+   "title": "Maxon releases Redshift 2027.1",
+   "date": "2026-12-10",
+   "src": "CG Channel",
+   "url": "https://www.cgchannel.com/2026/12/maxon-releases-redshift-2027-1/",
+   "tags": [
+    "cinema4d",
+    "3d",
+    "vfx"
+   ],
+   "lead": "A Maxon Redshift 2027.1 frissítése új Boolean Clipper eszközt kap a vágott nézetű renderekhez, valamint frissíti a Fur proceduralt és a Redshift Live funkciót.",
+   "first_seen": "2026-12-11T17:03:42+00:00"
+  },
+  {
+   "id": "rss-www-cgchannel-com-2026-12-watch-dnegs-epic-vfx-breakdown-for-the-rings-of-power-s3",
+   "cat": "3d",
+   "title": "See DNEG’s epic VFX breakdown for The Rings of Power Season 3",
+   "date": "2026-12-10",
+   "src": "CG Channel",
+   "url": "https://www.cgchannel.com/2026/12/watch-dnegs-epic-vfx-breakdown-for-the-rings-of-power-s3/",
+   "tags": [
+    "vfx",
+    "3d"
+   ],
+   "lead": "A DNEG bemutatja, hogyan készítette el a CG-környezeteket és a láva-szimulációkat A Gyűrűk ura: A gyűrűk hatalma 3. évadához.",
+   "first_seen": "2026-12-11T17:03:42+00:00"
   },
   {
    "id": "rss-www-blendernation-com-2026-12-10-polygraph-check-your-scene-against-real-budgets-and-see-e",
