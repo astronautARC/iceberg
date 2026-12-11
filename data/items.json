@@ -1,8 +1,54 @@
 {
- "updated": "2026-12-10T17:03:50+00:00",
- "last_morning": "2026-12-10",
+ "updated": "2026-12-11T05:03:41+00:00",
+ "last_morning": "2026-12-11",
  "last_evening": "2026-12-10",
  "items": [
+  {
+   "id": "yt-KUA9qgBMpG8",
+   "cat": "comfy",
+   "title": "How to Use Custom Nodes on Comfy Cloud | ComfyUI Extension Manager",
+   "date": "2026-12-11",
+   "src": "YouTube · ComfyUI",
+   "url": "https://www.youtube.com/watch?v=KUA9qgBMpG8",
+   "tags": [
+    "comfyui",
+    "workflow"
+   ],
+   "lead": "A Comfy Cloudon az Extension Manager segítségével saját node-csomagok, modellek és LoRA-k telepíthetők a vásznon belül, a környezet pedig a háttérben épül fel.",
+   "first_seen": "2026-12-11T05:03:41+00:00",
+   "yt": "KUA9qgBMpG8"
+  },
+  {
+   "id": "rss-www-blendernation-com-2026-12-10-polygraph-check-your-scene-against-real-budgets-and-see-e",
+   "cat": "3d",
+   "title": "Polygraph: check your scene against real budgets and see exactly what to cut",
+   "date": "2026-12-10",
+   "src": "BlenderNation",
+   "url": "https://www.blendernation.com/2026/12/10/polygraph-check-your-scene-against-real-budgets-and-see-exactly-what-to-cut/",
+   "tags": [
+    "blender",
+    "3d"
+   ],
+   "lead": "A Polygraph Blender-bővítmény a jelenetben élőben mutatja a játékmotor által ténylegesen importált vertexszámot, és ellenőrzi a platformok költségvetési limitjeit.",
+   "first_seen": "2026-12-11T05:03:41+00:00",
+   "img": "https://www.blendernation.com/wp-content/uploads/2026/12/polygraph-blendernation-1456x672-1-800x450.jpg.webp"
+  },
+  {
+   "id": "yt-fDZ8GX4aGzc",
+   "cat": "claude",
+   "title": "I Tried Making a Viral Roblox Game With AI - It Made $1,008 in 7 Days",
+   "date": "2026-12-10",
+   "src": "YouTube · Sanji Nai-Chien",
+   "url": "https://www.youtube.com/watch?v=fDZ8GX4aGzc",
+   "tags": [
+    "claude",
+    "mcp",
+    "skill"
+   ],
+   "lead": "Claude MCP-szerverrel kötődik a Roblox Studióhoz, a Higgsfield AI-t is bekötve három prompttal épít gyűjtögető szimulátort. A videó bemutatja a hét napos bevételt.",
+   "first_seen": "2026-12-11T05:03:41+00:00",
+   "yt": "fDZ8GX4aGzc"
+  },
   {
    "id": "yt-ktJv5aC99C4",
    "cat": "comfy",
@@ -306,6 +352,21 @@
    "lead": "A CGconnect bérfelmérése és az építész-piaci kutatások alapján a videó azt vizsgálja, mit mutatnak az adatok az AI hatásáról az archviz területén. A foglalt stúdiók és a csökkenő jövedelmek egyszerre léteznek.",
    "first_seen": "2026-12-09T05:03:45+00:00",
    "yt": "1ODgdoY-w3c"
+  },
+  {
+   "id": "yt-zZrDuQO_srI",
+   "cat": "3d",
+   "title": "Image to 3D Print in Seconds: Hi3D Flash Chess Set Test",
+   "date": "2026-12-08",
+   "src": "YouTube · Vladimir Chopine [GeekatPlay]",
+   "url": "https://www.youtube.com/watch?v=zZrDuQO_srI",
+   "tags": [
+    "3d",
+    "workflow"
+   ],
+   "lead": "Hat AI-képből készül egy teljes sakkészlet: minden bábu egyetlen képből nyomtatható 3D-modellt kap a Hi3D Flash segítségével, majd FDM nyomtatón, PETG-ben készül el. A videó szponzorált.",
+   "first_seen": "2026-12-11T05:03:41+00:00",
+   "yt": "zZrDuQO_srI"
   },
   {
    "id": "yt-4MvFVwNiNp4",

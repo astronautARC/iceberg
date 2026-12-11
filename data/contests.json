@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-10T17:03:50+00:00",
- "last_research": "2026-12-09",
+ "updated": "2026-12-11T05:03:41+00:00",
+ "last_research": "2026-12-11",
  "items": [
   {
    "id": "c-higgsfield-ai-contests-talent-contest",
@@ -855,6 +855,75 @@
    ],
    "lead": "Generatív AI-t érdemben használó filmeket kell beadni négy kategóriában a FilmFreeway-n keresztül. A nevezési határidő 2027. január 10.; a díjakról és a nevezési díjról a forrás nem közöl adatot.",
    "first_seen": "2026-12-09T05:03:45+00:00"
+  },
+  {
+   "id": "c-higgsfield-ai",
+   "cat": "palyazat",
+   "title": "Higgsfield Runtime Contest (AI videó hackathon)",
+   "date": "2026-12-11",
+   "src": "Higgsfield",
+   "url": "https://higgsfield.ai/",
+   "deadline": "2026-12-13",
+   "elig": "check",
+   "fee": "ingyenes",
+   "tags": [
+    "ai-film",
+    "pénzdíj",
+    "kredit"
+   ],
+   "lead": "45–90 másodperces, vízszintes vagy négyzetes videó készítendő Cinema Studio-ban, nevezési határidő 2026-12-13 12:00 UTC. Összdíjazás 500 000 USD készpénz (5×50 000, 50×5 000 USD). A határidőt aliteq.com-os összefoglaló közli a Higgsfield changelogjára hivatkozva.",
+   "first_seen": "2026-12-11T05:03:41+00:00"
+  },
+  {
+   "id": "c-higgsfield-ai-blog-higgsfield-arena-prompt-battle",
+   "cat": "palyazat",
+   "title": "Higgsfield Arena Prompt Battle",
+   "date": "2026-12-11",
+   "src": "Higgsfield",
+   "url": "https://higgsfield.ai/blog/higgsfield-arena-prompt-battle",
+   "deadline": "2026-12-16",
+   "elig": "check",
+   "fee": "ingyenes",
+   "tags": [
+    "ai-film",
+    "pénzdíj"
+   ],
+   "lead": "Videó-prompt beküldése referenciával; két vak modell generál klipet, a közönség szavaz. Készpénzdíj összesen 500 000 USD, legfeljebb 93 helyezésnek. A határidőt eredetileg december 10-re írták, később december 16. 20:00 UTC-re hosszabbították.",
+   "first_seen": "2026-12-11T05:03:41+00:00"
+  },
+  {
+   "id": "c-indianpixels-com",
+   "cat": "palyazat",
+   "title": "Indian Pixels AI Film Festival",
+   "date": "2026-12-11",
+   "src": "Indian Pixels",
+   "url": "https://indianpixels.com",
+   "deadline": "2027-01-15",
+   "elig": "check",
+   "fee": "ingyenes",
+   "tags": [
+    "ai-film",
+    "fesztivál"
+   ],
+   "lead": "Legfeljebb 10 perces, AI-t szövegben, hangban vagy videóban használó film nevezhető. A nevezés ingyenes, a beadási határidő 2027. január 15., 23:59 IST. Díjazásról a forrás nem számol be részletesen.",
+   "first_seen": "2026-12-11T05:03:41+00:00"
+  },
+  {
+   "id": "c-aifilmcontests-com-topics-ai-film-festivals-in-asia-2027",
+   "cat": "palyazat",
+   "title": "AIU Kuwait International Film Festival – AI in Film (Shorts)",
+   "date": "2026-12-11",
+   "src": "American International University (Kuwait)",
+   "url": "https://aifilmcontests.com/topics/ai-film-festivals-in-asia-2027",
+   "deadline": "2027-01-05",
+   "elig": "check",
+   "fee": "nincs megadva",
+   "tags": [
+    "ai-film",
+    "fesztivál"
+   ],
+   "lead": "AI-val készült rövidfilm nevezhető az AI in Film (Shorts) kategóriába, a fődíj a legjobb AI-filmnek jár. A határidő 2027. január 5.; a FilmFreeway-es hivatalos oldal és a díjösszeg nem lett ellenőrizve.",
+   "first_seen": "2026-12-11T05:03:41+00:00"
   }
  ]
 }
