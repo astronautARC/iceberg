@@ -1,8 +1,38 @@
 {
- "updated": "2026-12-12T05:03:37+00:00",
+ "updated": "2026-12-12T17:03:35+00:00",
  "last_morning": "2026-12-12",
- "last_evening": "2026-12-11",
+ "last_evening": "2026-12-12",
  "items": [
+  {
+   "id": "rss-www-blendernation-com-2026-12-12-best-of-blender-artists-2026-50",
+   "cat": "3d",
+   "title": "Best of Blender Artists: 2026-50",
+   "date": "2026-12-12",
+   "src": "BlenderNation",
+   "url": "https://www.blendernation.com/2026/12/12/best-of-blender-artists-2026-50/",
+   "tags": [
+    "blender",
+    "3d"
+   ],
+   "lead": "A Blender Artists fórum heti válogatása a közösség legjobb munkáiból, Blender-alkotásokra fókuszálva.",
+   "first_seen": "2026-12-12T17:03:35+00:00",
+   "img": "https://www.blendernation.com/wp-content/uploads/2026/12/fish-bowl-floral-arrangement-geometry-node-flower-generator-in-blender-800x450.jpg.webp"
+  },
+  {
+   "id": "rss-www-blendernation-com-2026-12-12-curve-sculpt-3d-sculpt-along-3d-curves-in-blender",
+   "cat": "3d",
+   "title": "Curve Sculpt 3D: Sculpt Along 3D Curves in Blender",
+   "date": "2026-12-12",
+   "src": "BlenderNation",
+   "url": "https://www.blendernation.com/2026/12/12/curve-sculpt-3d-sculpt-along-3d-curves-in-blender/",
+   "tags": [
+    "blender",
+    "3d"
+   ],
+   "lead": "Mark Kingsnorth Curve Sculpt 3D nevű Blender-bővítménye szerkeszthető görbéket rajzol meshre, és a natív ecsetekkel lehet mentén szobrászkodni.",
+   "first_seen": "2026-12-12T17:03:35+00:00",
+   "img": "https://www.blendernation.com/wp-content/uploads/2026/12/Curve_Sculpt_3D_BlenderNation-800x450.png.webp"
+  },
   {
    "id": "yt-UmwvtzxHVLw",
    "cat": "comfy",
