@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-12T17:03:35+00:00",
- "last_research": "2026-12-11",
+ "updated": "2026-12-13T05:03:51+00:00",
+ "last_research": "2026-12-13",
  "items": [
   {
    "id": "c-higgsfield-ai-contests-talent-contest",
@@ -924,6 +924,23 @@
    ],
    "lead": "AI-val készült rövidfilm nevezhető az AI in Film (Shorts) kategóriába, a fődíj a legjobb AI-filmnek jár. A határidő 2027. január 5.; a FilmFreeway-es hivatalos oldal és a díjösszeg nem lett ellenőrizve.",
    "first_seen": "2026-12-11T05:03:41+00:00"
+  },
+  {
+   "id": "c-aifilmfest-org",
+   "cat": "palyazat",
+   "title": "AI International Film Festival",
+   "date": "2026-12-13",
+   "src": "AI International Film Festival",
+   "url": "https://aifilmfest.org/",
+   "deadline": "2026-12-21",
+   "elig": "check",
+   "fee": "nincs megadva",
+   "tags": [
+    "ai-film",
+    "fesztivál"
+   ],
+   "lead": "AI-val készült rövidfilm, bármilyen AI-eszközzel és hibrid munkafolyamattal, FilmFreeway-n keresztül. Az oldal szerint a regular határidő december 21., de egy 'Submit · Nov 30' felirat is szerepel rajta, ezért nevezés előtt ellenőrizd. Díj: nincs megadva.",
+   "first_seen": "2026-12-13T05:03:51+00:00"
   }
  ]
 }

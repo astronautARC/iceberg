@@ -1,8 +1,70 @@
 {
- "updated": "2026-12-12T17:03:35+00:00",
- "last_morning": "2026-12-12",
+ "updated": "2026-12-13T05:03:51+00:00",
+ "last_morning": "2026-12-13",
  "last_evening": "2026-12-12",
  "items": [
+  {
+   "id": "yt-bWk1NAefWKI",
+   "cat": "comfy",
+   "title": "Cut Video-to-Video Generation Time by 40% & Upscale with the latest Upscalers",
+   "date": "2026-12-13",
+   "src": "YouTube · AI Ninja",
+   "url": "https://www.youtube.com/watch?v=bWk1NAefWKI",
+   "tags": [
+    "comfyui",
+    "video",
+    "h3"
+   ],
+   "lead": "A TARA-H3 a natív Reference Token Drop funkcióval javítja a MiniMax H3 video-videó generálásának képkockánkénti időzítését, és az attention-számítást is csökkenti ComfyUI-ban.",
+   "first_seen": "2026-12-13T05:03:51+00:00",
+   "yt": "bWk1NAefWKI"
+  },
+  {
+   "id": "rss-www-blendernation-com-2026-12-12-lithi-procedural-rocks-formations-and-cliffs-for-blender",
+   "cat": "3d",
+   "title": "LITHI: Procedural rocks, formations and cliffs for Blender",
+   "date": "2026-12-12",
+   "src": "BlenderNation",
+   "url": "https://www.blendernation.com/2026/12/12/lithi-procedural-rocks-formations-and-cliffs-for-blender/",
+   "tags": [
+    "blender",
+    "3d"
+   ],
+   "lead": "A LITHI egy procedurális geológiai bővítmény Blenderhez (5.0 és újabb), amely sziklákat, képződményeket és sziklafalakat generál, és játékassetté alakítható eszközöket kínál.",
+   "first_seen": "2026-12-13T05:03:51+00:00",
+   "img": "https://www.blendernation.com/wp-content/uploads/2026/12/LITHI_BN_PostImage_DesertRock_Logo_1456x672-800x450.jpg.webp"
+  },
+  {
+   "id": "yt-yDzqnHNQuXI",
+   "cat": "claude",
+   "title": "3-Step Workflow To Make AI Short Drama (Full Tutorial)",
+   "date": "2026-12-12",
+   "src": "YouTube · Higgsfield AI",
+   "url": "https://www.youtube.com/watch?v=yDzqnHNQuXI",
+   "tags": [
+    "ai-film",
+    "claude",
+    "mcp"
+   ],
+   "lead": "A Higgsfield Short Drama Studio és Claude segítségével egy epizód egyetlen kérésből készíthető, majd a Higgsfield MCP-vel AI-drámasorozattá bővíthető.",
+   "first_seen": "2026-12-13T05:03:51+00:00",
+   "yt": "yDzqnHNQuXI"
+  },
+  {
+   "id": "rss-www-blendernation-com-2026-12-12-snowy-adventure-cg-boosts-new-blender-3d-art-challenge",
+   "cat": "3d",
+   "title": "Snowy Adventure: CG Boost’s new Blender 3D art challenge",
+   "date": "2026-12-12",
+   "src": "BlenderNation",
+   "url": "https://www.blendernation.com/2026/12/12/snowy-adventure-cg-boosts-new-blender-3d-art-challenge/",
+   "tags": [
+    "blender",
+    "3d"
+   ],
+   "lead": "A CG Boost kezdőknek szóló Blender-kihívása a hóhoz kapcsolódik: 3D still render készítése a Snowy Adventure témában, viewport-képernyőképpel, 2027. január 8-ig.",
+   "first_seen": "2026-12-13T05:03:51+00:00",
+   "img": "https://www.blendernation.com/wp-content/uploads/2026/12/snowy-adventure-cgboost-800x450.jpg.webp"
+  },
   {
    "id": "rss-www-blendernation-com-2026-12-12-best-of-blender-artists-2026-50",
    "cat": "3d",
@@ -47,6 +109,20 @@
    "lead": "Ingyenes, helyi ComfyUI node-csomag, amely egyetlen promptból önálló HTML5 retro játékot generál, pixel-art sprite-okkal, pályákkal és főellenfelekkel.",
    "first_seen": "2026-12-12T05:03:37+00:00",
    "yt": "UmwvtzxHVLw"
+  },
+  {
+   "id": "rss-www-blendernation-com-2026-12-11-blender-jobs-for-december-11-2026",
+   "cat": "3d",
+   "title": "Blender Jobs for December 11, 2026",
+   "date": "2026-12-11",
+   "src": "BlenderNation",
+   "url": "https://www.blendernation.com/2026/12/11/blender-jobs-for-december-11-2026/",
+   "tags": [
+    "blender"
+   ],
+   "lead": "Friss Blender-állásajánlatok a Blender Artists, ArtStation és 3djobs.xyz oldalakról, köztük haladó lighting artist és Geometry Nodes, illetve Python-tudást igénylő pozíciók.",
+   "first_seen": "2026-12-13T05:03:51+00:00",
+   "img": "https://www.blendernation.com/wp-content/uploads/2021/08/low-poly-office-file.jpeg"
   },
   {
    "id": "rss-www-blendernation-com-2026-12-11-from-intact-house-to-ruin-with-geometry-nodes-in-blender",
