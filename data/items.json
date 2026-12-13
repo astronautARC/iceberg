@@ -1,8 +1,37 @@
 {
- "updated": "2026-12-13T05:03:51+00:00",
+ "updated": "2026-12-13T17:03:38+00:00",
  "last_morning": "2026-12-13",
- "last_evening": "2026-12-12",
+ "last_evening": "2026-12-13",
  "items": [
+  {
+   "id": "rss-www-blendernation-com-2026-12-13-blender-org-user-story-a-customised-blender-workflow-for",
+   "cat": "3d",
+   "title": "Blender.org User Story: a customised Blender workflow for game assets at Arrowhead",
+   "date": "2026-12-13",
+   "src": "BlenderNation",
+   "url": "https://www.blendernation.com/2026/12/13/blender-org-user-story-a-customised-blender-workflow-for-game-assets-at-arrowhead/",
+   "tags": [
+    "blender",
+    "3d"
+   ],
+   "lead": "Christian Forsgren, az Arrowhead Game Studios concept artistja bemutatja, hogyan szabja testre a Blendert játékassetek készítéséhez, a Helldivers 2 egyik elemén keresztül.",
+   "first_seen": "2026-12-13T17:03:38+00:00",
+   "img": "https://www.blendernation.com/wp-content/uploads/2026/12/fdb79ccbc25bf1e9.png"
+  },
+  {
+   "id": "rss-www-blendernation-com-2026-12-13-blender-5-3-1-released-with-67-bug-fixes",
+   "cat": "3d",
+   "title": "Blender 5.3.1 released with 67 bug fixes",
+   "date": "2026-12-13",
+   "src": "BlenderNation",
+   "url": "https://www.blendernation.com/2026/12/13/blender-5-3-1-released-with-67-bug-fixes/",
+   "tags": [
+    "blender"
+   ],
+   "lead": "A Blender 5.3.1 javítókiadás 67 hibát javít az 5.3-ban, ezért az 5.3-at használóknak ajánlott frissíteni. Többek között Vulkan, Cycles és anyagmegjelenítési problémákat érint.",
+   "first_seen": "2026-12-13T17:03:38+00:00",
+   "img": "https://www.blendernation.com/wp-content/uploads/2017/07/BlenderDesktopLogo-728x336-702x336.png"
+  },
   {
    "id": "yt-bWk1NAefWKI",
    "cat": "comfy",
@@ -18,6 +47,20 @@
    "lead": "A TARA-H3 a natív Reference Token Drop funkcióval javítja a MiniMax H3 video-videó generálásának képkockánkénti időzítését, és az attention-számítást is csökkenti ComfyUI-ban.",
    "first_seen": "2026-12-13T05:03:51+00:00",
    "yt": "bWk1NAefWKI"
+  },
+  {
+   "id": "yt-1Wy3MoLEef0",
+   "cat": "claude",
+   "title": "How Small Teams Make Anime Affordable ~",
+   "date": "2026-12-12",
+   "src": "YouTube · Royal Skies",
+   "url": "https://www.youtube.com/watch?v=1Wy3MoLEef0",
+   "tags": [
+    "ai-film"
+   ],
+   "lead": "Kis csapatok AI-val készült anime-produkciójának gyártási költségeit és munkafolyamatát mutatja be. A leírásban promóciós kód és affiliate link szerepel.",
+   "first_seen": "2026-12-13T17:03:38+00:00",
+   "yt": "1Wy3MoLEef0"
   },
   {
    "id": "rss-www-blendernation-com-2026-12-12-lithi-procedural-rocks-formations-and-cliffs-for-blender",
