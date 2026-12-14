@@ -1,8 +1,124 @@
 {
- "updated": "2026-12-14T05:03:52+00:00",
+ "updated": "2026-12-14T17:03:49+00:00",
  "last_morning": "2026-12-14",
- "last_evening": "2026-12-13",
+ "last_evening": "2026-12-14",
  "items": [
+  {
+   "id": "yt-b7Z7HqOoX-E",
+   "cat": "3d",
+   "title": "I Tested GPT 6.3 Astra vs. Gemini 4 Neon on DIFFICULT 3D Video Tasks",
+   "date": "2026-12-14",
+   "src": "YouTube · AsapGuide",
+   "url": "https://www.youtube.com/watch?v=b7Z7HqOoX-E",
+   "tags": [
+    "blender",
+    "video",
+    "ai-film"
+   ],
+   "lead": "Összehasonlítás a GPT 6.3 Astra és a Gemini 4 Neon modellről nehéz 3D- és videofeladatokon: egy Blenderben újraalkotott filmjelenet és egy AI-val készült termékreklám, az eredmények minőségével és futási idejével együtt.",
+   "first_seen": "2026-12-14T17:03:49+00:00",
+   "yt": "b7Z7HqOoX-E"
+  },
+  {
+   "id": "yt-7rgBOAX_PGU",
+   "cat": "claude",
+   "title": "NEW KLING 4.5 IS AMAZING",
+   "date": "2026-12-14",
+   "src": "YouTube · Sebastian Kamph",
+   "url": "https://www.youtube.com/watch?v=7rgBOAX_PGU",
+   "tags": [
+    "video",
+    "ai-film"
+   ],
+   "lead": "Videó a Kling 4.5 AI-videógeneráló modellről. A leírás csak csatornalinkeket tartalmaz, a modell képességeivel kapcsolatos részletek a címből nem állapíthatók meg.",
+   "first_seen": "2026-12-14T17:03:49+00:00",
+   "yt": "7rgBOAX_PGU"
+  },
+  {
+   "id": "yt-kkRFsb6DQzU",
+   "cat": "3d",
+   "title": "Maxon’s NEW Render Trick + Nano Banana 3 Gets LAYERS! | Motion Mondays",
+   "date": "2026-12-14",
+   "src": "YouTube · School of Motion",
+   "url": "https://www.youtube.com/watch?v=kkRFsb6DQzU",
+   "tags": [
+    "3d",
+    "motion"
+   ],
+   "lead": "A School of Motion Motion Mondays epizódja a Maxon Redshift új animált kivágás-funkciójáról és a Nano Banana 3 képszétbontó funkciójáról szól, emellett egy Blender-termékvizualizációs kurzus is szerepel.",
+   "first_seen": "2026-12-14T17:03:49+00:00",
+   "yt": "kkRFsb6DQzU"
+  },
+  {
+   "id": "rss-www-blendernation-com-2026-12-14-prorender-cloud-gpu-rendering-for-blender-cycles-artists",
+   "cat": "3d",
+   "title": "ProRender Cloud: GPU rendering for Blender Cycles artists and studios",
+   "date": "2026-12-14",
+   "src": "BlenderNation",
+   "url": "https://www.blendernation.com/2026/12/14/prorender-cloud-gpu-rendering-for-blender-cycles-artists-and-studios/",
+   "tags": [
+    "blender",
+    "3d"
+   ],
+   "lead": "A ProRender Cloud egy GPU-alapú renderfarm Blender Cycles-hez, amelyet egy Blender-bővítményen keresztül lehet használni a renderek beküldésére és figyelésére.",
+   "first_seen": "2026-12-14T17:03:49+00:00",
+   "img": "https://www.blendernation.com/wp-content/uploads/2026/11/addon-screenshot-800x450.png.webp"
+  },
+  {
+   "id": "rss-www-blendernation-com-2026-12-14-add-your-own-startup-setups-to-blenders-splash-screen",
+   "cat": "3d",
+   "title": "Add your own startup setups to Blender’s splash screen",
+   "date": "2026-12-14",
+   "src": "BlenderNation",
+   "url": "https://www.blendernation.com/2026/12/14/add-your-own-startup-setups-to-blenders-splash-screen/",
+   "tags": [
+    "blender"
+   ],
+   "lead": "Leírás arról, hogyan lehet saját világítási vagy jelenetbeállítást hozzáadni a Blender indítóképernyőjéhez, az általános és a szobrászati beállítások mellé indítási opcióként.",
+   "first_seen": "2026-12-14T17:03:49+00:00",
+   "img": "https://www.blendernation.com/wp-content/uploads/2026/12/blender-custom-startup-splash-800x450.jpg.webp"
+  },
+  {
+   "id": "rss-www-cgchannel-com-2026-12-adobe-releases-substance-3d-designer-16-1",
+   "cat": "3d",
+   "title": "Adobe releases Substance 3D Designer 16.1",
+   "date": "2026-12-14",
+   "src": "CG Channel",
+   "url": "https://www.cgchannel.com/2026/12/adobe-releases-substance-3d-designer-16-1/",
+   "tags": [
+    "3d",
+    "vfx"
+   ],
+   "lead": "Az Adobe megjelentette a Substance 3D Designer 16.1 verzióját, amely játék- és VFX-anyagok készítésére szolgál. Új a MaterialX-támogatás és a csomópontgráf megújult megjelenése.",
+   "first_seen": "2026-12-14T17:03:49+00:00"
+  },
+  {
+   "id": "rss-www-cgchannel-com-2026-12-adobe-releases-substance-3d-sampler-6-1",
+   "cat": "3d",
+   "title": "Adobe releases Substance 3D Sampler 6.1",
+   "date": "2026-12-14",
+   "src": "CG Channel",
+   "url": "https://www.cgchannel.com/2026/12/adobe-releases-substance-3d-sampler-6-1/",
+   "tags": [
+    "3d",
+    "vfx"
+   ],
+   "lead": "Az Adobe megjelentette a Substance 3D Sampler 6.1 verziót, amely alacsony teljesítményű gépekre szánt Performance módot kapott. A kiadás további változásokat is tartalmaz.",
+   "first_seen": "2026-12-14T17:03:49+00:00"
+  },
+  {
+   "id": "rss-www-cgchannel-com-2026-12-watch-basefxs-varied-vfx-breakdown-for-visionquest",
+   "cat": "3d",
+   "title": "Watch Base FX’s varied VFX breakdown for VisionQuest",
+   "date": "2026-12-14",
+   "src": "CG Channel",
+   "url": "https://www.cgchannel.com/2026/12/watch-basefxs-varied-vfx-breakdown-for-visionquest/",
+   "tags": [
+    "vfx"
+   ],
+   "lead": "A Base FX bemutatta a Marvel-sorozat, a VisionQuest 684 VFX-shotjának breakdownját, Madripoor városától a szétroncsolt szemgolyóig.",
+   "first_seen": "2026-12-14T17:03:49+00:00"
+  },
   {
    "id": "yt-AvHtjjGs_Rs",
    "cat": "comfy",
@@ -95,6 +211,19 @@
    "lead": "A TARA-H3 a natív Reference Token Drop funkcióval javítja a MiniMax H3 video-videó generálásának képkockánkénti időzítését, és az attention-számítást is csökkenti ComfyUI-ban.",
    "first_seen": "2026-12-13T05:03:51+00:00",
    "yt": "bWk1NAefWKI"
+  },
+  {
+   "id": "rss-www-cgchannel-com-2026-12-free-tutorial-master-fur-sculpting-in-zbrush",
+   "cat": "3d",
+   "title": "Free tutorial: Master Fur Sculpting in ZBrush",
+   "date": "2026-12-12",
+   "src": "CG Channel",
+   "url": "https://www.cgchannel.com/2026/12/free-tutorial-master-fur-sculpting-in-zbrush/",
+   "tags": [
+    "3d"
+   ],
+   "lead": "Krystal Sae Eua, a Blizzard Entertainment művésze ingyenes, 30 perces videós oktatóanyagban mutatja be a szőrszobrászat production-beli technikáit ZBrushban.",
+   "first_seen": "2026-12-14T17:03:49+00:00"
   },
   {
    "id": "yt-1Wy3MoLEef0",
@@ -424,6 +553,21 @@
    "lead": "A Comfy Cloudon az Extension Manager segítségével saját node-csomagok, modellek és LoRA-k telepíthetők a vásznon belül, a környezet pedig a háttérben épül fel.",
    "first_seen": "2026-12-11T05:03:41+00:00",
    "yt": "KUA9qgBMpG8"
+  },
+  {
+   "id": "yt-xO6M4Wq-z2M",
+   "cat": "claude",
+   "title": "Before You Write Off AI Video, Watch This",
+   "date": "2026-12-10",
+   "src": "YouTube · Artlist",
+   "url": "https://www.youtube.com/watch?v=xO6M4Wq-z2M",
+   "tags": [
+    "ai-film",
+    "video"
+   ],
+   "lead": "Az Artlist videója az AI-videók realizmusáról szól, a leírás szerint a Seedance modellel készült rövidfilmre hivatkozik. A leírás főleg promóciós linkeket tartalmaz.",
+   "first_seen": "2026-12-14T17:03:49+00:00",
+   "yt": "xO6M4Wq-z2M"
   },
   {
    "id": "rss-www-cgchannel-com-2026-12-maxon-releases-redshift-2027-1",
