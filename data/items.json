@@ -1,8 +1,56 @@
 {
- "updated": "2026-12-13T17:03:38+00:00",
- "last_morning": "2026-12-13",
+ "updated": "2026-12-14T05:03:52+00:00",
+ "last_morning": "2026-12-14",
  "last_evening": "2026-12-13",
  "items": [
+  {
+   "id": "yt-AvHtjjGs_Rs",
+   "cat": "comfy",
+   "title": "The Ultimate Video Face Fix: Faceswap LoRA, Flawless Expression Sync, and Bidirectional Tracking",
+   "date": "2026-12-14",
+   "src": "YouTube · Veteran AI",
+   "url": "https://www.youtube.com/watch?v=AvHtjjGs_Rs",
+   "tags": [
+    "comfyui",
+    "workflow",
+    "video",
+    "vfx"
+   ],
+   "lead": "Új ComfyUI-s videó-arcjavító workflow faceswap LoRA-val, kifejezés-szinkronnal és fejfordulásnál is működő arckövetéssel. Az identitás-eltolódás és a lassú videó-videó renderelés csökkentésére készült.",
+   "first_seen": "2026-12-14T05:03:52+00:00",
+   "yt": "AvHtjjGs_Rs"
+  },
+  {
+   "id": "yt-N8HaOdW9VWw",
+   "cat": "claude",
+   "title": "Stunning Results With the New Nano Banana 3 + HappyWan",
+   "date": "2026-12-13",
+   "src": "YouTube · Vladimir Chopine [GeekatPlay]",
+   "url": "https://www.youtube.com/watch?v=N8HaOdW9VWw",
+   "tags": [
+    "ai-film",
+    "video"
+   ],
+   "lead": "Szponzorált videó, amely Nano Banana 3 képekből és a HappyWan videómodellel készült rokokó bálos jelenet lépésenkénti felépítését mutatja, a promptokkal és a hibás jelenet javításával.",
+   "first_seen": "2026-12-14T05:03:52+00:00",
+   "yt": "N8HaOdW9VWw"
+  },
+  {
+   "id": "rss-www-blendernation-com-2026-12-13-treets-procedural-trees-with-wind-falling-leaves-and-seas",
+   "cat": "3d",
+   "title": "Treets: procedural trees with wind, falling leaves and seasonal effects",
+   "date": "2026-12-13",
+   "src": "BlenderNation",
+   "url": "https://www.blendernation.com/2026/12/13/treets-procedural-trees-with-wind-falling-leaves-and-seasonal-effects/",
+   "tags": [
+    "blender",
+    "3d",
+    "vfx"
+   ],
+   "lead": "Treets: Blender-bővítmény procedurális fákhoz, szél- és lehulló levél animációval, évszakos effektekkel (hó, por, gyümölcs) és saját levél- és kéreganyagok támogatásával.",
+   "first_seen": "2026-12-14T05:03:52+00:00",
+   "img": "https://www.blendernation.com/wp-content/uploads/2026/12/treets-forest-800x450.jpg.webp"
+  },
   {
    "id": "rss-www-blendernation-com-2026-12-13-blender-org-user-story-a-customised-blender-workflow-for",
    "cat": "3d",
