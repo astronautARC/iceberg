@@ -1,8 +1,85 @@
 {
- "updated": "2026-12-15T05:03:54+00:00",
+ "updated": "2026-12-15T17:03:45+00:00",
  "last_morning": "2026-12-15",
- "last_evening": "2026-12-14",
+ "last_evening": "2026-12-15",
  "items": [
+  {
+   "id": "yt-M6HMmo-yrqA",
+   "cat": "comfy",
+   "title": "Ideogram 4.6 & Ming Image 0.2 in ComfyUI | 13 Design Workflows (Ep47)",
+   "date": "2026-12-15",
+   "src": "YouTube · pixaroma",
+   "url": "https://www.youtube.com/watch?v=M6HMmo-yrqA",
+   "tags": [
+    "comfyui",
+    "workflow"
+   ],
+   "lead": "Az Ideogram 4.6 és a Ming Image 0.2 képmodell tesztje ComfyUI-ban, tipográfiát és design feladatokat igénylő munkákon. A videó 13 ingyenes workflow-t is bemutat.",
+   "first_seen": "2026-12-15T17:03:45+00:00",
+   "yt": "M6HMmo-yrqA"
+  },
+  {
+   "id": "rss-www-cgchannel-com-2026-12-discover-how-the-third-floor-created-optimus-prime-awakening",
+   "cat": "3d",
+   "title": "Discover how The Third Floor made Optimus Prime: Awakening",
+   "date": "2026-12-15",
+   "src": "CG Channel",
+   "url": "https://www.cgchannel.com/2026/12/discover-how-the-third-floor-created-optimus-prime-awakening/",
+   "tags": [
+    "vfx",
+    "3d"
+   ],
+   "lead": "A The Third Floor stúdió munkamódszere az Optimus Prime: Awakening animációs rövidfilmhez, rigging-megoldásokkal és a Hummingbird valós idejű világítórendszerrel.",
+   "first_seen": "2026-12-15T17:03:45+00:00"
+  },
+  {
+   "id": "yt-H9o8Tv3A0AM",
+   "cat": "comfy",
+   "title": "MiniMax H3 Character Swap CodecOPSD In ComfyUI : Token Drop And  How Is That Perform?",
+   "date": "2026-12-15",
+   "src": "YouTube · Benji’s AI Playground",
+   "url": "https://www.youtube.com/watch?v=H9o8Tv3A0AM",
+   "tags": [
+    "comfyui",
+    "video",
+    "h3"
+   ],
+   "lead": "A CodecOPSD LoRA használata a MiniMax H3 Ref2VA modellel ComfyUI-ban videó-videó karaktercserére, kétlépcsős mintavételezéssel és arcjavítási láncolattal.",
+   "first_seen": "2026-12-15T17:03:45+00:00",
+   "yt": "H9o8Tv3A0AM"
+  },
+  {
+   "id": "yt-UrltCj-aznI",
+   "cat": "claude",
+   "title": "I Tested 5 AI Video Models — Only One Is Worth Your Money in 2027",
+   "date": "2026-12-15",
+   "src": "YouTube · Sanji Nai-Chien",
+   "url": "https://www.youtube.com/watch?v=UrltCj-aznI",
+   "tags": [
+    "claude",
+    "mcp",
+    "ai-film",
+    "blender"
+   ],
+   "lead": "Egy AI-videós reklámjelenet felépítése: a kamermozgásokat és vágásokat Claude MCP-n keresztül vezérelt Blenderben rögzítik, a videómodell pedig a Seedance 2.5 Higgsfielden.",
+   "first_seen": "2026-12-15T17:03:45+00:00",
+   "yt": "UrltCj-aznI"
+  },
+  {
+   "id": "yt-hR5P_yhTP0Q",
+   "cat": "comfy",
+   "title": "Ideogram 4.6 in Comfy UI: BBox Control & Multi-Image Guide",
+   "date": "2026-12-15",
+   "src": "YouTube · AI Ninja",
+   "url": "https://www.youtube.com/watch?v=hR5P_yhTP0Q",
+   "tags": [
+    "comfyui",
+    "workflow"
+   ],
+   "lead": "Az Ideogram 4.6 Dev nyílt súlyú képmodell használata ComfyUI-ban, BBox-alapú vezérléssel és több képes szerkesztéssel, a modell specifikációinak ismertetésével.",
+   "first_seen": "2026-12-15T17:03:45+00:00",
+   "yt": "hR5P_yhTP0Q"
+  },
   {
    "id": "rss-blog-comfy-org-p-ideogram-46-open-weights-are-now",
    "cat": "comfy",
@@ -17,6 +94,21 @@
    "lead": "Az Ideogram 4.6 képgeneráló és szerkesztő modell nyílt súlyai mostantól natívan elérhetők a ComfyUI-ban. A csomaggal két új node, a Magic Prompt és a Snapback is megjelent.",
    "first_seen": "2026-12-15T05:03:54+00:00",
    "img": "https://substack-post-media.s3.amazonaws.com/public/images/12abef96-ee57-4e45-bf63-57d358836c84_1920x1080.png"
+  },
+  {
+   "id": "yt-aqthFNqy_lA",
+   "cat": "comfy",
+   "title": "Every Popular AI's WEAKNESS",
+   "date": "2026-12-14",
+   "src": "YouTube · Royal Skies",
+   "url": "https://www.youtube.com/watch?v=aqthFNqy_lA",
+   "tags": [
+    "comfyui",
+    "ai-film"
+   ],
+   "lead": "A videó azt vizsgálja, miben gyengék a népszerű AI-modellek, és miért nem pótolhatják a művészeket. Időpontok szerint a DALL-E-korszakot és egy konkrét példát is bemutat.",
+   "first_seen": "2026-12-15T17:03:45+00:00",
+   "yt": "aqthFNqy_lA"
   },
   {
    "id": "rss-www-blendernation-com-2026-12-14-behind-the-scenes-the-world-behind-the-gpu",
@@ -165,6 +257,21 @@
    "lead": "Új ComfyUI-s videó-arcjavító workflow faceswap LoRA-val, kifejezés-szinkronnal és fejfordulásnál is működő arckövetéssel. Az identitás-eltolódás és a lassú videó-videó renderelés csökkentésére készült.",
    "first_seen": "2026-12-14T05:03:52+00:00",
    "yt": "AvHtjjGs_Rs"
+  },
+  {
+   "id": "yt-_RLBlFCz3-w",
+   "cat": "3d",
+   "title": "Why I spent $700,000 on this software",
+   "date": "2026-12-13",
+   "src": "YouTube · Blender Guru",
+   "url": "https://www.youtube.com/watch?v=_RLBlFCz3-w",
+   "tags": [
+    "3d",
+    "blender"
+   ],
+   "lead": "A Blender Guru videója egy 700 ezer dolláros szoftverbefektetésről szól. A leírás szerint a Poliigon Polydex nevű terméke a szponzor.",
+   "first_seen": "2026-12-15T17:03:45+00:00",
+   "yt": "_RLBlFCz3-w"
   },
   {
    "id": "yt-N8HaOdW9VWw",
