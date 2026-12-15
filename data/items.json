@@ -1,8 +1,38 @@
 {
- "updated": "2026-12-14T17:03:49+00:00",
- "last_morning": "2026-12-14",
+ "updated": "2026-12-15T05:03:54+00:00",
+ "last_morning": "2026-12-15",
  "last_evening": "2026-12-14",
  "items": [
+  {
+   "id": "rss-blog-comfy-org-p-ideogram-46-open-weights-are-now",
+   "cat": "comfy",
+   "title": "Ideogram 4.6 open weights are now available in ComfyUI",
+   "date": "2026-12-15",
+   "src": "ComfyUI blog",
+   "url": "https://blog.comfy.org/p/ideogram-46-open-weights-are-now",
+   "tags": [
+    "comfyui",
+    "workflow"
+   ],
+   "lead": "Az Ideogram 4.6 képgeneráló és szerkesztő modell nyílt súlyai mostantól natívan elérhetők a ComfyUI-ban. A csomaggal két új node, a Magic Prompt és a Snapback is megjelent.",
+   "first_seen": "2026-12-15T05:03:54+00:00",
+   "img": "https://substack-post-media.s3.amazonaws.com/public/images/12abef96-ee57-4e45-bf63-57d358836c84_1920x1080.png"
+  },
+  {
+   "id": "rss-www-blendernation-com-2026-12-14-behind-the-scenes-the-world-behind-the-gpu",
+   "cat": "3d",
+   "title": "Behind the Scenes: The World Behind the GPU",
+   "date": "2026-12-14",
+   "src": "BlenderNation",
+   "url": "https://www.blendernation.com/2026/12/14/behind-the-scenes-the-world-behind-the-gpu/",
+   "tags": [
+    "3d",
+    "blender"
+   ],
+   "lead": "Sysina szlovákiai 3D-művész egy saját grafikus kártyája köré épített miniatűr erdei falut készített, hat kis őrzővel. A cikk az alkotás kialakulási folyamatát is bemutatja.",
+   "first_seen": "2026-12-15T05:03:54+00:00",
+   "img": "https://www.blendernation.com/wp-content/uploads/2026/12/w02wk0.png"
+  },
   {
    "id": "yt-b7Z7HqOoX-E",
    "cat": "3d",

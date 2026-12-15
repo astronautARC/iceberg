@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-14T17:03:49+00:00",
- "last_research": "2026-12-13",
+ "updated": "2026-12-15T05:03:54+00:00",
+ "last_research": "2026-12-15",
  "items": [
   {
    "id": "c-higgsfield-ai-contests-talent-contest",
@@ -941,6 +941,40 @@
    ],
    "lead": "AI-val készült rövidfilm, bármilyen AI-eszközzel és hibrid munkafolyamattal, FilmFreeway-n keresztül. Az oldal szerint a regular határidő december 21., de egy 'Submit · Nov 30' felirat is szerepel rajta, ezért nevezés előtt ellenőrizd. Díj: nincs megadva.",
    "first_seen": "2026-12-13T05:03:51+00:00"
+  },
+  {
+   "id": "c-reelflix-app-competition",
+   "cat": "palyazat",
+   "title": "ReelFlix AI Series Competition",
+   "date": "2026-12-15",
+   "src": "ReelFlix (Hello Social Holdings Pty Ltd)",
+   "url": "https://reelflix.app/competition",
+   "deadline": "2026-12-31",
+   "elig": "ok",
+   "fee": "ingyenes",
+   "tags": [
+    "ai-film",
+    "pénzdíj"
+   ],
+   "lead": "Legalább 20, kb. 90 másodperces, 9:16-os, teljesen AI-val készült vertikális sorozatot kell beadni (a fődíjakhoz legalább 40 epizód). Díj: 50 000, 30 000 és 20 000 USD, öt darab 1000 USD vigasztalódíj és 24 hónapos terjesztési szerződés.",
+   "first_seen": "2026-12-15T05:03:54+00:00"
+  },
+  {
+   "id": "c-en-kursaalffss-com-festivals",
+   "cat": "palyazat",
+   "title": "KURSAAL-AI Film Festival San Sebastián (2027, 2. kiadás)",
+   "date": "2026-12-15",
+   "src": "Kursaal Film Festival San Sebastián (KFFSS)",
+   "url": "https://en.kursaalffss.com/festivals",
+   "deadline": "2027-01-31",
+   "elig": "ok",
+   "fee": "kb. 10 € (Festhome)",
+   "tags": [
+    "ai-film",
+    "fesztivál"
+   ],
+   "lead": "AI-eszközökkel készült rövidfilm, egészestés film vagy sorozat (sorozatnál az első két epizód) nevezhető online a Festhome-on. Pénzdíj nincs, a díjak trófeák; nem angol nyelvű filmekhez spanyol felirat kell.",
+   "first_seen": "2026-12-15T05:03:54+00:00"
   }
  ]
 }
