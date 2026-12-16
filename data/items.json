@@ -1,8 +1,97 @@
 {
- "updated": "2026-12-15T17:03:45+00:00",
- "last_morning": "2026-12-15",
+ "updated": "2026-12-16T05:03:40+00:00",
+ "last_morning": "2026-12-16",
  "last_evening": "2026-12-15",
  "items": [
+  {
+   "id": "yt-ri06UYs5cUs",
+   "cat": "comfy",
+   "title": "Nano Banana 3: Should Photoshop Be Worried? | Industry Pulse",
+   "date": "2026-12-16",
+   "src": "YouTube · CGconnect",
+   "url": "https://www.youtube.com/watch?v=ri06UYs5cUs",
+   "tags": [
+    "vfx",
+    "workflow"
+   ],
+   "lead": "Google Nano Banana 3 modellje pontos objektumszerkesztést, képek rétegekre bontását és átlátszó hátteret ígér. A 3D-s és építészeti vizualizációs szakemberek számára felmerül a kérdés, hogy ez komoly alternatíva-e a Photoshopos munkafolyamatokhoz.",
+   "first_seen": "2026-12-16T05:03:40+00:00",
+   "yt": "ri06UYs5cUs"
+  },
+  {
+   "id": "yt-tuep9QLiUJI",
+   "cat": "comfy",
+   "title": "44s Lossless AI Video! MiniMax H3 PrefixStream: Fix Quality Drop & Discontinuity",
+   "date": "2026-12-16",
+   "src": "YouTube · Veteran AI",
+   "url": "https://www.youtube.com/watch?v=tuep9QLiUJI",
+   "tags": [
+    "comfyui",
+    "h3",
+    "video"
+   ],
+   "lead": "A PrefixStream egy ComfyUI-bővítmény a MiniMax H3 modellhez. A leírás szerint a klipenkénti dekódolás és újrakódolás helyett a teljes folyamatot átalakítja, így a hosszabb AI-videók átmenetei nem romlanak le.",
+   "first_seen": "2026-12-16T05:03:40+00:00",
+   "yt": "tuep9QLiUJI"
+  },
+  {
+   "id": "yt-tvGRQ56VTEU",
+   "cat": "comfy",
+   "title": "ACE Music V1 Flash in ComfyUI: Free Open-Source AI Music Generator",
+   "date": "2026-12-16",
+   "src": "YouTube · ComfyUI",
+   "url": "https://www.youtube.com/watch?v=tvGRQ56VTEU",
+   "tags": [
+    "comfyui",
+    "workflow"
+   ],
+   "lead": "Az ACE Music V1 Flash nyílt súlyú zenegeneráló modell, amely helyben fut ComfyUI-ban. Szöveges leírásból, opcionálisan saját szöveggel teljes dalt készít, és ugyanabban a node-alapú munkafolyamatban használható, mint a kép- és videógenerálás.",
+   "first_seen": "2026-12-16T05:03:40+00:00",
+   "yt": "tvGRQ56VTEU"
+  },
+  {
+   "id": "rss-www-blendernation-com-2026-12-15-blender-after-an-after-effects-style-motion-graphics-add",
+   "cat": "3d",
+   "title": "Blender After: an After Effects-style motion graphics add-on for Blender",
+   "date": "2026-12-15",
+   "src": "BlenderNation",
+   "url": "https://www.blendernation.com/2026/12/15/blender-after-an-after-effects-style-motion-graphics-add-on-for-blender/",
+   "tags": [
+    "blender",
+    "motion"
+   ],
+   "lead": "A Blender After egy After Effects-stílusú motion graphics bővítmény Blenderhez, rétegekkel, alakzatokkal, maszkokkal és effektekkel. A rétegek bekerülhetnek a 3D-jelenetbe, így a szöveg maszk nélkül állhat objektumok mögött vagy tapadhat hozzájuk.",
+   "first_seen": "2026-12-16T05:03:40+00:00",
+   "img": "https://www.blendernation.com/wp-content/uploads/2026/12/blender-after-open-late-800x450.jpg.webp"
+  },
+  {
+   "id": "rss-www-blendernation-com-2026-12-15-blender-survey-2026-the-results-are-in",
+   "cat": "3d",
+   "title": "Blender Survey 2026: the results are in",
+   "date": "2026-12-15",
+   "src": "BlenderNation",
+   "url": "https://www.blendernation.com/2026/12/15/blender-survey-2026-the-results-are-in/",
+   "tags": [
+    "blender"
+   ],
+   "lead": "A Blender Survey 2026 eredményei elérhetők, a több mint 6400 kitöltő tapasztalatai és javaslatai alapján. Az eredményoldalon a válaszok böngészhetők.",
+   "first_seen": "2026-12-16T05:03:40+00:00",
+   "img": "https://www.blendernation.com/wp-content/uploads/2026/12/10a7b906c3a334c7.webp"
+  },
+  {
+   "id": "yt-RWFWBC6cPSY",
+   "cat": "comfy",
+   "title": "How to Convert Images into Vector Illustration Using Unlimited SVG LOCALLY",
+   "date": "2026-12-15",
+   "src": "YouTube · AsapGuide",
+   "url": "https://www.youtube.com/watch?v=RWFWBC6cPSY",
+   "tags": [
+    "workflow"
+   ],
+   "lead": "A Baidu Unlimited SVG modelljének helyi futtatása, amellyel raszterkép szerkeszthető SVG-vé alakítható. A videó a modell erősségeit és korlátait is bemutatja, például portrék esetén.",
+   "first_seen": "2026-12-16T05:03:40+00:00",
+   "yt": "RWFWBC6cPSY"
+  },
   {
    "id": "yt-M6HMmo-yrqA",
    "cat": "comfy",
@@ -350,6 +439,21 @@
    "yt": "bWk1NAefWKI"
   },
   {
+   "id": "yt-PsYyYLgem1o",
+   "cat": "claude",
+   "title": "Claude Can Now Build REAL Desktop Apps (Free + No Code)",
+   "date": "2026-12-12",
+   "src": "YouTube · The Tech Girl",
+   "url": "https://www.youtube.com/watch?v=PsYyYLgem1o",
+   "tags": [
+    "claude",
+    "skill"
+   ],
+   "lead": "Claude Artifacts segítségével készíthető asztali alkalmazások kódírás nélkül, az „Install as app” funkcióval telepíthetően. A bemutatott példák között e-mail-kezelő és teendőlista-alkalmazás szerepel.",
+   "first_seen": "2026-12-16T05:03:40+00:00",
+   "yt": "PsYyYLgem1o"
+  },
+  {
    "id": "rss-www-cgchannel-com-2026-12-free-tutorial-master-fur-sculpting-in-zbrush",
    "cat": "3d",
    "title": "Free tutorial: Master Fur Sculpting in ZBrush",
@@ -466,6 +570,20 @@
    "lead": "Ingyenes, helyi ComfyUI node-csomag, amely egyetlen promptból önálló HTML5 retro játékot generál, pixel-art sprite-okkal, pályákkal és főellenfelekkel.",
    "first_seen": "2026-12-12T05:03:37+00:00",
    "yt": "UmwvtzxHVLw"
+  },
+  {
+   "id": "rss-www-cgchannel-com-2026-12-film-quality-simulation-in-real-time-zibragds-1-0-debuts-at-sigg",
+   "cat": "3d",
+   "title": "Film-quality simulation in real time: ZibraGDS 1.0 makes its debut",
+   "date": "2026-12-11",
+   "src": "CG Channel",
+   "url": "https://www.cgchannel.com/2026/12/film-quality-simulation-in-real-time-zibragds-1-0-debuts-at-siggraph-asia/",
+   "tags": [
+    "vfx",
+    "3d"
+   ],
+   "lead": "A Zibra AI ZibraGDS 1.0 geometriatömörítési technológiája valós idejű, filmminőségű szimulációt tesz lehetővé. A bemutató a SIGGRAPH Asia rendezvényen hangzott el. Szponzorált tartalom.",
+   "first_seen": "2026-12-16T05:03:40+00:00"
   },
   {
    "id": "rss-www-blendernation-com-2026-12-11-blender-jobs-for-december-11-2026",
