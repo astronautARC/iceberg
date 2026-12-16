@@ -1,8 +1,92 @@
 {
- "updated": "2026-12-16T05:03:40+00:00",
+ "updated": "2026-12-16T17:03:37+00:00",
  "last_morning": "2026-12-16",
- "last_evening": "2026-12-15",
+ "last_evening": "2026-12-16",
  "items": [
+  {
+   "id": "yt-ss2FiTtnYm8",
+   "cat": "3d",
+   "title": "Why Your 3D Camera Feels Fake - Introducing GorillaCam Lite",
+   "date": "2026-12-16",
+   "src": "YouTube · Greyscalegorilla",
+   "url": "https://www.youtube.com/watch?v=ss2FiTtnYm8",
+   "tags": [
+    "cinema4d",
+    "motion"
+   ],
+   "lead": "A GorillaCam Lite egy Cinema 4D kameraplugin, amely természetes, emberi jellegű mozgást ad statikus vagy már animált 3D kamerákhoz. A leírás szerint Redshift, Octane és Arnold kamerákkal is működik, és ciklusosan is használható.",
+   "first_seen": "2026-12-16T17:03:37+00:00",
+   "yt": "ss2FiTtnYm8"
+  },
+  {
+   "id": "rss-www-blendernation-com-2026-12-16-whik-studio-a-free-node-based-compositor-with-a-live-blen",
+   "cat": "3d",
+   "title": "WHIK Studio: a free node-based compositor with a live Blender link and 3D Gaussian Splatting",
+   "date": "2026-12-16",
+   "src": "BlenderNation",
+   "url": "https://www.blendernation.com/2026/12/16/whik-studio-a-free-node-based-compositor-with-a-live-blender-link-and-3d-gaussian-splatting/",
+   "tags": [
+    "blender",
+    "vfx"
+   ],
+   "lead": "A WHIK Studio egy ingyenes, csomóponti alapú compositor, amely BlenderLive és BlenderPasses node-okon keresztül közvetlenül a futó Blender-munkamenetet köti be. Támogatja a 3D Gaussian Splatting technikát is.",
+   "first_seen": "2026-12-16T17:03:37+00:00",
+   "img": "https://www.blendernation.com/wp-content/uploads/2026/12/whik-studio-blendernation-800x450.png.webp"
+  },
+  {
+   "id": "rss-www-cgchannel-com-2026-12-download-marmosets-free-materials-for-toolbag-5",
+   "cat": "3d",
+   "title": "Download Marmoset’s free materials for Toolbag 5",
+   "date": "2026-12-16",
+   "src": "CG Channel",
+   "url": "https://www.cgchannel.com/2026/12/download-marmosets-free-materials-for-toolbag-5/",
+   "tags": [
+    "3d"
+   ],
+   "lead": "A Marmoset ingyenes Library Drop 08 csomagja több mint 140 új anyagot és 23 új ecsetet ad a Toolbag 5 valós idejű renderelő és look dev szoftverhez.",
+   "first_seen": "2026-12-16T17:03:37+00:00"
+  },
+  {
+   "id": "rss-www-cgchannel-com-2026-12-clo-virtual-fashion-releases-marvelous-designer-2026-2",
+   "cat": "3d",
+   "title": "CLO Virtual Fashion releases Marvelous Designer 2026.2",
+   "date": "2026-12-16",
+   "src": "CG Channel",
+   "url": "https://www.cgchannel.com/2026/12/clo-virtual-fashion-releases-marvelous-designer-2026-2/",
+   "tags": [
+    "3d",
+    "vfx"
+   ],
+   "lead": "A CLO Virtual Fashion Marvelous Designer 2026.2 kiadásában importált MetaHumanok posztolhatók és animálhatók. A 3D ruhatervező szoftver újdonságai között ez a fő változás.",
+   "first_seen": "2026-12-16T17:03:37+00:00"
+  },
+  {
+   "id": "rss-www-blendernation-com-2026-12-16-testing-new-boolean-tools-coming-to-blender-5-4-grease-pe",
+   "cat": "3d",
+   "title": "Testing New Boolean Tools Coming to Blender 5.4 Grease Pencil (Developers Need Our Feedback)",
+   "date": "2026-12-16",
+   "src": "BlenderNation",
+   "url": "https://www.blendernation.com/2026/12/16/testing-new-boolean-tools-coming-to-blender-5-4-grease-pencil-developers-need-our-feedback/",
+   "tags": [
+    "blender"
+   ],
+   "lead": "A Blender 5.4 Alpha Grease Pencil módjába négy kísérleti Boolean funkció készül, amelyeket egy videó mutat be. A fejlesztők visszajelzést kérnek a felhasználóktól.",
+   "first_seen": "2026-12-16T17:03:37+00:00",
+   "img": "https://www.blendernation.com/wp-content/uploads/2026/12/boolean-thumbnail-bn-800x450.jpg.webp"
+  },
+  {
+   "id": "rss-www-cgchannel-com-2026-12-check-out-dnegs-ass-kicking-vfx-breakdown-for-street-fighter",
+   "cat": "3d",
+   "title": "Check out DNEG’s ass-kicking VFX breakdown for Street Fighter",
+   "date": "2026-12-16",
+   "src": "CG Channel",
+   "url": "https://www.cgchannel.com/2026/12/check-out-dnegs-ass-kicking-vfx-breakdown-for-street-fighter/",
+   "tags": [
+    "vfx"
+   ],
+   "lead": "A DNEG bemutatja a Street Fighter filmhez készült energiakisugárzó és fizikát megtörő harci effektjeinek munkafolyamatát. A videó a VFX-megvalósítást mutatja be.",
+   "first_seen": "2026-12-16T17:03:37+00:00"
+  },
   {
    "id": "yt-ri06UYs5cUs",
    "cat": "comfy",
