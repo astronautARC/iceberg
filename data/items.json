@@ -1,8 +1,188 @@
 {
- "updated": "2026-12-17T05:03:45+00:00",
+ "updated": "2026-12-17T17:03:42+00:00",
  "last_morning": "2026-12-17",
- "last_evening": "2026-12-16",
+ "last_evening": "2026-12-17",
  "items": [
+  {
+   "id": "yt-bPVpaIeSROI",
+   "cat": "claude",
+   "title": "How to Use OpenDesign to Create CONSISTENT, Branded Designs With LOCAL AI",
+   "date": "2026-12-17",
+   "src": "YouTube · AsapGuide",
+   "url": "https://www.youtube.com/watch?v=bPVpaIeSROI",
+   "tags": [
+    "claude",
+    "motion"
+   ],
+   "lead": "Nyílt forráskódú, Claude Design alternatívájaként bemutatott eszköz, amely weboldalakhoz, dokumentumokhoz és motion graphics videókhoz is ugyanazt a márkastílust tartja. Helyi modellel is működik.",
+   "first_seen": "2026-12-17T17:03:42+00:00",
+   "yt": "bPVpaIeSROI"
+  },
+  {
+   "id": "yt-G3bYKnQhsHY",
+   "cat": "3d",
+   "title": "AI 3D Animation Just Got Insanely Good (Full Tutorial)",
+   "date": "2026-12-17",
+   "src": "YouTube · Futurepedia",
+   "url": "https://www.youtube.com/watch?v=G3bYKnQhsHY",
+   "tags": [
+    "3d",
+    "ai-film"
+   ],
+   "lead": "3D-s animáció készítése Blender megnyitása nélkül, a ChatGPT Codex környezetében futtatott GPT-6.3 Astra modellel. A videó a beállítás lépéseit és a tapasztalatokat mutatja be.",
+   "first_seen": "2026-12-17T17:03:42+00:00",
+   "yt": "G3bYKnQhsHY"
+  },
+  {
+   "id": "yt-yjiqz93t4VA",
+   "cat": "claude",
+   "title": "You're Using HappyWan Wrong (vs Seedance 2.5 on Artlist)",
+   "date": "2026-12-17",
+   "src": "YouTube · Artlist",
+   "url": "https://www.youtube.com/watch?v=yjiqz93t4VA",
+   "tags": [
+    "video",
+    "ai-film"
+   ],
+   "lead": "A HappyWan és a Seedance 2.5 AI videómodellek összehasonlítása azonos promptokkal. A videó a klipek hosszát, az árat és azt vizsgálja, melyik modell mikor érdemes.",
+   "first_seen": "2026-12-17T17:03:42+00:00",
+   "yt": "yjiqz93t4VA"
+  },
+  {
+   "id": "yt-lTaMPqN30LE",
+   "cat": "comfy",
+   "title": "ComfyUI LoRA Explained: Load LoRA, Strength and Trigger Words",
+   "date": "2026-12-17",
+   "src": "YouTube · pixaroma",
+   "url": "https://www.youtube.com/watch?v=lTaMPqN30LE",
+   "tags": [
+    "comfyui",
+    "workflow"
+   ],
+   "lead": "Bemutatja a LoRA-k működését ComfyUI-ban: a fájlok helyét, a Load LoRA node használatát, az erősség és a trigger szavak szerepét, valamint a modell-LoRA eltérés következményeit.",
+   "first_seen": "2026-12-17T17:03:42+00:00",
+   "yt": "lTaMPqN30LE"
+  },
+  {
+   "id": "yt-4sdSgy5pZF8",
+   "cat": "3d",
+   "title": "Blockout to Finished Scene Without Leaving Blender",
+   "date": "2026-12-17",
+   "src": "YouTube · Vladimir Chopine [GeekatPlay]",
+   "url": "https://www.youtube.com/watch?v=4sdSgy5pZF8",
+   "tags": [
+    "blender",
+    "3d"
+   ],
+   "lead": "Blender-plugin bemutatása, amellyel a blockout állapotból AI-támogatással készült kész jelenet hozható létre a Blenderen belül. A Scenario webalkalmazáshoz kapcsolódik.",
+   "first_seen": "2026-12-17T17:03:42+00:00",
+   "yt": "4sdSgy5pZF8"
+  },
+  {
+   "id": "yt-ufonmxyEPO8",
+   "cat": "claude",
+   "title": "ArcBrush Updates: The Control of Photoshop With The Compositing Of Nuke! | Motion Mondays",
+   "date": "2026-12-17",
+   "src": "YouTube · School of Motion",
+   "url": "https://www.youtube.com/watch?v=ufonmxyEPO8",
+   "tags": [
+    "vfx",
+    "motion"
+   ],
+   "lead": "A ArcBrush csomópont-alapú képszerkesztő, amely a Photoshop bizonyos vezérlési lehetőségeit a Nuke kompozitálási munkafolyamatával ötvözi. A School of Motion Motion Mondays sorozatában szerepel.",
+   "first_seen": "2026-12-17T17:03:42+00:00",
+   "yt": "ufonmxyEPO8"
+  },
+  {
+   "id": "yt-_zLYhroV-_Q",
+   "cat": "comfy",
+   "title": "Ideogram 4.6 In ComfyUI Image Edit Without Drift! Really Say Bye To Photoshop",
+   "date": "2026-12-17",
+   "src": "YouTube · Benji’s AI Playground",
+   "url": "https://www.youtube.com/watch?v=_zLYhroV-_Q",
+   "tags": [
+    "comfyui",
+    "workflow"
+   ],
+   "lead": "Ideogram 4.6 Dev modell tesztje ComfyUI-ban képszerkesztésre, három valós esettel és két közösségi LoRA-val. Bemutatja a szükséges fájlokat, a Magic Prompt és Snapback node-okat, valamint a sémát.",
+   "first_seen": "2026-12-17T17:03:42+00:00",
+   "yt": "_zLYhroV-_Q"
+  },
+  {
+   "id": "rss-www-blendernation-com-2026-12-17-sky-forge-free-browser-studio-for-4k-8k-procedural-space",
+   "cat": "3d",
+   "title": "Sky Forge: Free Browser Studio for 4K/8K Procedural Space HDRIs and Clean Blender 5.3 Cycles Lighting",
+   "date": "2026-12-17",
+   "src": "BlenderNation",
+   "url": "https://www.blendernation.com/2026/12/17/sky-forge-free-browser-studio-for-4k-8k-procedural-space-hdris-and-clean-blender-5-3-cycles-lighting/",
+   "tags": [
+    "blender",
+    "3d"
+   ],
+   "lead": "Ingyenes böngészős eszköz, amely 4K és 8K procedurális űr-HDRI-kat generál, és Blender 5.3 Cycles-hez kész világítási csomagot exportál.",
+   "first_seen": "2026-12-17T17:03:42+00:00",
+   "img": "https://www.blendernation.com/wp-content/uploads/2026/12/sky_forge_blendernation_1078x310-800x310.jpg.webp"
+  },
+  {
+   "id": "yt-MSP-4RSH1dY",
+   "cat": "claude",
+   "title": "ITOKIRI: The Most Gorgeous Anime Made With AI | Higgsfield Kling 4.5",
+   "date": "2026-12-17",
+   "src": "YouTube · Higgsfield AI",
+   "url": "https://www.youtube.com/watch?v=MSP-4RSH1dY",
+   "tags": [
+    "video",
+    "ai-film"
+   ],
+   "lead": "Teljes egészében Higgsfield Kling 4.5 modellel készült AI-anime, amelyben egy magányos kardforgató érkezik egy hóborította faluba. A jelenetekhez tartozó promptok is elérhetők.",
+   "first_seen": "2026-12-17T17:03:42+00:00",
+   "yt": "MSP-4RSH1dY"
+  },
+  {
+   "id": "yt-ncWAGT-_L64",
+   "cat": "claude",
+   "title": "How to Create Cinematic Videos Using Qwen Online & Local",
+   "date": "2026-12-17",
+   "src": "YouTube · AsapGuide",
+   "url": "https://www.youtube.com/watch?v=ncWAGT-_L64",
+   "tags": [
+    "video",
+    "ai-film"
+   ],
+   "lead": "Qwen és Wan 2.2 AI-videógenerálás online és helyben. A bemutató ismerteti a helyi futtatás hardverigényét (az 5B modellnél kb. 17–18 GB GPU-memória) és a fizetős modellel való minőség- és költségösszevetést.",
+   "first_seen": "2026-12-17T17:03:42+00:00",
+   "yt": "ncWAGT-_L64"
+  },
+  {
+   "id": "rss-www-blendernation-com-2026-12-17-material-lighting-nodes-full-control-over-light-in-eevee",
+   "cat": "3d",
+   "title": "Material Lighting Nodes: full control over light in EEVEE",
+   "date": "2026-12-17",
+   "src": "BlenderNation",
+   "url": "https://www.blendernation.com/2026/12/17/material-lighting-nodes-full-control-over-light-in-eevee/",
+   "tags": [
+    "blender",
+    "3d"
+   ],
+   "lead": "Az EEVEE új Material Lighting csomópontjai a BSDF helyett azt teszik lehetővé, hogy a fény anyagonkénti hatását irányítsuk, ami stilizált, nem fotórealisztikus megjelenítést segít. Miguel Pozo Cantón magyarázza a működést.",
+   "first_seen": "2026-12-17T17:03:42+00:00",
+   "img": "https://www.blendernation.com/wp-content/uploads/2026/12/01_mat_light_nodes-1024x650-5-800x450.png.webp"
+  },
+  {
+   "id": "yt-_-gRj9e2M9U",
+   "cat": "comfy",
+   "title": "PixVerse V7 in ComfyUI: 60-Second AI Video Generator with Native Audio",
+   "date": "2026-12-17",
+   "src": "YouTube · ComfyUI",
+   "url": "https://www.youtube.com/watch?v=_-gRj9e2M9U",
+   "tags": [
+    "comfyui",
+    "video"
+   ],
+   "lead": "A PixVerse V7 ComfyUI-ban egyetlen generálással akár 60 másodperces, folyamatos videót készít natív hanggal, legfeljebb 2K felbontásban. A hang és a kép szinkronja a megadott szerint 100 ms-on belüli.",
+   "first_seen": "2026-12-17T17:03:42+00:00",
+   "yt": "_-gRj9e2M9U"
+  },
   {
    "id": "yt-6F3G6UEEBf0",
    "cat": "comfy",
