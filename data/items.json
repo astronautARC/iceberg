@@ -1,8 +1,99 @@
 {
- "updated": "2026-12-16T17:03:37+00:00",
- "last_morning": "2026-12-16",
+ "updated": "2026-12-17T05:03:45+00:00",
+ "last_morning": "2026-12-17",
  "last_evening": "2026-12-16",
  "items": [
+  {
+   "id": "yt-6F3G6UEEBf0",
+   "cat": "comfy",
+   "title": "MiniMax H3 is Faster WITHOUT Turbo LoRA (LiteCa Feature Cache)",
+   "date": "2026-12-17",
+   "src": "YouTube · AI Ninja",
+   "url": "https://www.youtube.com/watch?v=6F3G6UEEBf0",
+   "tags": [
+    "comfyui",
+    "h3",
+    "video"
+   ],
+   "lead": "Tanítás nélküli gyorsítótár-módszer (LiteCa), amely a MiniMax-H3 generálást akár ~3-szorosára gyorsítja, a TeaCache-nél 98%-kal kevesebb gyorsítótár-memóriával. Beállítás ComfyUI-ban WAS Node Suite-tal.",
+   "first_seen": "2026-12-17T05:03:45+00:00",
+   "yt": "6F3G6UEEBf0"
+  },
+  {
+   "id": "yt-je1PIfKceO4",
+   "cat": "claude",
+   "title": "Meta's Newest AI Video Model: I Tested Every Use Case (Muse Video 2)",
+   "date": "2026-12-16",
+   "src": "YouTube · Higgsfield AI",
+   "url": "https://www.youtube.com/watch?v=je1PIfKceO4",
+   "tags": [
+    "video",
+    "ai-film"
+   ],
+   "lead": "A Higgsfield tesztelte a Meta Muse Video 2 modellt filmes, animációs, grafikai, sorozat-, reklám- és rövid drámai felhasználási esetekben, az új képmodellel együtt.",
+   "first_seen": "2026-12-17T05:03:45+00:00",
+   "yt": "je1PIfKceO4"
+  },
+  {
+   "id": "yt-bneyafInHyg",
+   "cat": "claude",
+   "title": "The Wildest AI Film You'll See Today (Meta Muse Video 2)",
+   "date": "2026-12-16",
+   "src": "YouTube · Theoretically Media",
+   "url": "https://www.youtube.com/watch?v=bneyafInHyg",
+   "tags": [
+    "ai-film",
+    "video"
+   ],
+   "lead": "A CENSUS című sci-fi AI-film a Meta Muse Video 2 modellel készült, a nyitó mobilfelvételtől a hosszú beszélgetésjelenetig a leírás szerint ez a modell generálta a képeket.",
+   "first_seen": "2026-12-17T05:03:45+00:00",
+   "yt": "bneyafInHyg"
+  },
+  {
+   "id": "yt-wt4NbXS9HM8",
+   "cat": "comfy",
+   "title": "Introducing Comfy Tatami | Open-Weight AI PBR Material Generator",
+   "date": "2026-12-16",
+   "src": "YouTube · ComfyUI",
+   "url": "https://www.youtube.com/watch?v=wt4NbXS9HM8",
+   "tags": [
+    "comfyui",
+    "3d"
+   ],
+   "lead": "A Comfy Tatami első saját, nyílt súlyú modellje PBR anyaggenerátor: egy textúrából alapszín-, normal-, height-, roughness- és AO-térképeket készít ComfyUI-ban, Blenderhez és Unreal Engine-hez.",
+   "first_seen": "2026-12-17T05:03:45+00:00",
+   "yt": "wt4NbXS9HM8"
+  },
+  {
+   "id": "rss-blog-comfy-org-p-comfy-tatami-open-weight-pbr-material",
+   "cat": "comfy",
+   "title": "Comfy Tatami: Open-weight PBR Material Estimation, Free for Commercial Use",
+   "date": "2026-12-16",
+   "src": "ComfyUI blog",
+   "url": "https://blog.comfy.org/p/comfy-tatami-open-weight-pbr-material",
+   "tags": [
+    "comfyui",
+    "workflow"
+   ],
+   "lead": "A Comfy Tatami Apache-2 licencű, kereskedelmi célra is használható nyílt súlyú modell, natív csomópontokkal csempézhető textúrák generálásához szöveges prompttól a 3D-anyagig.",
+   "first_seen": "2026-12-17T05:03:45+00:00",
+   "img": "https://substack-post-media.s3.amazonaws.com/public/images/bb72a9f0-e04d-4ba9-a003-8deda9fb8e7c_1330x570.png"
+  },
+  {
+   "id": "yt-pqz_m39r064",
+   "cat": "3d",
+   "title": "This Substance Painter Tool Wraps Type Around 3D Models! | Motion Mondays",
+   "date": "2026-12-16",
+   "src": "YouTube · School of Motion",
+   "url": "https://www.youtube.com/watch?v=pqz_m39r064",
+   "tags": [
+    "3d",
+    "motion"
+   ],
+   "lead": "A Ribbon Path eszközzel Substance 3D Painterben a varrások és ragasztószalagok követik a 3D-modell görbéit. Rövid tipp a textúrázási munkafolyamat egy lépéséhez.",
+   "first_seen": "2026-12-17T05:03:45+00:00",
+   "yt": "pqz_m39r064"
+  },
   {
    "id": "yt-ss2FiTtnYm8",
    "cat": "3d",

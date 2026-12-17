@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-16T17:03:37+00:00",
- "last_research": "2026-12-15",
+ "updated": "2026-12-17T05:03:45+00:00",
+ "last_research": "2026-12-17",
  "items": [
   {
    "id": "c-higgsfield-ai-contests-talent-contest",
@@ -975,6 +975,42 @@
    ],
    "lead": "AI-eszközökkel készült rövidfilm, egészestés film vagy sorozat (sorozatnál az első két epizód) nevezhető online a Festhome-on. Pénzdíj nincs, a díjak trófeák; nem angol nyelvű filmekhez spanyol felirat kell.",
    "first_seen": "2026-12-15T05:03:54+00:00"
+  },
+  {
+   "id": "c-filmmakers-festhome-com-en-festival-global-ai-music-video-awards",
+   "cat": "palyazat",
+   "title": "Global AI Music Video Awards (GAIMVA) 2027",
+   "date": "2026-12-17",
+   "src": "GAIMVA (Festhome)",
+   "url": "https://filmmakers.festhome.com/en/festival/global-ai-music-video-awards",
+   "deadline": "2027-01-01",
+   "elig": "ok",
+   "fee": "40 USD / kategória (késői díjszabás)",
+   "tags": [
+    "ai-film",
+    "fesztivál",
+    "pénzdíj",
+    "motion"
+   ],
+   "lead": "Mit: AI-val vagy részben AI-val készült zenei videó, Festhone-on keresztül. Díj: 1000 USD összdíjalap; a Best AI Music Video díjhoz legalább két kategóriába kell nevezni.",
+   "first_seen": "2026-12-17T05:03:45+00:00"
+  },
+  {
+   "id": "c-worldaifilmfestival-us",
+   "cat": "palyazat",
+   "title": "World AI Film Festival – Los Angeles (WAIFF USA 2027)",
+   "date": "2026-12-17",
+   "src": "World AI Film Festival",
+   "url": "https://worldaifilmfestival.us",
+   "deadline": "2027-01-20",
+   "elig": "check",
+   "fee": "60 USD (késői határidő)",
+   "tags": [
+    "ai-film",
+    "fesztivál"
+   ],
+   "lead": "Mit: AI-film nevezése a WAIFF amerikai (Los Angeles-i) kiírására. Díj: nincs készpénzdíj megadva, a forrás szerint öt film jut tovább Cannes-ba. A nemzetközi nevezhetőség nem volt egyértelműen megerősítve.",
+   "first_seen": "2026-12-17T05:03:45+00:00"
   }
  ]
 }
