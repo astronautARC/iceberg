@@ -1,8 +1,54 @@
 {
- "updated": "2026-12-17T17:03:42+00:00",
- "last_morning": "2026-12-17",
+ "updated": "2026-12-18T05:03:43+00:00",
+ "last_morning": "2026-12-18",
  "last_evening": "2026-12-17",
  "items": [
+  {
+   "id": "yt-GqLRiod7KbE",
+   "cat": "comfy",
+   "title": "Fix Fast Motion  Blur in MiniMax H3! 4X Temporal Upscaling in ComfyUI",
+   "date": "2026-12-18",
+   "src": "YouTube · Veteran AI",
+   "url": "https://www.youtube.com/watch?v=GqLRiod7KbE",
+   "tags": [
+    "comfyui",
+    "workflow",
+    "h3",
+    "video"
+   ],
+   "lead": "A MiniMax H3 gyors mozgásnál keletkező elmosódásait ComfyUI-ban, a Temporal Latent Upscaler V2 workflow-val kezelhetjük. A módszer a gyors akciót a latens térben akár négyszeresére nyújtja.",
+   "first_seen": "2026-12-18T05:03:43+00:00",
+   "yt": "GqLRiod7KbE"
+  },
+  {
+   "id": "rss-www-blendernation-com-2026-12-17-koshizu-trees-1-0-1-japanese-garden-trees-for-blender-wit",
+   "cat": "3d",
+   "title": "Koshizu Trees 1.0.1: Japanese garden trees for Blender, with five evergreens coming free in v1.1",
+   "date": "2026-12-17",
+   "src": "BlenderNation",
+   "url": "https://www.blendernation.com/2026/12/17/koshizu-trees-1-0-1-japanese-garden-trees-for-blender-with-five-evergreens-coming-free-in-v1-1/",
+   "tags": [
+    "blender",
+    "3d"
+   ],
+   "lead": "A Koshizu Space Koshizu Trees 1.0.1 frissítése procedurális Geometry Nodes add-on japánkerti fákhoz Blenderhez. Az 1.1-es verzióban öt örökzöld fa ingyenesen érkezik.",
+   "first_seen": "2026-12-18T05:03:43+00:00",
+   "img": "https://www.blendernation.com/wp-content/uploads/2026/12/KT_img_1456x672-800x450.jpg.webp"
+  },
+  {
+   "id": "yt--_QPEtA1Noo",
+   "cat": "comfy",
+   "title": "Made with ComfyUI 2026 |  Creator Showcase",
+   "date": "2026-12-17",
+   "src": "YouTube · ComfyUI",
+   "url": "https://www.youtube.com/watch?v=-_QPEtA1Noo",
+   "tags": [
+    "comfyui"
+   ],
+   "lead": "A ComfyUI 2026-os alkotói összefoglalója a platformmal készült munkákat mutatja be. A videó főként közösségi elismerés, konkrét workflow-kat nem részletez a leírás.",
+   "first_seen": "2026-12-18T05:03:43+00:00",
+   "yt": "-_QPEtA1Noo"
+  },
   {
    "id": "yt-bPVpaIeSROI",
    "cat": "claude",
@@ -198,6 +244,20 @@
    "lead": "Tanítás nélküli gyorsítótár-módszer (LiteCa), amely a MiniMax-H3 generálást akár ~3-szorosára gyorsítja, a TeaCache-nél 98%-kal kevesebb gyorsítótár-memóriával. Beállítás ComfyUI-ban WAS Node Suite-tal.",
    "first_seen": "2026-12-17T05:03:45+00:00",
    "yt": "6F3G6UEEBf0"
+  },
+  {
+   "id": "yt-h_KKClJdtWU",
+   "cat": "comfy",
+   "title": "Nano Banana 3 vs ChatGPT Images – Which FREE AI Photo Editor Is Better?",
+   "date": "2026-12-16",
+   "src": "YouTube · The Tech Girl",
+   "url": "https://www.youtube.com/watch?v=h_KKClJdtWU",
+   "tags": [
+    "comfyui"
+   ],
+   "lead": "Nano Banana 3 és ChatGPT Images 2.6 összehasonlítása öt gyakorlati teszten: szerkesztési pontosság, színhelyesség, karakterkonzisztencia, sebesség és képminőség, azonos promptokkal mindkét appban.",
+   "first_seen": "2026-12-18T05:03:43+00:00",
+   "yt": "h_KKClJdtWU"
   },
   {
    "id": "yt-je1PIfKceO4",
