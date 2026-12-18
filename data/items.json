@@ -1,8 +1,38 @@
 {
- "updated": "2026-12-18T05:03:43+00:00",
+ "updated": "2026-12-18T17:04:14+00:00",
  "last_morning": "2026-12-18",
- "last_evening": "2026-12-17",
+ "last_evening": "2026-12-18",
  "items": [
+  {
+   "id": "rss-www-blendernation-com-2026-12-18-hearth-holly-a-cosy-christmas-interior-kit-for-blender-17",
+   "cat": "3d",
+   "title": "Hearth & Holly: a cosy Christmas interior kit for Blender, 170 assets and 3 example rooms",
+   "date": "2026-12-18",
+   "src": "BlenderNation",
+   "url": "https://www.blendernation.com/2026/12/18/hearth-holly-a-cosy-christmas-interior-kit-for-blender-170-assets-and-3-example-rooms/",
+   "tags": [
+    "blender",
+    "3d"
+   ],
+   "lead": "A Sonneblom Digitaal Hearth & Holly nevű csomagja 170 elemet tartalmaz 13 katalógusban, karácsonyi belső terek gyors összeállításához Blenderben. Három példa-szoba is készült hozzá.",
+   "first_seen": "2026-12-18T17:04:14+00:00",
+   "img": "https://www.blendernation.com/wp-content/uploads/2026/12/hh_bn-800x450.jpg.webp"
+  },
+  {
+   "id": "rss-www-blendernation-com-2026-12-18-blender52-is-back-in-2027",
+   "cat": "3d",
+   "title": "Blender52 is BACK in 2027",
+   "date": "2026-12-18",
+   "src": "BlenderNation",
+   "url": "https://www.blendernation.com/2026/12/18/blender52-is-back-in-2027/",
+   "tags": [
+    "blender",
+    "3d"
+   ],
+   "lead": "A Blender52 2027-ben visszatér új megjelenéssel és új weboldallal, 52 heti prompttal, amelyek 3D-alkotók inspirációját szolgálják.",
+   "first_seen": "2026-12-18T17:04:14+00:00",
+   "img": "https://www.blendernation.com/wp-content/uploads/2026/12/blendernation-800x450.jpg.webp"
+  },
   {
    "id": "yt-GqLRiod7KbE",
    "cat": "comfy",
@@ -19,6 +49,19 @@
    "lead": "A MiniMax H3 gyors mozgásnál keletkező elmosódásait ComfyUI-ban, a Temporal Latent Upscaler V2 workflow-val kezelhetjük. A módszer a gyors akciót a latens térben akár négyszeresére nyújtja.",
    "first_seen": "2026-12-18T05:03:43+00:00",
    "yt": "GqLRiod7KbE"
+  },
+  {
+   "id": "rss-www-cgchannel-com-2026-12-get-free-vfx-image-viewer-djv-3-8-and-its-new-79-studio-edition",
+   "cat": "3d",
+   "title": "Get free VFX image viewer DJV 3.8 and its new $79 Studio edition",
+   "date": "2026-12-17",
+   "src": "CG Channel",
+   "url": "https://www.cgchannel.com/2026/12/get-free-vfx-image-viewer-djv-3-8-and-its-new-79-studio-edition/",
+   "tags": [
+    "vfx"
+   ],
+   "lead": "Az ingyenes, nyílt forráskódú DJV 3.8 képnézegető új annotációs eszközöket és HDR-kijelzők támogatását kapta. Megjelent egy 79 dolláros Studio kiadás is.",
+   "first_seen": "2026-12-18T17:04:14+00:00"
   },
   {
    "id": "rss-www-blendernation-com-2026-12-17-koshizu-trees-1-0-1-japanese-garden-trees-for-blender-wit",
