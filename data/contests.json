@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-18T17:04:14+00:00",
- "last_research": "2026-12-17",
+ "updated": "2026-12-19T05:03:50+00:00",
+ "last_research": "2026-12-19",
  "items": [
   {
    "id": "c-higgsfield-ai-contests-talent-contest",
@@ -1011,6 +1011,57 @@
    ],
    "lead": "Mit: AI-film nevezése a WAIFF amerikai (Los Angeles-i) kiírására. Díj: nincs készpénzdíj megadva, a forrás szerint öt film jut tovább Cannes-ba. A nemzetközi nevezhetőség nem volt egyértelműen megerősítve.",
    "first_seen": "2026-12-17T05:03:45+00:00"
+  },
+  {
+   "id": "c-aionlabo-com-en-blank-2",
+   "cat": "palyazat",
+   "title": "2nd Aion Digital Art Prize (2026–2027)",
+   "date": "2026-12-19",
+   "src": "Aion Laboratory (Ise-Shima Art Company)",
+   "url": "https://aionlabo.com/en/blank-2",
+   "deadline": "2027-03-01",
+   "elig": "ok",
+   "fee": "3000 JPY / mű",
+   "tags": [
+    "kép",
+    "animáció",
+    "pénzdíj"
+   ],
+   "lead": "Digitális és médiaművészeti alkotások (animáció, videó, AI-asszisztált munkák) online beadhatók, az AI használatát a jelentkezésben kell leírni; tisztán AI-generált mű nem nevezhető. Fődíj 50 000 JPY és oklevél.",
+   "first_seen": "2026-12-19T05:03:50+00:00"
+  },
+  {
+   "id": "c-pixai-art-contest-user-top-pick",
+   "cat": "palyazat",
+   "title": "PixAI – My Top Pick! (Credits-verseny)",
+   "date": "2026-12-19",
+   "src": "PixAI",
+   "url": "https://pixai.art/contest/user-top-pick",
+   "deadline": "2027-01-31",
+   "elig": "check",
+   "fee": "nincs megadva",
+   "tags": [
+    "kép",
+    "kredit"
+   ],
+   "lead": "A PixAI-n generált műveket kell publikálni a megadott verseny-taggel; a legmagasabb like-számú alkotás dönt. Összesen 100 000 kredit a díjazás (1. helyezett 40 000 kredit). Földrajzi feltételt az oldal nem részletez.",
+   "first_seen": "2026-12-19T05:03:50+00:00"
+  },
+  {
+   "id": "c-media-kreativeuropa-hu-businessen-innovative-tools-and-business-model",
+   "cat": "palyazat",
+   "title": "Creative Europe CREA-MEDIA 2027 – Innovative Tools and Business Models",
+   "date": "2026-12-19",
+   "src": "Európai Oktatási és Kulturális Végrehajtó Ügynökség (Kreatív Európa, Magyar Desk",
+   "url": "https://media.kreativeuropa.hu/businessen/innovative-tools-and-business-model",
+   "deadline": "2027-01-14",
+   "elig": "check",
+   "fee": "nincs megadva",
+   "tags": [
+    "magyar"
+   ],
+   "lead": "Uniós támogatási pályázat audiovizuális projektekhez innovatív eszközökkel és üzleti modellekkel, max. 80% társfinanszírozás, 36 hónapos projektidő. Nem kifejezetten AI-tartalmakra kiírt verseny és nem díjazás, ezért csak tájékoztatásul szerepel.",
+   "first_seen": "2026-12-19T05:03:50+00:00"
   }
  ]
 }

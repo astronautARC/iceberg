@@ -1,8 +1,38 @@
 {
- "updated": "2026-12-18T17:04:14+00:00",
- "last_morning": "2026-12-18",
+ "updated": "2026-12-19T05:03:50+00:00",
+ "last_morning": "2026-12-19",
  "last_evening": "2026-12-18",
  "items": [
+  {
+   "id": "rss-blog-comfy-org-p-turbocharge-creation-on-comfy-cloud",
+   "cat": "comfy",
+   "title": "Turbocharge creation on Comfy Cloud with concurrent runs",
+   "date": "2026-12-18",
+   "src": "ComfyUI blog",
+   "url": "https://blog.comfy.org/p/turbocharge-creation-on-comfy-cloud",
+   "tags": [
+    "comfyui",
+    "workflow"
+   ],
+   "lead": "A Comfy Cloud mostantól párhuzamosan futtatja a feladatokat: a Creator csomag 3, a Pro 5, a Team pedig munkaterületenként megosztva 25 workflow-t tud egyszerre futtatni.",
+   "first_seen": "2026-12-19T05:03:50+00:00",
+   "img": "https://substack-post-media.s3.amazonaws.com/public/images/3c068b4a-efc2-4a65-b37a-e20c08bd54d7_1280x720.png"
+  },
+  {
+   "id": "yt-MAkBpsgcjeY",
+   "cat": "claude",
+   "title": "Meta Muse Video 2 Is Basically Sora 3 (AI Film Breakdown)",
+   "date": "2026-12-18",
+   "src": "YouTube · Theoretically Media",
+   "url": "https://www.youtube.com/watch?v=MAkBpsgcjeY",
+   "tags": [
+    "video",
+    "ai-film"
+   ],
+   "lead": "A Meta Muse Video 2 modellel készült sci-fi horror rövidfilm munkamenete: az API-tól a 4K-s munkafolyamatig, valamint a 15 másodperces klipek kiterjesztésének előnyei.",
+   "first_seen": "2026-12-19T05:03:50+00:00",
+   "yt": "MAkBpsgcjeY"
+  },
   {
    "id": "rss-www-blendernation-com-2026-12-18-hearth-holly-a-cosy-christmas-interior-kit-for-blender-17",
    "cat": "3d",
@@ -506,6 +536,20 @@
    "lead": "Az ACE Music V1 Flash nyílt súlyú zenegeneráló modell, amely helyben fut ComfyUI-ban. Szöveges leírásból, opcionálisan saját szöveggel teljes dalt készít, és ugyanabban a node-alapú munkafolyamatban használható, mint a kép- és videógenerálás.",
    "first_seen": "2026-12-16T05:03:40+00:00",
    "yt": "tvGRQ56VTEU"
+  },
+  {
+   "id": "rss-www-fxguide-com-quicktakes-oscars-shortlists-announced-for-the-99th-academy-awards",
+   "cat": "3d",
+   "title": "Oscars shortlists announced for the 99th Academy Awards",
+   "date": "2026-12-15",
+   "src": "fxguide",
+   "url": "https://www.fxguide.com/quicktakes/oscars-shortlists-announced-for-the-99th-academy-awards/",
+   "tags": [
+    "vfx"
+   ],
+   "lead": "A fxguide beszámolója szerint az Akadémia bejelentette a 99. Oscar-díjátadó shortlistjeit.",
+   "first_seen": "2026-12-19T05:03:50+00:00",
+   "img": "https://www.fxguide.com/wp-content/uploads/2025/03/Oscar_2025.jpg"
   },
   {
    "id": "rss-www-blendernation-com-2026-12-15-blender-after-an-after-effects-style-motion-graphics-add",
