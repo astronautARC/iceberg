@@ -1,8 +1,40 @@
 {
- "updated": "2026-12-20T05:03:48+00:00",
+ "updated": "2026-12-20T17:03:59+00:00",
  "last_morning": "2026-12-20",
- "last_evening": "2026-12-19",
+ "last_evening": "2026-12-20",
  "items": [
+  {
+   "id": "yt-hM_byU-DtKk",
+   "cat": "claude",
+   "title": "I Made a Full Anime in 20 Minutes With AI (No Skills)",
+   "date": "2026-12-20",
+   "src": "YouTube · Sanji Nai-Chien",
+   "url": "https://www.youtube.com/watch?v=hM_byU-DtKk",
+   "tags": [
+    "video",
+    "claude",
+    "skill"
+   ],
+   "lead": "",
+   "first_seen": "2026-12-20T17:03:59+00:00",
+   "yt": "hM_byU-DtKk",
+   "kw": true
+  },
+  {
+   "id": "rss-www-blendernation-com-2026-12-20-free-blender-modeling-coach-adds-english-lessons-and-in-v",
+   "cat": "3d",
+   "title": "Free Blender Modeling Coach adds English lessons and in-viewport feedback",
+   "date": "2026-12-20",
+   "src": "BlenderNation",
+   "url": "https://www.blendernation.com/2026/12/20/free-blender-modeling-coach-adds-english-lessons-and-in-viewport-feedback/",
+   "tags": [
+    "blender"
+   ],
+   "lead": "",
+   "first_seen": "2026-12-20T17:03:59+00:00",
+   "img": "https://www.blendernation.com/wp-content/uploads/2026/12/modeling-coach-cover-800x450.jpg.webp",
+   "kw": true
+  },
   {
    "id": "yt-sc4sUCCUKFk",
    "cat": "3d",
@@ -17,7 +49,7 @@
     "mcp"
    ],
    "lead": "",
-   "first_seen": "2026-12-20T05:03:48+00:00",
+   "first_seen": "2026-12-20T17:03:59+00:00",
    "yt": "sc4sUCCUKFk",
    "kw": true
   },
@@ -33,7 +65,7 @@
     "claude"
    ],
    "lead": "",
-   "first_seen": "2026-12-20T05:03:48+00:00",
+   "first_seen": "2026-12-20T17:03:59+00:00",
    "yt": "opVvU6Id03I",
    "kw": true
   },
@@ -125,7 +157,7 @@
     "claude"
    ],
    "lead": "",
-   "first_seen": "2026-12-20T05:03:48+00:00",
+   "first_seen": "2026-12-20T17:03:59+00:00",
    "yt": "mY9lemOtqmU",
    "kw": true
   },
@@ -140,7 +172,7 @@
     "claude"
    ],
    "lead": "",
-   "first_seen": "2026-12-20T05:03:48+00:00",
+   "first_seen": "2026-12-20T17:03:59+00:00",
    "yt": "1tyywaRhWck",
    "kw": true
   },
@@ -381,21 +413,6 @@
    "lead": "Tanítás nélküli gyorsítótár-módszer (LiteCa), amely a MiniMax-H3 generálást akár ~3-szorosára gyorsítja, a TeaCache-nél 98%-kal kevesebb gyorsítótár-memóriával. Beállítás ComfyUI-ban WAS Node Suite-tal.",
    "first_seen": "2026-12-17T05:03:45+00:00",
    "yt": "6F3G6UEEBf0"
-  },
-  {
-   "id": "yt-1I5ty4lQl2c",
-   "cat": "claude",
-   "title": "What could AI help us discover?",
-   "date": "2026-12-16",
-   "src": "YouTube · Anthropic",
-   "url": "https://www.youtube.com/watch?v=1I5ty4lQl2c",
-   "tags": [
-    "claude"
-   ],
-   "lead": "",
-   "first_seen": "2026-12-20T05:03:48+00:00",
-   "yt": "1I5ty4lQl2c",
-   "kw": true
   },
   {
    "id": "yt-h_KKClJdtWU",
@@ -1164,7 +1181,7 @@
     "claude"
    ],
    "lead": "",
-   "first_seen": "2026-12-20T05:03:48+00:00",
+   "first_seen": "2026-12-20T17:03:59+00:00",
    "yt": "PxsFI_KjvTk",
    "kw": true
   },
@@ -1179,7 +1196,7 @@
     "claude"
    ],
    "lead": "",
-   "first_seen": "2026-12-20T05:03:48+00:00",
+   "first_seen": "2026-12-20T17:03:59+00:00",
    "yt": "eog15BLdmh4",
    "kw": true
   },
@@ -1194,23 +1211,8 @@
     "claude"
    ],
    "lead": "",
-   "first_seen": "2026-12-20T05:03:48+00:00",
+   "first_seen": "2026-12-20T17:03:59+00:00",
    "yt": "RgXOg5SzkWM",
-   "kw": true
-  },
-  {
-   "id": "yt-qLA1x2ytak8",
-   "cat": "claude",
-   "title": "Inside Anthropic: Our new podcast",
-   "date": "2026-12-11",
-   "src": "YouTube · Anthropic",
-   "url": "https://www.youtube.com/watch?v=qLA1x2ytak8",
-   "tags": [
-    "claude"
-   ],
-   "lead": "",
-   "first_seen": "2026-12-20T05:03:48+00:00",
-   "yt": "qLA1x2ytak8",
    "kw": true
   },
   {
@@ -1842,7 +1844,7 @@
     "claude"
    ],
    "lead": "",
-   "first_seen": "2026-12-20T05:03:48+00:00",
+   "first_seen": "2026-12-20T17:03:59+00:00",
    "yt": "NG8OgwHLy9U",
    "kw": true
   },
@@ -2066,7 +2068,7 @@
     "claude"
    ],
    "lead": "",
-   "first_seen": "2026-12-20T05:03:48+00:00",
+   "first_seen": "2026-12-20T17:03:59+00:00",
    "yt": "vw40PfOUiOg",
    "kw": true
   },
