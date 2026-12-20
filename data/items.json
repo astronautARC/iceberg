@@ -1,8 +1,26 @@
 {
- "updated": "2026-12-19T17:03:44+00:00",
- "last_morning": "2026-12-19",
+ "updated": "2026-12-20T05:03:48+00:00",
+ "last_morning": "2026-12-20",
  "last_evening": "2026-12-19",
  "items": [
+  {
+   "id": "yt-sc4sUCCUKFk",
+   "cat": "3d",
+   "title": "I Tested Astra 6.3 + Blender For AI Videos (Insane Results)",
+   "date": "2026-12-19",
+   "src": "YouTube · Higgsfield AI",
+   "url": "https://www.youtube.com/watch?v=sc4sUCCUKFk",
+   "tags": [
+    "video",
+    "blender",
+    "skill",
+    "mcp"
+   ],
+   "lead": "",
+   "first_seen": "2026-12-20T05:03:48+00:00",
+   "yt": "sc4sUCCUKFk",
+   "kw": true
+  },
   {
    "id": "yt-opVvU6Id03I",
    "cat": "claude",
@@ -15,7 +33,7 @@
     "claude"
    ],
    "lead": "",
-   "first_seen": "2026-12-19T17:03:44+00:00",
+   "first_seen": "2026-12-20T05:03:48+00:00",
    "yt": "opVvU6Id03I",
    "kw": true
   },
@@ -107,7 +125,7 @@
     "claude"
    ],
    "lead": "",
-   "first_seen": "2026-12-19T17:03:44+00:00",
+   "first_seen": "2026-12-20T05:03:48+00:00",
    "yt": "mY9lemOtqmU",
    "kw": true
   },
@@ -122,7 +140,7 @@
     "claude"
    ],
    "lead": "",
-   "first_seen": "2026-12-19T17:03:44+00:00",
+   "first_seen": "2026-12-20T05:03:48+00:00",
    "yt": "1tyywaRhWck",
    "kw": true
   },
@@ -363,6 +381,21 @@
    "lead": "Tanítás nélküli gyorsítótár-módszer (LiteCa), amely a MiniMax-H3 generálást akár ~3-szorosára gyorsítja, a TeaCache-nél 98%-kal kevesebb gyorsítótár-memóriával. Beállítás ComfyUI-ban WAS Node Suite-tal.",
    "first_seen": "2026-12-17T05:03:45+00:00",
    "yt": "6F3G6UEEBf0"
+  },
+  {
+   "id": "yt-1I5ty4lQl2c",
+   "cat": "claude",
+   "title": "What could AI help us discover?",
+   "date": "2026-12-16",
+   "src": "YouTube · Anthropic",
+   "url": "https://www.youtube.com/watch?v=1I5ty4lQl2c",
+   "tags": [
+    "claude"
+   ],
+   "lead": "",
+   "first_seen": "2026-12-20T05:03:48+00:00",
+   "yt": "1I5ty4lQl2c",
+   "kw": true
   },
   {
    "id": "yt-h_KKClJdtWU",
@@ -1131,7 +1164,7 @@
     "claude"
    ],
    "lead": "",
-   "first_seen": "2026-12-19T17:03:44+00:00",
+   "first_seen": "2026-12-20T05:03:48+00:00",
    "yt": "PxsFI_KjvTk",
    "kw": true
   },
@@ -1146,7 +1179,7 @@
     "claude"
    ],
    "lead": "",
-   "first_seen": "2026-12-19T17:03:44+00:00",
+   "first_seen": "2026-12-20T05:03:48+00:00",
    "yt": "eog15BLdmh4",
    "kw": true
   },
@@ -1161,8 +1194,23 @@
     "claude"
    ],
    "lead": "",
-   "first_seen": "2026-12-19T17:03:44+00:00",
+   "first_seen": "2026-12-20T05:03:48+00:00",
    "yt": "RgXOg5SzkWM",
+   "kw": true
+  },
+  {
+   "id": "yt-qLA1x2ytak8",
+   "cat": "claude",
+   "title": "Inside Anthropic: Our new podcast",
+   "date": "2026-12-11",
+   "src": "YouTube · Anthropic",
+   "url": "https://www.youtube.com/watch?v=qLA1x2ytak8",
+   "tags": [
+    "claude"
+   ],
+   "lead": "",
+   "first_seen": "2026-12-20T05:03:48+00:00",
+   "yt": "qLA1x2ytak8",
    "kw": true
   },
   {
@@ -1794,7 +1842,7 @@
     "claude"
    ],
    "lead": "",
-   "first_seen": "2026-12-19T17:03:44+00:00",
+   "first_seen": "2026-12-20T05:03:48+00:00",
    "yt": "NG8OgwHLy9U",
    "kw": true
   },
@@ -2018,7 +2066,7 @@
     "claude"
    ],
    "lead": "",
-   "first_seen": "2026-12-19T17:03:44+00:00",
+   "first_seen": "2026-12-20T05:03:48+00:00",
    "yt": "vw40PfOUiOg",
    "kw": true
   },
