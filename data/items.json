@@ -1,8 +1,56 @@
 {
- "updated": "2026-12-21T05:03:54+00:00",
+ "updated": "2026-12-21T17:03:43+00:00",
  "last_morning": "2026-12-21",
- "last_evening": "2026-12-20",
+ "last_evening": "2026-12-21",
  "items": [
+  {
+   "id": "yt-L6yHSuzESjM",
+   "cat": "comfy",
+   "title": "Minimax H3 Singularity V3 Local AI Video Test High Action Scenes!",
+   "date": "2026-12-21",
+   "src": "YouTube · Benji’s AI Playground",
+   "url": "https://www.youtube.com/watch?v=L6yHSuzESjM",
+   "tags": [
+    "comfyui",
+    "video",
+    "h3"
+   ],
+   "lead": "",
+   "first_seen": "2026-12-21T17:03:43+00:00",
+   "yt": "L6yHSuzESjM",
+   "kw": true
+  },
+  {
+   "id": "yt-yheTyeCz3y8",
+   "cat": "3d",
+   "title": "AE Inside Blender?! + Adobe Adds AI Off Switch | Motion Mondays",
+   "date": "2026-12-21",
+   "src": "YouTube · School of Motion",
+   "url": "https://www.youtube.com/watch?v=yheTyeCz3y8",
+   "tags": [
+    "blender"
+   ],
+   "lead": "",
+   "first_seen": "2026-12-21T17:03:43+00:00",
+   "yt": "yheTyeCz3y8",
+   "kw": true
+  },
+  {
+   "id": "yt-qGF0_lgDH8k",
+   "cat": "comfy",
+   "title": "Singularity V3 Deep Dive: 8 Extreme Tests Crush Base H3 (Faces, Mecha & Combat!)",
+   "date": "2026-12-21",
+   "src": "YouTube · Veteran AI",
+   "url": "https://www.youtube.com/watch?v=qGF0_lgDH8k",
+   "tags": [
+    "comfyui",
+    "h3"
+   ],
+   "lead": "",
+   "first_seen": "2026-12-21T17:03:43+00:00",
+   "yt": "qGF0_lgDH8k",
+   "kw": true
+  },
   {
    "id": "yt-hM_byU-DtKk",
    "cat": "claude",
@@ -16,7 +64,7 @@
     "skill"
    ],
    "lead": "",
-   "first_seen": "2026-12-21T05:03:54+00:00",
+   "first_seen": "2026-12-21T17:03:43+00:00",
    "yt": "hM_byU-DtKk",
    "kw": true
   },
@@ -31,7 +79,7 @@
     "blender"
    ],
    "lead": "",
-   "first_seen": "2026-12-21T05:03:54+00:00",
+   "first_seen": "2026-12-21T17:03:43+00:00",
    "img": "https://www.blendernation.com/wp-content/uploads/2026/12/modeling-coach-cover-800x450.jpg.webp",
    "kw": true
   },
@@ -49,7 +97,7 @@
     "mcp"
    ],
    "lead": "",
-   "first_seen": "2026-12-21T05:03:54+00:00",
+   "first_seen": "2026-12-21T17:03:43+00:00",
    "yt": "sc4sUCCUKFk",
    "kw": true
   },
@@ -65,7 +113,7 @@
     "claude"
    ],
    "lead": "",
-   "first_seen": "2026-12-21T05:03:54+00:00",
+   "first_seen": "2026-12-21T17:03:43+00:00",
    "yt": "opVvU6Id03I",
    "kw": true
   },
@@ -157,7 +205,7 @@
     "claude"
    ],
    "lead": "",
-   "first_seen": "2026-12-21T05:03:54+00:00",
+   "first_seen": "2026-12-21T17:03:43+00:00",
    "yt": "mY9lemOtqmU",
    "kw": true
   },
@@ -172,7 +220,7 @@
     "claude"
    ],
    "lead": "",
-   "first_seen": "2026-12-21T05:03:54+00:00",
+   "first_seen": "2026-12-21T17:03:43+00:00",
    "yt": "1tyywaRhWck",
    "kw": true
   },
@@ -1181,7 +1229,7 @@
     "claude"
    ],
    "lead": "",
-   "first_seen": "2026-12-21T05:03:54+00:00",
+   "first_seen": "2026-12-21T17:03:43+00:00",
    "yt": "PxsFI_KjvTk",
    "kw": true
   },
@@ -1196,7 +1244,7 @@
     "claude"
    ],
    "lead": "",
-   "first_seen": "2026-12-21T05:03:54+00:00",
+   "first_seen": "2026-12-21T17:03:43+00:00",
    "yt": "eog15BLdmh4",
    "kw": true
   },
@@ -1211,7 +1259,7 @@
     "claude"
    ],
    "lead": "",
-   "first_seen": "2026-12-21T05:03:54+00:00",
+   "first_seen": "2026-12-21T17:03:43+00:00",
    "yt": "RgXOg5SzkWM",
    "kw": true
   },
@@ -1844,7 +1892,7 @@
     "claude"
    ],
    "lead": "",
-   "first_seen": "2026-12-21T05:03:54+00:00",
+   "first_seen": "2026-12-21T17:03:43+00:00",
    "yt": "NG8OgwHLy9U",
    "kw": true
   },
@@ -2055,22 +2103,6 @@
    "lead": "A Higgsfield új, HappyWan nevű videómodellje legfeljebb 45 másodperces klipeket készít, és a leírás szerint kevesebbe kerül, mint a Seedance 2.5 fele. A szerző azonos promptokkal teszteli a két modellt.",
    "first_seen": "2026-12-08T04:56:24+00:00",
    "yt": "GU2fVpoCTKQ"
-  },
-  {
-   "id": "yt-vw40PfOUiOg",
-   "cat": "claude",
-   "title": "I Built an App Without Coding! Google Antigravity Tutorial",
-   "date": "2026-12-07",
-   "src": "YouTube · The Tech Girl",
-   "url": "https://www.youtube.com/watch?v=vw40PfOUiOg",
-   "tags": [
-    "workflow",
-    "claude"
-   ],
-   "lead": "",
-   "first_seen": "2026-12-21T05:03:54+00:00",
-   "yt": "vw40PfOUiOg",
-   "kw": true
   },
   {
    "id": "rss-www-cgchannel-com-2026-12-watch-outpost-vfxs-impressive-vfx-breakdown-for-the-uprising",
