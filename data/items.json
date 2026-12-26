@@ -1,8 +1,381 @@
 {
- "updated": "2026-12-21T17:03:43+00:00",
+ "updated": "2026-12-26T20:03:18+00:00",
  "last_morning": "2026-12-21",
- "last_evening": "2026-12-21",
+ "last_evening": "2026-12-26",
  "items": [
+  {
+   "id": "yt-5Nptg3C3m9o",
+   "cat": "comfy",
+   "title": "Why would they make these AI tools FREE & LOCAL #02",
+   "date": "2026-12-26",
+   "src": "YouTube · Mickmumpitz",
+   "url": "https://www.youtube.com/watch?v=5Nptg3C3m9o",
+   "tags": [
+    "comfyui",
+    "workflow",
+    "video",
+    "3d"
+   ],
+   "lead": "",
+   "first_seen": "2026-12-26T20:03:18+00:00",
+   "yt": "5Nptg3C3m9o",
+   "kw": true
+  },
+  {
+   "id": "yt-8Xz35bJ5_I4",
+   "cat": "claude",
+   "title": "Claude + ComfyUI: The Full Guide for 3D Artists (Free & Local)",
+   "date": "2026-12-26",
+   "src": "YouTube · ozangonen",
+   "url": "https://www.youtube.com/watch?v=8Xz35bJ5_I4",
+   "tags": [
+    "comfyui",
+    "workflow",
+    "video",
+    "cinema4d"
+   ],
+   "lead": "",
+   "first_seen": "2026-12-26T20:03:18+00:00",
+   "yt": "8Xz35bJ5_I4",
+   "kw": true
+  },
+  {
+   "id": "yt-Cu1bjzV86Kg",
+   "cat": "claude",
+   "title": "One AI wrote this deep-sea submarine game in 15 hours (HADAL trailer) #indiegame #submarine #godot",
+   "date": "2026-12-26",
+   "src": "YouTube · Nikolaus Schatz",
+   "url": "https://www.youtube.com/watch?v=Cu1bjzV86Kg",
+   "tags": [
+    "claude"
+   ],
+   "lead": "",
+   "first_seen": "2026-12-26T20:03:18+00:00",
+   "yt": "Cu1bjzV86Kg",
+   "kw": true
+  },
+  {
+   "id": "yt-MUhEIdjIjv4",
+   "cat": "claude",
+   "title": "How to RESET Your Claude Weekly Usage Limit for Before It Expires",
+   "date": "2026-12-25",
+   "src": "YouTube · AsapGuide",
+   "url": "https://www.youtube.com/watch?v=MUhEIdjIjv4",
+   "tags": [
+    "video",
+    "claude"
+   ],
+   "lead": "",
+   "first_seen": "2026-12-26T20:03:18+00:00",
+   "yt": "MUhEIdjIjv4",
+   "kw": true
+  },
+  {
+   "id": "yt-9YAPnEARl50",
+   "cat": "comfy",
+   "title": "ComfyUI Can Now Turn One Photo Into 3D in Seconds! Free, Local AI | Apple FLiTo",
+   "date": "2026-12-24",
+   "src": "YouTube · Vladimir Chopine [GeekatPlay]",
+   "url": "https://www.youtube.com/watch?v=9YAPnEARl50",
+   "tags": [
+    "comfyui",
+    "workflow",
+    "video",
+    "3d"
+   ],
+   "lead": "",
+   "first_seen": "2026-12-26T20:03:18+00:00",
+   "yt": "9YAPnEARl50",
+   "kw": true
+  },
+  {
+   "id": "yt-axQ56d5kYt0",
+   "cat": "comfy",
+   "title": "What If ComfyUI Nodes Were Real? | Christmas Special",
+   "date": "2026-12-24",
+   "src": "YouTube · pixaroma",
+   "url": "https://www.youtube.com/watch?v=axQ56d5kYt0",
+   "tags": [
+    "comfyui",
+    "workflow",
+    "h3",
+    "3d"
+   ],
+   "lead": "",
+   "first_seen": "2026-12-26T20:03:18+00:00",
+   "yt": "axQ56d5kYt0",
+   "kw": true
+  },
+  {
+   "id": "yt-w_tgf08Ci8o",
+   "cat": "claude",
+   "title": "ChatGPT’s New Sound Gen Is Here (BIG Upgrades)",
+   "date": "2026-12-24",
+   "src": "YouTube · Paul J Lipsky",
+   "url": "https://www.youtube.com/watch?v=w_tgf08Ci8o",
+   "tags": [
+    "video",
+    "claude"
+   ],
+   "lead": "",
+   "first_seen": "2026-12-26T20:03:18+00:00",
+   "yt": "w_tgf08Ci8o",
+   "kw": true
+  },
+  {
+   "id": "yt-gfP-nTOx8Mw",
+   "cat": "comfy",
+   "title": "Transfer REAL Facial Acting to AI Video! (GNM + H3)",
+   "date": "2026-12-24",
+   "src": "YouTube · Veteran AI",
+   "url": "https://www.youtube.com/watch?v=gfP-nTOx8Mw",
+   "tags": [
+    "comfyui",
+    "video",
+    "h3",
+    "3d"
+   ],
+   "lead": "",
+   "first_seen": "2026-12-26T20:03:18+00:00",
+   "yt": "gfP-nTOx8Mw",
+   "kw": true
+  },
+  {
+   "id": "yt-keYo4aWv1h0",
+   "cat": "claude",
+   "title": "Claude ate ChatGPT for breakfast",
+   "date": "2026-12-23",
+   "src": "YouTube · Sebastian Kamph",
+   "url": "https://www.youtube.com/watch?v=keYo4aWv1h0",
+   "tags": [
+    "claude"
+   ],
+   "lead": "",
+   "first_seen": "2026-12-26T20:03:18+00:00",
+   "yt": "keYo4aWv1h0",
+   "kw": true
+  },
+  {
+   "id": "yt-gFwmQwbdUWw",
+   "cat": "comfy",
+   "title": "MiniMax H3 Temporal Latent Upscaler + LiteCa in ComfyUI",
+   "date": "2026-12-23",
+   "src": "YouTube · Benji’s AI Playground",
+   "url": "https://www.youtube.com/watch?v=gFwmQwbdUWw",
+   "tags": [
+    "comfyui",
+    "workflow",
+    "video",
+    "h3"
+   ],
+   "lead": "",
+   "first_seen": "2026-12-26T20:03:18+00:00",
+   "yt": "gFwmQwbdUWw",
+   "kw": true
+  },
+  {
+   "id": "yt-s2-LIwEI2cQ",
+   "cat": "claude",
+   "title": "Muse Video 2 Makes Absolute Cinema (Full Breakdown)",
+   "date": "2026-12-23",
+   "src": "YouTube · Higgsfield AI",
+   "url": "https://www.youtube.com/watch?v=s2-LIwEI2cQ",
+   "tags": [
+    "video",
+    "ai-film",
+    "claude"
+   ],
+   "lead": "",
+   "first_seen": "2026-12-26T20:03:18+00:00",
+   "yt": "s2-LIwEI2cQ",
+   "kw": true
+  },
+  {
+   "id": "yt-fOlNjk1NXDc",
+   "cat": "claude",
+   "title": "How to Create Cinematic AI Videos with Claude AI + Higgsfield",
+   "date": "2026-12-23",
+   "src": "YouTube · The Tech Girl",
+   "url": "https://www.youtube.com/watch?v=fOlNjk1NXDc",
+   "tags": [
+    "workflow",
+    "video",
+    "claude",
+    "motion"
+   ],
+   "lead": "",
+   "first_seen": "2026-12-26T20:03:18+00:00",
+   "yt": "fOlNjk1NXDc",
+   "kw": true
+  },
+  {
+   "id": "yt-QaIkIWzN0Pg",
+   "cat": "claude",
+   "title": "Claude Opus 5.6 Is a 3D Game Dev Genius",
+   "date": "2026-12-23",
+   "src": "YouTube · MattVidPro",
+   "url": "https://www.youtube.com/watch?v=QaIkIWzN0Pg",
+   "tags": [
+    "video",
+    "blender",
+    "3d",
+    "claude"
+   ],
+   "lead": "",
+   "first_seen": "2026-12-26T20:03:18+00:00",
+   "yt": "QaIkIWzN0Pg",
+   "kw": true
+  },
+  {
+   "id": "yt-OZWVFQt2qSo",
+   "cat": "claude",
+   "title": "Code Is the New Camera? (GPT-Ada and Opus 5.6) & Seedance 2.6 Hacks",
+   "date": "2026-12-22",
+   "src": "YouTube · Theoretically Media",
+   "url": "https://www.youtube.com/watch?v=OZWVFQt2qSo",
+   "tags": [
+    "video",
+    "blender",
+    "claude"
+   ],
+   "lead": "",
+   "first_seen": "2026-12-26T20:03:18+00:00",
+   "yt": "OZWVFQt2qSo",
+   "kw": true
+  },
+  {
+   "id": "rss-blog-comfy-org-p-build-highly-detailed-worlds-with",
+   "cat": "comfy",
+   "title": "Build highly detailed worlds with Comfy Tatami and Comfy for Unreal Engine 5",
+   "date": "2026-12-22",
+   "src": "ComfyUI blog",
+   "url": "https://blog.comfy.org/p/build-highly-detailed-worlds-with",
+   "tags": [
+    "comfyui",
+    "workflow"
+   ],
+   "lead": "",
+   "first_seen": "2026-12-26T20:03:18+00:00",
+   "img": "https://substackcdn.com/image/fetch/$s_!XqyI!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fdc36d5ce-ba0b-4d1e-93a7-e0654e97db02_3840x1608.jpeg",
+   "kw": true
+  },
+  {
+   "id": "yt-VAAAYHnBlx4",
+   "cat": "comfy",
+   "title": "ComfyUI Affiliate Program 2027: Earn 25% Recurring Commission",
+   "date": "2026-12-22",
+   "src": "YouTube · ComfyUI",
+   "url": "https://www.youtube.com/watch?v=VAAAYHnBlx4",
+   "tags": [
+    "comfyui",
+    "workflow",
+    "video"
+   ],
+   "lead": "",
+   "first_seen": "2026-12-26T20:03:18+00:00",
+   "yt": "VAAAYHnBlx4",
+   "kw": true
+  },
+  {
+   "id": "yt-qiIWeqxd-To",
+   "cat": "comfy",
+   "title": "Over 1000 Prompt Styles in ComfyUI | Just Pick One and Run (Ep48)",
+   "date": "2026-12-22",
+   "src": "YouTube · pixaroma",
+   "url": "https://www.youtube.com/watch?v=qiIWeqxd-To",
+   "tags": [
+    "comfyui",
+    "workflow",
+    "3d"
+   ],
+   "lead": "",
+   "first_seen": "2026-12-26T20:03:18+00:00",
+   "yt": "qiIWeqxd-To",
+   "kw": true
+  },
+  {
+   "id": "yt-KIZbmH_1LY8",
+   "cat": "claude",
+   "title": "Claude Duet Finally Clicked When I Learned This",
+   "date": "2026-12-22",
+   "src": "YouTube · Paul J Lipsky",
+   "url": "https://www.youtube.com/watch?v=KIZbmH_1LY8",
+   "tags": [
+    "workflow",
+    "video",
+    "claude"
+   ],
+   "lead": "",
+   "first_seen": "2026-12-26T20:03:18+00:00",
+   "yt": "KIZbmH_1LY8",
+   "kw": true
+  },
+  {
+   "id": "yt-yoMTeGlYce4",
+   "cat": "claude",
+   "title": "OpenAI’s GPT-Ada Shows The Next Era Of AI",
+   "date": "2026-12-22",
+   "src": "YouTube · Higgsfield AI",
+   "url": "https://www.youtube.com/watch?v=yoMTeGlYce4",
+   "tags": [
+    "video",
+    "blender",
+    "ai-film",
+    "claude"
+   ],
+   "lead": "",
+   "first_seen": "2026-12-26T20:03:18+00:00",
+   "yt": "yoMTeGlYce4",
+   "kw": true
+  },
+  {
+   "id": "yt-nBIWhEUmnzw",
+   "cat": "claude",
+   "title": "Opus 5.6 Is Blowing My Mind (Tested)",
+   "date": "2026-12-22",
+   "src": "YouTube · Paul J Lipsky",
+   "url": "https://www.youtube.com/watch?v=nBIWhEUmnzw",
+   "tags": [
+    "video",
+    "claude"
+   ],
+   "lead": "",
+   "first_seen": "2026-12-26T20:03:18+00:00",
+   "yt": "nBIWhEUmnzw",
+   "kw": true
+  },
+  {
+   "id": "yt-T6gMLSDLb9c",
+   "cat": "3d",
+   "title": "OpenAI Just Showed Off Its Internal AI Supermodel",
+   "date": "2026-12-22",
+   "src": "YouTube · MattVidPro",
+   "url": "https://www.youtube.com/watch?v=T6gMLSDLb9c",
+   "tags": [
+    "video"
+   ],
+   "lead": "",
+   "first_seen": "2026-12-26T20:03:18+00:00",
+   "yt": "T6gMLSDLb9c",
+   "kw": true
+  },
+  {
+   "id": "rss-blog-comfy-org-p-we-built-a-multiplayer-3d-game-in",
+   "cat": "claude",
+   "title": "We built a multiplayer 3D game in five livestreams with Comfy without opening a Node Graph",
+   "date": "2026-12-21",
+   "src": "ComfyUI blog",
+   "url": "https://blog.comfy.org/p/we-built-a-multiplayer-3d-game-in",
+   "tags": [
+    "comfyui",
+    "3d",
+    "claude"
+   ],
+   "lead": "",
+   "first_seen": "2026-12-26T20:03:18+00:00",
+   "img": "https://substackcdn.com/image/fetch/$s_!Bzei!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F4dc907c1-f13f-4675-9298-50d46cc63c84_1920x1080.png",
+   "kw": true
+  },
   {
    "id": "yt-L6yHSuzESjM",
    "cat": "comfy",
@@ -16,7 +389,7 @@
     "h3"
    ],
    "lead": "",
-   "first_seen": "2026-12-21T17:03:43+00:00",
+   "first_seen": "2026-12-26T20:03:18+00:00",
    "yt": "L6yHSuzESjM",
    "kw": true
   },
@@ -31,7 +404,7 @@
     "blender"
    ],
    "lead": "",
-   "first_seen": "2026-12-21T17:03:43+00:00",
+   "first_seen": "2026-12-26T20:03:18+00:00",
    "yt": "yheTyeCz3y8",
    "kw": true
   },
@@ -47,7 +420,7 @@
     "h3"
    ],
    "lead": "",
-   "first_seen": "2026-12-21T17:03:43+00:00",
+   "first_seen": "2026-12-26T20:03:18+00:00",
    "yt": "qGF0_lgDH8k",
    "kw": true
   },
@@ -64,29 +437,14 @@
     "skill"
    ],
    "lead": "",
-   "first_seen": "2026-12-21T17:03:43+00:00",
+   "first_seen": "2026-12-26T20:03:18+00:00",
    "yt": "hM_byU-DtKk",
-   "kw": true
-  },
-  {
-   "id": "rss-www-blendernation-com-2026-12-20-free-blender-modeling-coach-adds-english-lessons-and-in-v",
-   "cat": "3d",
-   "title": "Free Blender Modeling Coach adds English lessons and in-viewport feedback",
-   "date": "2026-12-20",
-   "src": "BlenderNation",
-   "url": "https://www.blendernation.com/2026/12/20/free-blender-modeling-coach-adds-english-lessons-and-in-viewport-feedback/",
-   "tags": [
-    "blender"
-   ],
-   "lead": "",
-   "first_seen": "2026-12-21T17:03:43+00:00",
-   "img": "https://www.blendernation.com/wp-content/uploads/2026/12/modeling-coach-cover-800x450.jpg.webp",
    "kw": true
   },
   {
    "id": "yt-sc4sUCCUKFk",
    "cat": "3d",
-   "title": "I Tested Astra 6.3 + Blender For AI Videos (Insane Results)",
+   "title": "GPT Astra 6.3 + Blender = Next Level AI Videos (Full Tutorial)",
    "date": "2026-12-19",
    "src": "YouTube · Higgsfield AI",
    "url": "https://www.youtube.com/watch?v=sc4sUCCUKFk",
@@ -97,7 +455,7 @@
     "mcp"
    ],
    "lead": "",
-   "first_seen": "2026-12-21T17:03:43+00:00",
+   "first_seen": "2026-12-26T20:03:18+00:00",
    "yt": "sc4sUCCUKFk",
    "kw": true
   },
@@ -113,7 +471,7 @@
     "claude"
    ],
    "lead": "",
-   "first_seen": "2026-12-21T17:03:43+00:00",
+   "first_seen": "2026-12-26T20:03:18+00:00",
    "yt": "opVvU6Id03I",
    "kw": true
   },
@@ -205,7 +563,7 @@
     "claude"
    ],
    "lead": "",
-   "first_seen": "2026-12-21T17:03:43+00:00",
+   "first_seen": "2026-12-26T20:03:18+00:00",
    "yt": "mY9lemOtqmU",
    "kw": true
   },
@@ -220,7 +578,7 @@
     "claude"
    ],
    "lead": "",
-   "first_seen": "2026-12-21T17:03:43+00:00",
+   "first_seen": "2026-12-26T20:03:18+00:00",
    "yt": "1tyywaRhWck",
    "kw": true
   },
@@ -1218,52 +1576,6 @@
    "yt": "UmwvtzxHVLw"
   },
   {
-   "id": "yt-PxsFI_KjvTk",
-   "cat": "claude",
-   "title": "Huge AI News: GPT-6.3 Astra Is Here, Nano Banana 3, Gemini Minis and More!",
-   "date": "2026-12-11",
-   "src": "YouTube · Paul J Lipsky",
-   "url": "https://www.youtube.com/watch?v=PxsFI_KjvTk",
-   "tags": [
-    "video",
-    "claude"
-   ],
-   "lead": "",
-   "first_seen": "2026-12-21T17:03:43+00:00",
-   "yt": "PxsFI_KjvTk",
-   "kw": true
-  },
-  {
-   "id": "yt-eog15BLdmh4",
-   "cat": "claude",
-   "title": "What could AI help us discover?",
-   "date": "2026-12-11",
-   "src": "YouTube · Anthropic",
-   "url": "https://www.youtube.com/watch?v=eog15BLdmh4",
-   "tags": [
-    "claude"
-   ],
-   "lead": "",
-   "first_seen": "2026-12-21T17:03:43+00:00",
-   "yt": "eog15BLdmh4",
-   "kw": true
-  },
-  {
-   "id": "yt-RgXOg5SzkWM",
-   "cat": "claude",
-   "title": "Welcome to Anthropic",
-   "date": "2026-12-11",
-   "src": "YouTube · Anthropic",
-   "url": "https://www.youtube.com/watch?v=RgXOg5SzkWM",
-   "tags": [
-    "claude"
-   ],
-   "lead": "",
-   "first_seen": "2026-12-21T17:03:43+00:00",
-   "yt": "RgXOg5SzkWM",
-   "kw": true
-  },
-  {
    "id": "rss-www-cgchannel-com-2026-12-film-quality-simulation-in-real-time-zibragds-1-0-debuts-at-sigg",
    "cat": "3d",
    "title": "Film-quality simulation in real time: ZibraGDS 1.0 makes its debut",
@@ -1879,22 +2191,6 @@
    "lead": "A CGconnect bérfelmérése és az építész-piaci kutatások alapján a videó azt vizsgálja, mit mutatnak az adatok az AI hatásáról az archviz területén. A foglalt stúdiók és a csökkenő jövedelmek egyszerre léteznek.",
    "first_seen": "2026-12-09T05:03:45+00:00",
    "yt": "1ODgdoY-w3c"
-  },
-  {
-   "id": "yt-NG8OgwHLy9U",
-   "cat": "claude",
-   "title": "How I Control Grok Bot and Muse From My AI Glasses (Even G2 Smart Display Glasses)",
-   "date": "2026-12-08",
-   "src": "YouTube · Paul J Lipsky",
-   "url": "https://www.youtube.com/watch?v=NG8OgwHLy9U",
-   "tags": [
-    "video",
-    "claude"
-   ],
-   "lead": "",
-   "first_seen": "2026-12-21T17:03:43+00:00",
-   "yt": "NG8OgwHLy9U",
-   "kw": true
   },
   {
    "id": "yt-zZrDuQO_srI",
